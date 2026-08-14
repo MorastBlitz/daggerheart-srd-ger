@@ -1,2757 +1,2754 @@
-# DAGGERHEART
+﻿# DAGGERHEART
 
-**SYSTEM REFERENCE DOCUMENT 1.0 (VER SEP-09-2025)**
+**SYSTEMREFERENZDOKUMENT 1.0 (VER SEP-09-2025) – DEUTSCHE ÜBERSETZUNG**
 
-SRD Writer: Rob Hebert | Technical Editor: Shawn Banerjee
+> **Hinweis:** Dies ist eine inoffizielle deutsche Übersetzung des Daggerheart System Reference Document 1.0. Diese Übersetzung wird nicht von Critical Role oder Darrington Press veröffentlicht oder unterstützt. Bei Abweichungen zwischen dieser Übersetzung und dem englischen Original ist die englische Originalfassung maßgeblich.
 
-Layout: Matt Paquette & Co. | Producers: Dani Gage and Madigan Hunt
+SRD-Verfasser: Rob Hebert | Fachliche Redaktion: Shawn Banerjee
 
-This document, including the Witherwild Campaign Frame, is considered Public Game Content per the Darrington Press Community Gaming License. Please read the Darrington Press Community Gaming License before using this material.
+Layout: Matt Paquette & Co. | Produzent*innen: Dani Gage und Madigan Hunt
 
-© 2025 Critical Role LLC. All rights reserved. For more information, please visit www.darringtonpress.com/license.
+Dieses Dokument, einschließlich des Kampagnenrahmens „Die Wildwelke“, gilt als öffentliches Spielmaterial im Sinne der Darrington Press Community Gaming License. Bitte lest die Darrington Press Community Gaming License, bevor ihr dieses Material verwendet.
 
-**REFERENCE SITE**
+© 2025 Critical Role LLC. Alle Rechte vorbehalten. Weitere Informationen findet ihr unter [www.darringtonpress.com/license](https://www.darringtonpress.com/license).
 
+## REFERENZ-WEBSITE
+
+**Englisches Original:**
 [seansbox.github.io/daggerheart-srd](https://seansbox.github.io/daggerheart-srd/)
 
-## CONTENTS
+**Deutsche Übersetzung:**
+[github.com/MorastBlitz/daggerheart-srd-ger](https://github.com/MorastBlitz/daggerheart-srd-ger)
 
-**[Introduction](#introduction)**
 
-- [What Is This?](#what-is-this)
-- [The Basics](#the-basics)
+## INHALT
 
-**[Character Creation](#character-creation)**
+**[Einführung](#einführung)**
 
-**[Core Materials](#core-materials)**
+- [Was ist das?](#was-ist-das)
+- [Die Grundlagen](#die-grundlagen)
 
-- [Domains](#domains)
-- [Classes](#classes)
-- [Ancestries](#ancestries)
-- [Communities](#communities)
+**[Charaktererschaffung](#charaktererschaffung)**
 
-**[Core Mechanics](#core-mechanics)**
+**[Grundmaterialien](#grundmaterialien)**
 
-- [Flow of the Game](#flow-of-the-game)
-- [Core Gameplay Loop](#core-gameplay-loop)
-- [The Spotlight](#the-spotlight)
-- [Turn Order & Action Economy](#turn-order-action-economy)
-- [Making Moves & Taking Action](#making-moves-taking-action)
-- [Combat](#combat)
+- [Domänen](#domänen)
+- [Klassen](#klassen)
+- [Abstammungen](#abstammungen)
+- [Gemeinschaften](#gemeinschaften)
+
+**[Grundmechaniken](#grundmechaniken)**
+
+- [Der Spielfluss](#der-spielfluss)
+- [Der zentrale Spielablauf](#der-zentrale-spielablauf)
+- [Der Fokus](#der-fokus)
+- [Zugreihenfolge und Aktionsökonomie](#zugreihenfolge-und-aktionsökonomie)
+- [Züge machen und Aktionen ausführen](#züge-machen-und-aktionen-ausführen)
+- [Kampf](#kampf)
 - [Stress](#stress)
-- [Attacking](#attacking)
-- [Maps, Range, and Movement](#maps-range-and-movement)
-- [Conditions](#conditions)
-- [Downtime](#downtime)
-- [Death](#death)
-- [Additional Rules](#additional-rules)
-- [Leveling Up](#leveling-up)
-- [Multiclassing](#multiclassing)
-- [Equipment](#equipment)
-- [Weapons](#weapons)
-- [Combat Wheelchair](#combat-wheelchair)
-- [Armor](#armor)
-- [Loot](#loot)
-- [Consumables](#consumables)
+- [Angreifen](#angreifen)
+- [Karten, Distanz und Bewegung](#karten-distanz-und-bewegung)
+- [Zustände](#zustände)
+- [Auszeit](#auszeit)
+- [Tod](#tod)
+- [Zusätzliche Regeln](#zusätzliche-regeln)
+- [Eine neue Stufe erreichen](#eine-neue-stufe-erreichen)
+- [Multiklasse](#multiklasse)
+- [Ausrüstung](#ausrüstung)
+- [Waffen](#waffen)
+- [Kampfrollstuhl](#kampfrollstuhl)
+- [Rüstung](#rüstung)
+- [Beute](#beute)
+- [Verbrauchsgüter](#verbrauchsgüter)
 - [Gold](#gold)
 
-**[Running an Adventure](#running-an-adventure)**
+**[Ein Abenteuer leiten](#ein-abenteuer-leiten)**
 
-- [Introduction](#introduction)
-- [GM Guidance](#gm-guidance)
-- [Core GM Mechanics](#core-gm-mechanics)
-- [Adversaries and Environments](#adversaries-and-environments)
-- [Using Environments](#using-environments)
-- [Additional GM Guidance](#additional-gm-guidance)
-- [The Witherwild](#the-witherwild)
+- [Einleitung](#einleitung)
+- [Hinweise für die Spielleitung](#hinweise-für-die-spielleitung)
+- [Grundlegende SL-Mechaniken](#grundlegende-sl-mechaniken)
+- [Gegner*innen und Schauplätze](#gegnerinnen-und-schauplätze)
+- [Schauplätze verwenden](#schauplätze-verwenden)
+- [Weitere Hinweise für die Spielleitung](#weitere-hinweise-für-die-spielleitung)
+- [Die Wildwelke](#die-wildwelke)
 
-**[Appendix](#appendix)**
+**[Anhang](#anhang)**
 
-- [Domain Card Reference](#domain-card-reference)
+- [Domänenkartenreferenz](#domänenkartenreferenz)
 
-## INTRODUCTION
+## EINLEITUNG
 
-**Welcome to DAGGERHEART,** _a collaborative fantasy tabletop roleplaying game of incredible magic and heroic, heartfelt adventure._
+**Willkommen bei DAGGERHEART,** _einem kooperativen Fantasy-Rollenspiel voller unglaublicher Magie und heldenhafter, bewegender Abenteuer._
 
-### WHAT IS THIS?
+### WAS IST DAS?
 
-This is the Daggerheart SRD (System Reference Document). It is a repository of the mechanical elements of the Daggerheart system, edited and organized for clarity, conciseness, and quick reference.
+Dies ist das Daggerheart-SRD (Systemreferenzdokument). Es ist eine Sammlung der mechanischen Elemente des Daggerheart-Systems, die für Klarheit, Prägnanz und schnelles Nachschlagen aufbereitet und geordnet wurde.
 
-You can use this SRD in several ways:
+Ihr könnt dieses SRD auf verschiedene Weise verwenden:
 
-- To quickly look up Daggerheart's rules-as-written during gameplay sessions.
-- To ensure any homebrew content you create or publish conforms with Daggerheart's core ruleset.
-- To provide copy text made available by Darrington Press for your own publications under their Community Gaming License (www.darringtonpress.com/license).
-- To better understand the mechanics of Daggerheart, absent the flavor and setting information, so you can bend or break them in the process of making your own content.
+- Um während Spielsitzungen schnell die Regeln von Daggerheart (Rules as Written) nachzuschlagen.
+- Um sicherzustellen, dass alle Homebrew-Inhalte, die ihr erstellt oder veröffentlicht, mit den Kernregeln von Daggerheart übereinstimmen.
+- Um Kopiertext bereitzustellen, den Darrington Press euch im Rahmen ihrer Community Gaming License (www.darringtonpress.com/license) für eigene Veröffentlichungen zur Verfügung stellt.
+- Um die Mechaniken von Daggerheart besser zu verstehen – ohne Fluff- und Settingsinformationen –, sodass ihr sie beim Erstellen eigener Inhalte verbiegen oder brechen könnt.
 
-The Daggerheart SRD is not a replacement for the core rulebook, which contains setting information, additional examples of various gameplay elements, and tons of great advice for playing Daggerheart—not to mention gorgeous artwork and layout.
+Das Daggerheart-SRD ersetzt nicht das Grundregelwerk, das Setting-Informationen, weitere Beispiele für die verschiedenen Spielmechaniken und jede Menge großartige Ratschläge zum Spielen von Daggerheart enthält – ganz zu schweigen von wunderschöner Kunst und einem großartigen Layout.
 
-In short, it is Daggerheart, the system, boiled down to the bones—a lean and clean offering without all the flavor, style, and supporting material that makes the core rulebook such an evocative and enjoyable read. We hope this document proves useful to your table. Happy adventuring!
+Kurz gesagt: Es ist Daggerheart, das System, bis auf die Knochen reduziert – ein schlankes und klares Angebot ohne all den Fluff, Stil und das Begleitmaterial, das das Grundregelwerk zu einer so eindrucksvollen und unterhaltsamen Lektüre macht. Wir hoffen, dass euch dieses Dokument an eurem Spieltisch nützlich ist. Viel Spaß beim Abenteuern!
 
-### THE BASICS
+### DIE GRUNDLAGEN
 
-#### WHAT IS DAGGERHEART?
+#### WAS IST DAGGERHEART?
 
-Daggerheart is a tabletop roleplaying game for one Game Master ("GM") and 2-5 players. Each game session lasts about 2-4 hours, and Daggerheart can be played as a one-shot or a multi-session campaign of any length.
+Daggerheart ist ein Tabletop-Rollenspiel für eine Spielleitung („SL“) und 2–5 Spielende. Jede Spielsitzung dauert etwa 2–4 Stunden, und Daggerheart kann als One-Shot oder als mehrteilige Kampagne beliebiger Länge gespielt werden.
 
-During a session of Daggerheart the GM describes situations, narrates events, and controls any adversaries or obstacles that the Player Characters ("PCs") encounter. The players, in turn, roleplay their PCs' reactions to the scenario presented by the GM. If the outcome of a player's action depends on fate or fortune, the GM calls for an action roll.
+Während einer Daggerheart-Spielsitzung beschreibt die SL Situationen, erzählt Ereignisse und steuert alle Gegner*innen oder Hindernisse, auf die die Spielcharaktere („SC“) treffen. Die Spielenden wiederum spielen die Reaktionen ihrer SC auf das von der SL präsentierte Szenario aus. Hängt der Ausgang einer Aktion einer spielenden Person vom Schicksal oder vom Glück ab, verlangt die SL einen Aktionswurf.
 
-When a player makes an action roll, they utilize Duality Dice—two differently colored 12-sided dice ("d12s") representing Hope and Fear. The Duality Dice are rolled, relevant modifiers are added to the results, and the total is compared to a Difficulty set by the GM. If the total meets or beats the Difficulty, the player succeeds. If it's lower, they fail. In addition, the situation changes based on which Duality Die rolls higher, either giving the player helpful Hope tokens or generating terrifying Fear tokens for the GM.
+Wenn eine spielende Person einen Aktionswurf ausführt, verwendet sie die Dualwürfel – zwei verschiedenfarbige zwölfseitige Würfel („W12“), die für Hoffnung und Furcht stehen. Die Dualwürfel werden geworfen, passende Modifikatoren werden zum Ergebnis addiert, und die Summe wird mit einem von der SL festgelegten Schwierigkeitsgrad verglichen. Erreicht oder übertrifft die Summe den Schwierigkeitsgrad, gelingt die Aktion. Ist sie niedriger, scheitert sie. Zusätzlich ändert sich die Situation je nachdem, welcher Dualwürfel das höhere Ergebnis zeigt: Entweder erhalten die Spielenden hilfreiche Hoffnung oder die SL gewinnt Furcht einflößende Furcht-Marker.
 
-##### THE GOLDEN RULE
+##### DIE GOLDENE REGEL
 
-The most important rule of Daggerheart is to make the game your own. The rules included in this SRD are designed to help you enjoy the experience at the table, but everyone has a different approach to interpreting rules and telling stories. The rules should never get in the way of the story you want to tell, the characters you want to play, or the adventures you want to have. As long as your group agrees, everything can be adjusted to fit your play style. If there's a rule you'd rather ignore or modify, feel free to implement any change with your table's consent.
+Die wichtigste Regel von Daggerheart ist, das Spiel zu eurem eigenen zu machen. Die in diesem SRD enthaltenen Regeln sollen euch helfen, das Erlebnis am Spieltisch zu genießen, aber jede*r hat einen anderen Ansatz, Regeln zu interpretieren und Geschichten zu erzählen. Die Regeln sollten niemals der Geschichte, die ihr erzählen wollt, den Charakteren, die ihr spielen wollt, oder den Abenteuern, die ihr erleben wollt, im Weg stehen. Solange eure Gruppe einverstanden ist, kann alles an euren Spielstil angepasst werden. Gibt es eine Regel, die ihr lieber ignorieren oder ändern würdet, könnt ihr jede Veränderung mit Zustimmung eures Tisches umsetzen.
 
-##### RULINGS OVER RULES
+##### ENTSCHEIDUNGEN VOR REGELN
 
-While playing Daggerheart, the GM and players should always prioritize rulings over rules. This SRD offers answers for many questions your table may have about the game, but it won't answer all of them. When you're in doubt about how a rule applies, the GM should make a ruling that aligns with the narrative.
+Beim Spielen von Daggerheart sollten die SL und die Spielenden immer Entscheidungen den Vorrang vor Regeln geben. Dieses SRD bietet Antworten auf viele Fragen, die eure Spielrunde zum Spiel haben mag, aber es beantwortet nicht alle. Wenn ihr unsicher seid, wie eine Regel anzuwenden ist, sollte die SL eine Entscheidung treffen, die im Einklang mit der Geschichte steht.
 
-For example, Daggerheart has a weapon called a grappler that lets you pull a target close to you. If you try to use it to pull an entire castle, the weapon text doesn't forbid you from doing that—but it doesn't make sense within the narrative. Instead, the GM might rule that you pull a few bricks out, or pull yourself toward the wall instead.
+Beispielsweise gibt es bei Daggerheart eine Waffe namens Enterhaken, mit der ihr ein Ziel zu euch heranziehen könnt. Versucht ihr, damit eine ganze Burg heranzuziehen, verbietet euch der Waffentext das nicht – aber es ergibt innerhalb der Geschichte keinen Sinn. Stattdessen könnte die SL entscheiden, dass ihr ein paar Steine aus der Mauer zieht oder dass ihr euch stattdessen selbst in Richtung der Mauer zieht.
 
-Similarly, if your character does something that would logically result in immediate death—such as diving into an active volcano without protection—you might not get to make one of Daggerheart's death moves, which normally give you control of your character's fate in their final moments. This kind of consequence should be made clear before the action is completed, and it should always follow the logic of the world.
+Ebenso gilt: Wenn euer Charakter etwas tut, das logischerweise zu seinem sofortigen Tod führen würde – etwa ungeschützt in einen aktiven Vulkan zu tauchen –, dürft ihr möglicherweise keinen der Todeszüge von Daggerheart ausführen, die euch normalerweise in den letzten Augenblicken die Kontrolle über das Schicksal eures Charakters geben. Eine solche Konsequenz sollte deutlich gemacht werden, bevor die Aktion abgeschlossen ist, und sie sollte immer der Logik der Welt folgen.
 
-As a narrative-focused game, Daggerheart is not a place where technical, out-of-context interpretations of the rules are encouraged. Everything should flow back to the fiction, and the GM has the authority and responsibility to make rulings about how rules are applied to underscore that fiction.
+Als erzählungsorientiertes Spiel ist Daggerheart kein Ort, an dem technische, aus dem Zusammenhang gerissene Regelauslegungen erwünscht sind. Alles sollte zur Geschichte zurückfließen, und die SL hat die Autorität und die Verantwortung, Entscheidungen darüber zu treffen, wie Regeln angewendet werden, um diese Geschichte zu unterstreichen.
 
-## CHARACTER CREATION
+## CHARAKTERERSCHAFFUNG
 
-Unless their table chooses to use pre-generated characters, each player creates their own PC by making a series of guided choices. Some of these decisions are purely narrative, meaning they only appear in or affect the game through roleplaying, but others are mechanical choices that affect the things their PC is able to do and which actions they're more (or less) likely to succeed at when making moves and taking action.
+Sofern die Spielrunde nicht vorgefertigte Charaktere verwenden möchte, erschafft jede spielende Person ihren eigenen SC, indem sie eine Reihe geleiteter Entscheidungen trifft. Manche dieser Entscheidungen sind rein erzählerisch, das heißt, sie erscheinen nur durch das Rollenspiel im Spiel oder wirken sich nur dadurch aus; andere sind regeltechnische Entscheidungen, die beeinflussen, was der SC tun kann und bei welchen Zügen und Aktionen er mit größerer (oder geringerer) Wahrscheinlichkeit Erfolg hat.
 
-> _Note: You can fill in your character's name, pronouns, and Character Description details at any point of the character creation process._
+> _Hinweis: Ihr könnt den Namen, die Pronomen und die Details der Charakterbeschreibung eures Charakters zu jedem Zeitpunkt der Charaktererschaffung ausfüllen._
 
-##### STEP 1
+##### SCHRITT 1
 
-**Choose a Class and Subclass.**
+**Wählt eine Klasse und eine Subklasse.**
 
-**Classes** are role-based archetypes that determine which class features and **domain cards** a PC gains access to throughout the campaign. There are nine classes in this SRD: Bard, Druid, Guardian, Ranger, Rogue, Seraph, Sorcerer, Warrior, Wizard.
+**Klassen** sind rollenbasierte Archetypen, die festlegen, welche Klassenfähigkeiten und **Domänenkarten** einem SC im Verlauf der Kampagne zur Verfügung stehen. Es gibt neun Klassen in diesem SRD: Barde*in, Druide*in, Wächter*in, Waldläufer*in, Schurke*in, Seraph, Zauberer*in, Krieger*in, Magier*in.
 
-- Select a class and take its corresponding **character sheet** and **character guide** printouts. These sheets are for recording your PC's details; you'll update and reference them throughout the campaign.
-- Every class begins with one or more unique **class feature(s),** described at the bottom left of each class's character sheet. If your class feature prompts you to make a selection, do so now.
-- **Choose a Subclass.** **Subclasses** further refine a class archetype and reinforce its expression by granting access to unique **subclass features.** Each class comprises two subclasses. Select one of your class's subclasses and take its **Foundation** card.
+- Wählt eine Klasse und nehmt die zugehörigen Ausdrucke **Charakterbogen** und **Charaktermerkblatt**. Auf diesen Bögen werden die Details eures SC festgehalten; ihr aktualisiert sie im Verlauf der Kampagne und verwendet sie als Nachschlagewerk.
+- Jede Klasse beginnt mit einer oder mehreren einzigartigen **Klassenfähigkeit(en)**, die unten links auf dem Charakterbogen der jeweiligen Klasse beschrieben sind. Verlangt eure Klassenfähigkeit eine Auswahl, so trefft ihr sie jetzt.
+- **Wählt eine Subklasse.** **Subklassen** grenzen den Klassenarchetyp weiter ein und verstärken seine Ausprägung, indem sie Zugang zu einzigartigen **Subklassenfähigkeiten** gewähren. Jede Klasse umfasst zwei Subklassen. Wählt eine der Subklassen eurer Klasse und nehmt deren **Basiskarte**.
 
-##### STEP 2
+##### SCHRITT 2
 
-**Choose Your Heritage.**
+**Wählt eure Herkunft.**
 
-Your character's **heritage** combines two elements: **ancestry** and **community.**
+Die **Herkunft** eures Charakters verbindet zwei Elemente: **Abstammung** und **Gemeinschaft.**
 
-- A character's **ancestry** reflects their lineage, impacting their physicality and granting them two unique **ancestry features.** Take the card for one of the following ancestries, then write its name in the Heritage field of your character sheet: Clank, Drakona, Dwarf, Elf, Faerie, Faun, Firbolg, Fungril, Galapa, Giant, Goblin, Halfling, Human, Infernis, Katari, Orc, Ribbet, Simiah. To create a Mixed Ancestry, take the top (first-listed) ancestry feature from one ancestry and the bottom (second-listed) ancestry feature from another.
-- Your character's **community** represents their culture or environment of origin and grants them a **community feature.** Take the card for one of the following communities, then write its name in the Heritage field of your character sheet: Highborne, Loreborne, Orderborne, Ridgeborne, Seaborne, Slyborne, Underborne, Wanderborne, Wildborne.
+- Eine **Abstammung** spiegelt die Abstammungslinie eures Charakters wider, wirkt sich auf seine Körperlichkeit aus und gewährt ihm zwei einzigartige **Abstammungsfähigkeiten.** Nehmt die Karte einer der folgenden Abstammungen und notiert dann ihren Namen im Herkunftsfeld eures Charakterbogens: Klonk, Drakona, Zwerg*in, Elf*e, Fee, Faun, Firbolg, Fungril, Galapa, Riese*in, Goblin, Halbling, Mensch, Infernis, Katari, Ork*in, Quak, Simiah. Um eine Gemischte Abstammung zu erschaffen, nehmt die erste (oben aufgeführte) Abstammungsfähigkeit einer Abstammung und die zweite (unten aufgeführte) Abstammungsfähigkeit einer anderen.
+- Die **Gemeinschaft** eures Charakters steht für seine Kultur oder seine Herkunftsumgebung und gewährt ihm eine **Gemeinschaftsfähigkeit.** Nehmt die Karte einer der folgenden Gemeinschaften und notiert dann ihren Namen im Herkunftsfeld eures Charakterbogens: Von den Noblen, Von den Weisen, Von der Ordnung, Aus den Bergen, Von den Wassern, Aus den Schatten, Aus den Höhlen, Von den Wegen, Aus der Wildnis.
 
-##### STEP 3
+##### SCHRITT 3
 
-**Assign Character Traits.**
+**Bestimmt die Attributswerte.**
 
-Your character has six traits that represent their physical, mental, and social aptitude:
+Euer Charakter hat sechs Attribute, die seine körperliche, geistige und soziale Befähigung darstellen:
 
-- **Agility** (Use it to Sprint, Leap, Maneuver,etc.) A high Agility means you're fast on your feet, nimble on dicult terrain, and quick to react to danger. You'll make an Agility Roll to scurry up a rope, sprint to cover, or bound from rooftop to rooftop.
-- **Strength** (Use it to Lift, Smash, Grapple, etc.) A high Strength means you're better at feats that test your physical prowess and stamina. You'll make a Strength Roll to break through a door, lift heavy objects, or hold your ground against a charging foe.
-- **Finesse** (Use it to Control, Hide, Tinker, etc.) A high Finesse means you're skilled at tasks that require accuracy, stealth, or the utmost control. You'll make a Finesse Roll to use fine tools, escape notice, or strike with precision.
-- **Instinct** (Use it to Perceive, Sense, Navigate, etc.) A high Instinct means you have a keen sense of your surroundings and a natural intuition. You'll make an Instinct Roll to sense danger, notice details in the world around you, or track an elusive foe.
-- **Presence** (Use it to Charm, Perform, Deceive, etc.) A high Presence means you have a strong force of personality and a facility for social situations. You'll make a Presence Roll to plead your case, intimidate a foe, or capture the attention of a crowd.
-- **Knowledge** (Use it to Recall, Analyze, Comprehend, etc.) A high Knowledge means you know information others don't and understand how to apply your mind through deduction and inference. You'll make a Knowledge Roll to interpret facts, see the patterns clearly, or remember important information.
+- **Agilität** (Verwendet sie zum Sprinten, Springen, Manövrieren usw.) Ein hoher Agilitätswert bedeutet, dass ihr flink zu Fuß seid, gut auf schwierigem Gelände zurechtkommt und schnell auf Gefahren reagiert. Ihr würfelt mit Agilität, wenn ihr ein Seil hochklettert, in Deckung sprintet oder von Dach zu Dach springt.
+- **Stärke** (Verwendet sie zum Heben, Schlagen, Festhalten usw.) Ein hoher Stärkewert bedeutet, dass ihr besser bei Kraftakten seid, die eure körperliche Leistungsfähigkeit und Ausdauer auf die Probe stellen. Ihr würfelt mit Stärke, wenn ihr eine Tür aufbrecht, schwere Gegenstände anhebt oder euch einem anstürmenden Gegner entgegenstellt.
+- **Geschick** (Verwendet es zum Handhaben, Verbergen, Basteln usw.) Ein hohes Geschick bedeutet, dass ihr bei Aufgaben glänzt, die Exaktheit, Heimlichkeit oder äußerste Selbstbeherrschung erfordern. Ihr würfelt mit Geschick, um mit Feinwerkzeug zu arbeiten, unbemerkt zu bleiben oder mit Präzision zuzuschlagen.
+- **Instinkt** (Verwendet ihn zum Wahrnehmen, Spüren, Navigieren usw.) Ein hoher Instinktwert bedeutet, dass ihr ein feines Gespür für eure Umgebung und eine natürliche Intuition habt. Ihr würfelt mit Instinkt, um Gefahren zu wittern, Details in der Welt um euch herum zu bemerken oder einen flüchtigen Gegner aufzuspüren.
+- **Präsenz** (Verwendet sie zum Überzeugen, Darbieten, Täuschen usw.) Mit einem hohen Präsenzwert besitzt ihr eine starke persönliche Ausstrahlung und ein großes Geschick in sozialen Situationen. Ihr würfelt mit Präsenz, wenn ihr eure Sache vorbringt, einen Gegner einschüchtert oder die Aufmerksamkeit einer Menschenmenge auf euch zieht.
+- **Wissen** (Verwendet es zum Erinnern, Analysieren, Verstehen usw.) Ein hoher Wert in Wissen bedeutet, dass ihr Dinge wisst, die andere nicht wissen, und versteht, euren Verstand durch Schlussfolgerungen und Ableitungen einzusetzen. Ihr würfelt mit Wissen, um Fakten zu interpretieren, Muster klar zu erkennen oder euch an wichtige Informationen zu erinnern.
 
-When you "roll with a trait," that trait's modifier is added to the roll's total. Assign the modifiers +2, +1, +1, +0, +0, -1 to your character's traits in any order you wish.
+Wenn ihr „mit einem Attribut würfelt“, wird der Modifikator dieses Attributs zur Gesamtsumme des Wurfes addiert. Verteilt die Modifikatoren +2, +1, +1, +0, +0, –1 in beliebiger Reihenfolge auf die Attribute eures Charakters.
 
-##### STEP 4
+##### SCHRITT 4
 
-**Record Additional Character Information.**
+**Notiert weitere Charakterwerte.**
 
-- Characters start a new campaign at **Level 1.** Record your level in the designated space at the top of your character sheet.
-- **Evasion** represents your character's ability to avoid damage. Your character's starting Evasion is determined by their class and appears directly beneath the Evasion field on your character sheet; copy this number into the Evasion field.
-- **Hit Points (HP)** are an abstract measure of your physical health. Your starting HP is determined by your class and is recorded on your character sheet.
-- **Stress** reflects your ability to withstand the mental and emotional strain of dangerous situations and physical exertion. Every PC starts with 6 Stress slots.
-- **Hope** is a metacurrency that fuels special moves and certain abilities or features. All PCs start with 2 Hope; mark these in the Hope field of your character sheet.
+- Charaktere beginnen eine neue Kampagne auf **Stufe 1.** Notiert eure Stufe an der dafür vorgesehenen Stelle oben auf eurem Charakterbogen.
+- **Ausweichen** steht für die Fähigkeit eures Charakters, Schaden zu vermeiden. Der Ausweichen-Startwert eures Charakters wird durch seine Klasse bestimmt und steht direkt unter dem Ausweichen-Feld auf eurem Charakterbogen; übertragt diese Zahl in das Ausweichen-Feld.
+- **Trefferpunkte (TP)** sind ein abstraktes Maß für eure körperliche Gesundheit. Eure Start-TP werden durch eure Klasse bestimmt und auf eurem Charakterbogen notiert.
+- **Stress** steht für eure Fähigkeit, der geistigen und emotionalen Belastung gefährlicher Situationen und körperlicher Anstrengung standzuhalten. Jeder SC beginnt mit 6 Stressfeldern.
+- **Hoffnung** ist eine Metaressource, die besondere Züge und bestimmte Fähigkeiten oder Eigenschaften antreibt. Alle SC beginnen mit 2 Hoffnung; markiert diese im Hoffnungsfeld eures Charakterbogens.
 
-##### STEP 5
+##### SCHRITT 5
 
-**Choose Your Starting Equipment.**
+**Wählt eure Startausrüstung.**
 
-Choose your **weapon(s):**
+Wählt eure **Waffe(n):**
 
-- Select from the Tier 1 Weapon Tables. Either a **twohanded primary weapon** or a **one-handed primary weapon and a one-handed secondary weapon.**Then equip your selection by recording it in the Active Weapon field of your character sheet.
-- At Level 1, your **Proficiency** is 1; write this number in the Proficiency field on your character sheet, then calculate and record your **damage roll** by combining your Proficiency value with your equipped weapon(s) **damage dice.** _Example: If your Proficiency is 1 and your weapon's damage dice is d6+1, your damage roll is 1d6+1. Proficiency only determines how many damage dice you roll, and does not affect any flat damage modifiers._
+- Wählt aus den Rang-1-Waffentabellen. Entweder eine **zweihändige Primärwaffe** oder **eine einhändige Primärwaffe und eine einhändige Sekundärwaffe.** Tragt eure Wahl anschließend im Feld „Aktive Waffen“ eures Charakterbogens ein.
+- Auf Stufe 1 beträgt eure **Übung** 1; notiert diese Zahl im Übungsfeld eures Charakterbogens und berechnet dann euren **Schadenswurf**, indem ihr euren Übungswert mit den **Schadenswürfeln** eurer ausgerüsteten Waffe(n) kombiniert. _Beispiel: Beträgt eure Übung 1 und der Schadenswürfel eurer Waffe W6+1, lautet euer Schadenswurf 1W6+1. Die Übung bestimmt nur, wie viele Schadenswürfel ihr werft, und wirkt sich nicht auf flache Schadensmodifikatoren aus._
 
-Choose and equip one set of **armor** from the Tier 1 Armor Table, then record its details in the **Active Armor** field of your character sheet.
+Wählt einen **Rüstungssatz** aus der Rang-1-Rüstungstabelle und tragt seine Details im Feld „Aktive Rüstung“ eures Charakterbogens ein.
 
-- Add your character's level to your equipped armor's **Base Thresholds** and record the total for both numbers in the corresponding fields. At character creation, your level is 1.
-- Record your **Armor Score** in the field at the top left of your character sheet. Your Armor Score is equal to your equipped armor's **Base Score** plus any permanent bonuses your character has to their Armor Score from other abilities, features, or effects.
+- Addiert die Stufe eures Charakters zu den **Basisschwellen** eurer ausgerüsteten Rüstung und notiert die Summen beider Werte in den entsprechenden Feldern. Bei der Charaktererschaffung beträgt eure Stufe 1.
+- Notiert euren **Rüstungswert** im Feld oben links auf eurem Charakterbogen. Euer Rüstungswert entspricht dem **Basiswert** eurer ausgerüsteten Rüstung plus etwaiger permanenter Boni, die euer Charakter durch andere Fähigkeiten, Eigenschaften oder Effekte auf seinen Rüstungswert erhält.
 
-Add the following items to the **Inventory** fields on your character sheet:
+Fügt die folgenden Gegenstände in die **Inventar**-Felder eures Charakterbogens ein:
 
-- A torch, 50 feet of rope, basic supplies, and a handful of gold (mark one box in the left-hand column of your character sheet titled "Gold > Handfuls")
-- EITHER a Minor Health Potion (clear 1d4 Hit Points) OR a Minor Stamina Potion (clear 1d4 Stress)
-- One of the class-specific items listed on your character guide
-- If applicable, whichever class-specific item you selected to carry your spells
-- Any other GM-approved items you'd like to have at the start of the game
+- Eine Fackel, 15 Meter Seil, Grundausstattung und eine Handvoll Gold (markiert ein Kästchen in der linken Spalte eures Charakterbogens mit dem Titel „Gold > Handvoll“)
+- ENTWEDER einen Leichten Lebenstrank (löscht 1W4 Trefferpunkte) ODER einen Leichten Ausdauertrank (löscht 1W4 Stress)
+- Einen der klassenspezifischen Gegenstände, die auf eurem Charaktermerkblatt aufgeführt sind
+- Falls zutreffend, den klassenspezifischen Gegenstand, den ihr zum Aufbewahren eurer Zauber ausgewählt habt
+- Weitere von der SL genehmigte Gegenstände, die ihr zu Beginn des Spiels haben möchtet
 
-##### STEP 6
+##### SCHRITT 6
 
-**Create Your Background.**
+**Erschafft euren Hintergrund.**
 
-Develop your character's **background** by answering the **background questions** in your character guide, modifying or replacing them if they don't fit the character you want to play.
+Entwickelt den **Hintergrund** eures Charakters, indem ihr die **Hintergrundfragen** in eurem Charaktermerkblatt beantwortet und sie abändert oder ersetzt, falls sie nicht zu dem Charakter passen, den ihr spielen wollt.
 
-> _**Note:** Your background has no explicit mechanical effect, but it greatly affects the character you'll play and the prep the GM will do. Throughout character creation, you can adjust choices you made in earlier steps to better reflect this background as your character takes shape. If you wish, you can leave your character's past more ambiguous for the time being and discover their backstory through play._
+> _**Hinweis:** Euer Hintergrund hat keine explizite regeltechnische Wirkung, aber er beeinflusst stark den Charakter, den ihr spielt, und die Vorbereitung, die die SL leisten wird. Im Verlauf der Charaktererschaffung könnt ihr Entscheidungen aus früheren Schritten anpassen, um diesen Hintergrund besser widerzuspiegeln, während euer Charakter Gestalt annimmt. Wenn ihr möchtet, könnt ihr die Vergangenheit eures Charakters vorerst auch vage lassen und seine Vorgeschichte durch das Spielen entdecken._
 
-##### STEP 7
+##### SCHRITT 7
 
-**Create Your Experiences.**
+**Erschafft eure Erfahrungen.**
 
-An Experience is a word or phrase used to encapsulate a specific set of skills, personality traits, or aptitudes your character has acquired over the course of their life. When your PC makes a move, they can spend a Hope to add a relevant Experience's modifier to an action or reaction roll.
+Eine Erfahrung ist ein Wort oder ein kurzer Ausdruck, der eine bestimmte Reihe von Fertigkeiten, Persönlichkeitsmerkmalen oder Begabungen zusammenfasst, die euer Charakter im Laufe seines Lebens erworben hat. Wenn euer SC einen Zug macht, kann er 1 Hoffnung einsetzen, um den Modifikator einer passenden Erfahrung zu einem Aktions- oder Reaktionswurf hinzuzufügen.
 
-- Your PC gets two Experiences at character creation, each with a +2 modifier.
-- There's no set list of Experiences to choose from, but an Experience can't be too broadly applicable and it can't grant your character specific mechanical benefits, such as magic spells or special abilities. _For example, "Lucky" and "Highly Skilled" are too broad, because they could be applied to virtually any roll. Likewise, "Supersonic Flight" and "Invulnerable" imply game-breaking special abilities._
+- Euer SC erhält bei der Charaktererschaffung zwei Erfahrungen, jeweils mit einem Modifikator von +2.
+- Es gibt keine feste Liste von Erfahrungen, aus denen ihr wählen könnt, aber eine Erfahrung darf nicht zu breit anwendbar sein und darf eurem Charakter keine spezifischen regeltechnischen Vorteile gewähren, etwa Zaubersprüche oder besondere Fähigkeiten. _Beispielsweise sind „Glückspilz“ und „Hochbegabt“ zu allgemein, weil sie auf nahezu jeden Wurf angewendet werden könnten. Ebenso implizieren „Überschallflug“ und „Unverwundbar“ spielbrechende Sonderfähigkeiten._
 
-> **EXAMPLE EXPERIENCES**
+> **BEISPIELE FÜR ERFAHRUNGEN**
 >
-> **Backgrounds:** _Assassin, Blacksmith, Bodyguard, Bounty Hunter, Chef to the Royal Family, Circus Performer, Con Artist, Fallen Monarch, Field Medic, High Priestess, Merchant, Noble, Pirate, Politician, Runaway, Scholar, Sellsword, Soldier, Storyteller, Thief, World Traveler_
+> **Hintergründe:** _Assassine, Schmiedin, Leibwächter*in, Kopfgeldjäger, Koch/Köchin der Königlichen Familie, Zirkusartistin, Trickbetrüger*in, Gestürzter Monarch, Sanitäterin, Hohepriester*in, Händler, Adlige, Pirat*in, Politiker, Ausreißerin, Gelehrte*r, Söldner, Soldatin, Geschichtenerzähler*in, Dieb, Weltreisende_
 >
-> **Characteristics:** _Affable, Battle-Hardened, Bookworm, Charming, Cowardly, Friend to All, Helpful, Intimidating Presence, Leader, Lone Wolf, Loyal, Observant, Prankster, Silver Tongue, Sticky Fingers, Stubborn to a Fault, Survivor, Young and Naive_
+> **Eigenschaften:** _Umgänglich, Kampferprobt, Bücherwurm, Charmant, Feige, Mit allen befreundet, Hilfsbereit, Einschüchternd, Geborene*r Anführer*in, Einzelgängerisch, Loyal, Aufmerksam, Zu Scherzen aufgelegt, Wortgewandt, Langfingrig, Stur, Nicht totzukriegen, Jung und naiv_
 >
-> **Specialties:** _Acrobat, Gambler, Healer, Inventor, Magical Historian, Mapmaker, Master of Disguise, Navigator, Sharpshooter, Survivalist, Swashbuckler, Tactician_
+> **Spezialisierungen:** _Akrobat, Hasardeurin, Heiler*in, Erfinder, Magiehistorikerin, Kartograf*in, Verkleidungskünstler, Navigatorin, Scharfschütze*in, Überlebenskünstler, Haudegen, Taktikerin_
 >
-> **Skills:** _Animal Whisperer, Barter, Deadly Aim, Fast Learner, Incredible Strength, Liar, Light Feet, Negotiator, Photographic Memory, Quick Hands, Repair, Scavenger, Tracker_
+> **Begabungen:** _Tierflüsterer, Meisterin im Feilschen, Treffsicherheit, Rasche Auffassungsgabe, Kraftpaket, Lügner*in, Flinke Füße, Verhandlungsgeschick, Fotografisches Gedächtnis, Fingerfertigkeit, Reparaturtalent, Plünderer, Fährtensucherin_
 >
-> **Phrases:** _Catch Me If You Can, Fake It Till You Make It, First Time's the Charm, Hold the Line, I Won't Let You Down, I'll Catch You, I've Got Your Back, Knowledge Is Power, Nature's Friend, Never Again, No One Left Behind, Pick on Someone Your Own Size, The Show Must Go On, This Is Not a Negotiation, Wolf in Sheep's Clothing_
+> **Sätze:** _Fang mich doch, Überzeugendes Auftreten ist alles, Wer zuerst kommt, Niemals aufgeben, Ich lasse dich nicht hängen, Ich kriege dich, Ich decke dir den Rücken, Wissen ist Macht, Freund*in der Natur, Nie wieder, Niemand bleibt zurück, Leg dich mit jemandem in deiner Größe an, Die Show muss weitergehen, Das ist nicht verhandelbar, Wolf im Schafspelz_
 
-##### STEP 8
+##### SCHRITT 8
 
-**Choose Domain Cards.**
+**Wählt eure Domänenkarten.**
 
-Your class has access to two of the nine Domains included in the core set. Choose two cards from your class's domains, which are listed in the upper left of your character sheet. You can take one card from each domain or two from a single domain, whichever you prefer.
+Eure Klasse hat Zugang zu zwei der neun Domänen des Grundsets. Wählt zwei Karten aus den Domänen eurer Klasse, die oben links auf eurem Charakterbogen aufgeführt sind. Ihr könnt je eine Karte aus jeder Domäne oder zwei Karten aus einer einzigen Domäne nehmen, ganz wie ihr mögt.
 
-##### STEP 9
+##### SCHRITT 9
 
-**Create Your Connections.**
+**Stellt Beziehungen her.**
 
-Connections are the relationships between the PCs. To create connections, follow these steps:
+Beziehungen sind die Verbindungen zwischen den SC. Um Beziehungen herzustellen, geht folgendermaßen vor:
 
-- Go around the table and have each player describe their characters to one another—at a minimum, their name, pronouns, character description, experiences, and the answers to their background questions.
-- Discuss potential connections between the PCs using the questions included in the "Connections" section of your character guide as inspiration.
-- Suggest at least one connection between your character and each other player's PC. Accept any suggested connections you want to explore, reject any you don't.
+- Geht reihum und lasst jede spielende Person ihre Charaktere beschreiben – mindestens ihren Namen, ihre Pronomen, die Charakterbeschreibung, ihre Erfahrungen und die Antworten auf ihre Hintergrundfragen.
+- Besprecht mögliche Beziehungen zwischen den SC, wobei euch die Fragen im Abschnitt „Beziehungen“ eures Charaktermerkblatts als Anregung dienen.
+- Schlagt mindestens eine Beziehung zwischen eurem Charakter und jedem anderen SC vor. Akzeptiert alle vorgeschlagenen Beziehungen, die ihr erkunden wollt, und lehnt ab, was ihr nicht wollt.
 
-> _**Note:** A player can reject a suggested connection for any reason, and it's okay if there isn't an established connection between every pair of PCs—you can always discover and develop those relationships through play._
+> _**Hinweis:** Eine spielende Person kann eine vorgeschlagene Beziehung aus beliebigem Grund ablehnen, und es ist in Ordnung, wenn es nicht zwischen jedem SC-Paar eine etablierte Beziehung gibt – ihr könnt diese Beziehungen jederzeit im Spiel entdecken und vertiefen._
 
-## CORE MATERIALS
+## GRUNDMATERIALIEN
 
-### DOMAINS
+### DOMÄNEN
 
-The Daggerheart core set includes 9 Domain Decks, each comprising a collection of cards granting features or special abilities expressing a particular theme.
+Das Daggerheart-Grundset umfasst 9 Domänendecks, die jeweils aus einer Sammlung von Karten bestehen, welche Fähigkeiten oder besondere Effekte zu einem bestimmten Thema verleihen.
 
-**The 9 Domains are:**
+**Die 9 Domänen sind:**
 
-- [Arcana](domains/Arcana.md)
-- [Blade](domains/Blade.md)
-- [Bone](domains/Bone.md)
-- [Codex](domains/Codex.md)
-- [Grace](domains/Grace.md)
-- [Midnight](domains/Midnight.md)
-- [Sage](domains/Sage.md)
-- [Splendor](domains/Splendor.md)
-- [Valor](domains/Valor.md)
+- [Arkana](domaenen/Arkana.md)
+- [Klinge](domaenen/Klinge.md)
+- [Knochen](domaenen/Knochen.md)
+- [Kodex](domaenen/Kodex.md)
+- [Anmut](domaenen/Anmut.md)
+- [Mitternacht](domaenen/Mitternacht.md)
+- [Natur](domaenen/Natur.md)
+- [Leben](domaenen/Leben.md)
+- [Mut](domaenen/Mut.md)
 
-#### CLASS DOMAINS
+#### KLASSENDOMÄNEN
 
-Each class grants access to two domains:
+Jede Klasse gewährt Zugang zu zwei Domänen:
 
-- **Bard:** Codex & Grace
-- **Druid:** Arcana & Sage
-- **Guardian:** Blade & Valor
-- **Ranger:** Bone & Sage
-- **Rogue:** Grace & Midnight
-- **Seraph:** Splendor & Valor
-- **Sorcerer:** Arcana & Midnight
-- **Warrior:** Blade & Bone
-- **Wizard:** Codex & Splendor
+- **Barde*in:** Kodex & Anmut
+- **Druide*in:** Arkana & Natur
+- **Wächter*in:** Klinge & Mut
+- **Waldläufer*in:** Knochen & Natur
+- **Schurke*in:** Anmut & Mitternacht
+- **Seraph:** Leben & Mut
+- **Zauberer*in:** Arkana & Mitternacht
+- **Krieger*in:** Klinge & Knochen
+- **Magier*in:** Kodex & Leben
 
-PCs acquire two 1st-level domain cards at character creation and an additional domain card at or below their level each time they level up.
+SC erwerben bei der Charaktererschaffung zwei Stufe-1-Domänenkarten und jedes Mal, wenn sie eine neue Stufe erreichen, eine weitere Domänenkarte auf oder unter ihrer Stufe.
 
-#### DOMAIN CARDS
+#### DOMÄNENKARTEN
 
-Each domain card provides one or more features your PC can utilize during their adventures. Some domain cards provide moves you can make, such as a unique attack or a spell. Others offer passive effects, new downtime or social encounter abilities, or one-time benefits.
+Jede Domänenkarte bietet eine oder mehrere Fähigkeiten, die euer SC während seiner Abenteuer einsetzen kann. Manche Domänenkarten bieten Züge, die ihr ausführen könnt, etwa einen einzigartigen Angriff oder einen Zauber. Andere bieten passive Effekte, neue Fähigkeiten für Auszeiten oder soziale Begegnungen oder einmalige Vorteile.
 
-###### DOMAIN CARD ANATOMY
+###### AUFBAU EINER DOMÄNENKARTE
 
-Each domain card includes six elements:
+Jede Domänenkarte enthält sechs Elemente:
 
-- **Level.** The number in the top left of the card indicates the card's level. You cannot acquire a domain card with a level higher than your PC's.
-- **Domain.** Beneath the card's level there is a symbol indicating its domain. You can only choose cards from your class's two domains.
-- **Recall Cost.** The number and lightning bolt in the top right of the card shows its Recall Cost. This is the amount of Stress a player must mark to swap this card from their **vault** with a card from their **loadout.** _**Note:** A player can swap domain cards during downtime without paying the domain card's Recall Cost._
-- **Title.** The name of the card.
-- **Type.** The card's **type** is listed in the center above the title. There are three types of domain cards: **abilities, spells,** and **grimoires.** Abilities are typically non-magical in nature, while spells are magical. Grimoires are unique to the Codex domain and grant access to a collection of less potent spells. Some game mechanics only apply to certain types of cards.
-- **Feature.** The text on the bottom half of the card describes its feature(s), including any special rules you need to follow when you use that card.
+- **Stufe.** Die Zahl oben links auf der Karte gibt die Stufe der Karte an. Ihr könnt keine Domänenkarte mit einer höheren Stufe als der eures SC erwerben.
+- **Domäne.** Unterhalb der Stufe der Karte befindet sich ein Symbol, das ihre Domäne angibt. Ihr könnt nur Karten aus den beiden Domänen eurer Klasse wählen.
+- **Rückrufosten.** Die Zahl und der Blitz oben rechts auf der Karte zeigen ihren Rückrufosten. Dies ist die Menge an Stress, die eine spielende Person markieren muss, um diese Karte aus ihrer **Reserve** gegen eine Karte aus ihrer **Auslage** zu tauschen. _**Hinweis:** Eine spielende Person kann Domänenkarten während einer Auszeit kostenlos tauschen, ohne den Rückrufosten der Domänenkarte zu bezahlen._
+- **Titel.** Der Name der Karte.
+- **Typ.** Der **Typ** der Karte wird in der Mitte oberhalb des Titels angegeben. Es gibt drei Arten von Domänenkarten: **Fähigkeiten, Zauber** und **Zauberbücher.** Fähigkeiten sind typischerweise nichtmagischer Natur, während Zauber magisch sind. Zauberbücher sind einzigartig für die Domäne Kodex und gewähren Zugang zu einer Sammlung weniger mächtiger Zauber. Manche Spielmechaniken gelten nur für bestimmte Kartentypen.
+- **Merkmal.** Der Text in der unteren Hälfte der Karte beschreibt ihre Merkmale, einschließlich aller besonderen Regeln, die ihr befolgen müsst, wenn ihr die Karte einsetzt.
 
-###### LOADOUT & VAULT
+###### AUSLAGE UND RESERVE
 
-Your **loadout** is the set of acquired domain cards whose effects your PC can use during play. You can have up to 5 domain cards in your loadout at one time. Once you've acquired six or more domain cards, you must choose five to keep in your loadout; the rest are considered to be in your **vault.** Vault cards are inactive and do not influence play
+Eure **Auslage** ist die Reihe erworbener Domänenkarten, deren Effekte euer SC während des Spiels einsetzen kann. Ihr könnt gleichzeitig bis zu 5 Domänenkarten in eurer Auslage haben. Sobald ihr sechs oder mehr Domänenkarten erworben habt, müsst ihr fünf davon für eure Auslage wählen; der Rest gilt als in eurer **Reserve.** Reservekarten sind inaktiv und beeinflussen das Spiel nicht.
 
-> _**Note:** Your subclass, ancestry, and community cards don't count toward your loadout or vault and are always active and available._
+> _**Hinweis:** Die Karten eurer Subklasse, Abstammung und Gemeinschaft zählen nicht zu eurer Auslage oder Reserve und sind immer aktiv und verfügbar._
 
-At the start of a rest, before using downtime moves, you can freely move cards between your loadout and your vault, so long as your loadout doesn't exceed its five-card maximum.
+Zu Beginn einer Rast, bevor ihr Auszeit-Züge ausführt, könnt ihr Karten frei zwischen eurer Auslage und eurer Reserve hin- und herbewegen, solange eure Auslage ihr Maximum von fünf Karten nicht überschreitet.
 
-To move a card from your vault to your loadout at any other time, you must mark a number of Stress equal to the vaulted card's **Recall Cost** (located in the top right of the card next to the lightning bolt symbol). If your loadout is already full, you must also move a card from your loadout to your vault to make space, though you can do this at no cost.
+Um eine Karte zu einem anderen Zeitpunkt aus eurer Reserve in eure Auslage zu bewegen, müsst ihr Stress in Höhe des **Rückrufostens** der reservierten Karte markieren (oben rechts auf der Karte neben dem Blitzsymbol). Ist eure Auslage bereits voll, müsst ihr außerdem eine Karte aus eurer Auslage in eure Reserve bewegen, um Platz zu schaffen – das könnt ihr kostenlos tun.
 
-When you gain a new domain card at level-up, you can immediately move it into your loadout for free. If your loadout is already full, you must also move a card from your loadout to your vault to make space.
+Wenn ihr beim Stufenaufstieg eine neue Domänenkarte erhaltet, könnt ihr sie sofort kostenlos in eure Auslage legen. Ist eure Auslage bereits voll, müsst ihr auch hier eine Karte aus eurer Auslage in eure Reserve bewegen, um Platz zu schaffen.
 
-###### USAGE LIMITS
+###### NUTZUNGSBEGRENZUNGEN
 
-If a domain card restricts how often it can be used, you can track such limits with whatever method you prefer, such as turning the card sideways, flipping it facedown, or using tokens.
+Beschränkt eine Domänenkarte, wie oft sie eingesetzt werden kann, könnt ihr solche Begrenzungen mit der Methode eurer Wahl nachverfolgen, etwa indem ihr die Karte seitlich dreht, sie umdreht oder Marker verwendet.
 
-> _**Note:** if an effect or ability gives you a number of uses equal to a trait with a modifier of +0 or less, it grants you 0 uses._
+> _**Hinweis:** Gewährt ein Effekt oder eine Fähigkeit eine Anzahl von Nutzungen in Höhe eines Attributs mit einem Modifikator von +0 oder weniger, erhaltet ihr 0 Nutzungen._
 
-### CLASSES
+### KLASSEN
 
-A **class** is a role-based archetype that determines a PC's:
+Eine **Klasse** ist ein rollenbasierter Archetyp, der Folgendes festlegt:
 
-- **Access to Domains:** Each class grants access to two domains; players choose cards from these domains during character creation and when leveling up.
-- **Starting Evasion and Hit Points (HP)**
-- **Starting Items**
-- **Class Feature(s)**
-- **Class Hope Feature,** a class feature that costs 3 Hope to activate.
+- **Zugang zu Domänen:** Jede Klasse gewährt Zugang zu zwei Domänen; Spielende wählen während der Charaktererschaffung und beim Stufenaufstieg Karten aus diesen Domänen.
+- **Ausweichen- und Trefferpunkte-Startwerte (TP)**
+- **Startgegenstände**
+- **Klassenfähigkeit(en)**
+- **Klassen-Hoffnungsfähigkeit,** eine Klassenfähigkeit, deren Aktivierung 3 Hoffnung kostet.
 
-There are 9 classes in the Daggerheart core materials: [Bard](classes/Bard.md), [Druid](classes/Druid.md), [Guardian](classes/Guardian.md), [Ranger](classes/Ranger.md), [Rogue](classes/Rogue.md), [Seraph](classes/Seraph.md), [Sorcerer](classes/Sorcerer.md), [Warrior](classes/Warrior.md), and [Wizard](classes/Wizard.md).
+Es gibt 9 Klassen im Daggerheart-Grundmaterial: [Barde*in](klassen/Barde.md), [Druide*in](klassen/Druide.md), [Wächter*in](klassen/W%C3%A4chter.md), [Waldläufer*in](klassen/Waldl%C3%A4ufer.md), [Schurke*in](klassen/Schurke.md), [Seraph](klassen/Seraph.md), [Zauberer*in](klassen/Zauberer.md), [Krieger*in](klassen/Krieger.md) und [Magier*in](klassen/Magier.md).
 
-##### SUBCLASSES
+##### SUBKLASSEN
 
-Each class is divided into two **subclasses,** each of which further defines and highlights one aspect of its class archetype. Your chosen subclass grants the following:
+Jede Klasse ist in zwei **Subklassen** unterteilt, die jeweils einen Aspekt des Klassenarchetyps weiter definieren und hervorheben. Eure gewählte Subklasse gewährt Folgendes:
 
-- Spellcast Trait: the trait used on all Spellcast rolls.
-- Foundation Feature: a unique starting feature that establishes the identity and strengths of the subclass.
-- Specialization Feature: an advanced feature that can be gained on level up. For some subclasses, the specialization feature grants a new ability; for others, it expands or enhances a feature you already acquired through a class or subclass.
-- Mastery Feature: The mastery feature is a subclass's most powerful feature, which can be gained at higher levels. For some subclasses, the mastery feature unlocks an extraordinary new ability; for others, it's the impressive culmination of their subclass's core feature.
+- Zauberattribut: das Attribut, das bei allen Zauberwürfen verwendet wird.
+- Basismerkmal: ein einzigartiges Startmerkmal, das die Identität und die Stärken der Subklasse etabliert.
+- Spezialisierungsmerkmal: ein fortgeschrittenes Merkmal, das beim Stufenaufstieg erworben werden kann. Bei manchen Subklassen gewährt das Spezialisierungsmerkmal eine neue Fähigkeit; bei anderen erweitert oder verstärkt es eine Fähigkeit, die ihr bereits durch eine Klasse oder Subklasse erworben habt.
+- Meisterschaftsmerkmal: Das Meisterschaftsmerkmal ist das mächtigste Merkmal einer Subklasse und kann auf höheren Stufen erworben werden. Bei manchen Subklassen schaltet das Meisterschaftsmerkmal eine außergewöhnliche neue Fähigkeit frei; bei anderen ist es der beeindruckende Höhepunkt des Kernmerkmals ihrer Subklasse.
 
-The Daggerheart core set includes cards detailing each foundation, specialization, and mastery feature. When you acquire one of these features, take its card for use as a reference during play.
+Das Daggerheart-Grundset enthält Karten, die jedes Basis-, Spezialisierungs- und Meisterschaftsmerkmal beschreiben. Wenn ihr eines dieser Merkmale erwerbt, nehmt seine Karte zur Verwendung während des Spiels.
 
-### ANCESTRIES
+### ABSTAMMUNGEN
 
-**Ancestries** represent your character's lineage, which affects their physical appearance and access to certain special abilities. The following section describes each ancestry in Daggerheart and the characteristics generally shared by members of that ancestry, however, each player decides how much their character aligns with the "standard" or "average" expression of their ancestry.
+**Abstammungen** stehen für die Abstammungslinie eures Charakters, die sein äußeres Erscheinungsbild und den Zugang zu bestimmten besonderen Fähigkeiten beeinflusst. Der folgende Abschnitt beschreibt jede Abstammung in Daggerheart und die Eigenschaften, die Mitglieder dieser Abstammung im Allgemeinen teilen; jede spielende Person entscheidet jedoch selbst, wie stark ihr Charakter der „Standard“- oder „durchschnittlichen“ Ausprägung ihrer Abstammung entspricht.
 
-In Daggerheart, the term "people" is used to refer to all ancestries, as individuals from all lineages possess unique characteristics and cultures, as well as personhood.
+In Daggerheart wird der Begriff „Volk“ verwendet, um sich auf alle Abstammungen zu beziehen, da Personen aller Abstammungslinien einzigartige Eigenschaften und Kulturen sowie Persönlichkeit besitzen.
 
-Some ancestries are described using the term "humanoid." This does not imply any genetic relation to "humans," which is a distinct ancestry within Daggerheart. Instead, it refers to the set of physical characteristics humans will recognize from their own anatomy, such as bipedal movement, upright posture, facial layout, and more. These traits vary by ancestry and individual, though "humanoid" should still provide a useful frame of reference.
+Manche Abstammungen werden mit dem Begriff „humanoid“ beschrieben. Das impliziert keine genetische Verwandtschaft mit „Menschen“, die innerhalb von Daggerheart eine eigene Abstammung darstellen. Stattdessen bezieht es sich auf die Reihe körperlicher Merkmale, die Menschen aus ihrer eigenen Anatomie kennen, etwa zweibeinige Fortbewegung, aufrechte Haltung, Gesichtsanordnung und mehr. Diese Merkmale variieren je nach Abstammung und Individuum, obwohl „humanoid“ weiterhin einen nützlichen Bezugsrahmen bieten sollte.
 
-The core ruleset includes the following ancestries: [Clank](ancestries/Clank.md), [Drakona](ancestries/Drakona.md), [Dwarf](ancestries/Dwarf.md), [Elf](ancestries/Elf.md), [Faerie](ancestries/Faerie.md), [Faun](ancestries/Faun.md), [Firbolg](ancestries/Firbolg.md), [Fungril](ancestries/Fungril.md), [Galapa](ancestries/Galapa.md), [Giant](ancestries/Giant.md), [Goblin](ancestries/Goblin.md), [Halfling](ancestries/Halfling.md), [Human](ancestries/Human.md), [Infernis](ancestries/Infernis.md), [Katari](ancestries/Katari.md), [Orc](ancestries/Orc.md), [Ribbet](ancestries/Ribbet.md), [Simiah](ancestries/Simiah.md), and Mixed Ancestry.
+Das Kernregelwerk enthält die folgenden Abstammungen: [Klonk](abstammungen/Klonk.md), [Drakona](abstammungen/Drakona.md), [Zwerg*in](abstammungen/Zwerg.md), [Elf*e](abstammungen/Elf.md), [Fee](abstammungen/Fee.md), [Faun](abstammungen/Faun.md), [Firbolg](abstammungen/Firbolg.md), [Fungril](abstammungen/Fungril.md), [Galapa](abstammungen/Galapa.md), [Riese*in](abstammungen/Riese.md), [Goblin](abstammungen/Goblin.md), [Halbling](abstammungen/Halbling.md), [Mensch](abstammungen/Mensch.md), [Infernis](abstammungen/Infernis.md), [Katari](abstammungen/Katari.md), [Ork*in](abstammungen/Ork.md), [Quak](abstammungen/Quak.md), [Simiah](abstammungen/Simiah.md) und Gemischte Abstammung.
 
-###### ANCESTRY FEATURES
+###### ABSTAMMUNGSFÄHIGKEITEN
 
-Each ancestry grants two **ancestry features.** While some features (such as the ability to fly) are implicitly tied to an ancestry's anatomy, players determine their characters' physical form. Work with the GM to re-flavor any implied traits that don't align with your character concept.
+Jede Abstammung gewährt zwei **Abstammungsfähigkeiten.** Während einige Fähigkeiten (wie die Fähigkeit zu fliegen) implizit mit der Anatomie einer Abstammung verbunden sind, bestimmen die Spielenden die körperliche Form ihrer Charaktere. Arbeitet mit der SL zusammen, um alle impliziten Merkmale, die nicht zu eurem Charakterkonzept passen, neu zu beschreiben.
 
-If you'd like to make a character who combines more than one ancestry, see "Mixed Ancestry."
+Wenn ihr einen Charakter erschaffen möchtet, der mehr als eine Abstammung verbindet, siehe „Gemischte Abstammung“.
 
-#### MIXED ANCESTRY
+#### GEMISCHTE ABSTAMMUNG
 
-Families within the world of Daggerheart are as unique as the peoples and cultures that inhabit it. Anyone's appearance and abilities can be shaped by blood, magic, proximity, or a variety of other factors.
+Familien in der Welt von Daggerheart sind so einzigartig wie die Völker und Kulturen, die sie bewohnen. Das Erscheinungsbild und die Fähigkeiten jeder Person können durch Blut, Magie, Nähe oder eine Vielzahl anderer Faktoren geprägt sein.
 
-If you decide that your character is a descendant of multiple ancestries and you want to mechanically represent that in the game, use the steps below:
+Wenn ihr entscheidet, dass euer Charakter von mehreren Abstammungen abstammt, und ihr das regeltechnisch im Spiel darstellen möchtet, geht folgendermaßen vor:
 
-1. **Determine Ancestry Combination.** When you choose an ancestry at character creation, write down how your character identifies themself in the Heritage section of your character sheet. For example, if your character is descended from both goblins and orcs, you could use a hybridized term, such as "goblin-orc," to describe your ancestry, list only the ancestry you more closely identify with (e.g., just "goblin" or just "orc"), or invent a new term, such as "toothling."
-2. **Choose Ancestry Features.** Work with your GM to choose two features from the ancestries in your character's lineage. You must choose the first feature from one ancestry and the second from another. Write both down on a notecard you can keep with your other cards or next to your character sheet.
+1. **Abstammungskombination bestimmen.** Wenn ihr bei der Charaktererschaffung eine Abstammung wählt, notiert im Herkunftsabschnitt eures Charakterbogens, wie euer Charakter sich selbst identifiziert. Stammt euer Charakter beispielsweise von Goblins und Orks ab, könnt ihr einen hybriden Begriff wie „Goblin-Ork“ verwenden, um seine Abstammung zu beschreiben, nur die Abstammung angeben, der ihr euch näher zugehörig fühlt (etwa nur „Goblin“ oder nur „Ork“), oder einen neuen Begriff erfinden, etwa „Zahnling“.
+2. **Abstammungsfähigkeiten wählen.** Wählt zusammen mit der SL zwei Fähigkeiten aus den Abstammungen der Linie eures Charakters. Ihr müsst die erste Fähigkeit aus einer Abstammung und die zweite aus einer anderen wählen. Notiert beide auf einer Notizkarte, die ihr zu euren anderen Karten oder neben euren Charakterbogen legen könnt.
 
-> _For example, if you are making a goblin-orc, you might take the "Surefooted" and "Tusks" features or the "Sturdy" and "Danger Sense" features. You can't take both the "Surefooted" and "Sturdy" features, because these are both the first features listed on their respective ancestry cards._
+> _Wenn ihr zum Beispiel einen Goblin-Ork erschafft, könntet ihr die Fähigkeiten „Sicherer Tritt“ und „Hauer“ oder „Stämmig“ und „Gefahrensinn“ nehmen. Ihr könnt nicht sowohl „Sicherer Tritt“ als auch „Stämmig“ nehmen, weil beides die ersten Fähigkeiten auf ihren jeweiligen Abstammungskarten sind._
 
-Your character's heritage might include more than two ancestries, but you still only choose features from two. You can represent additional ancestries through their appearance or backstory.
+Die Herkunft eures Charakters kann mehr als zwei Abstammungen umfassen, aber ihr wählt weiterhin nur Fähigkeiten aus zwei. Weitere Abstammungen könnt ihr durch ihr Erscheinungsbild oder ihre Vorgeschichte darstellen.
 
-### COMMUNITIES
+### GEMEINSCHAFTEN
 
-Communities represent a key aspect of the **culture, class,** or **environment of origin** that has had the most influence over your character's upbringing.
+Gemeinschaften stehen für einen zentralen Aspekt der **Kultur, Klasse** oder **Herkunftsumgebung**, die die Erziehung eures Charakters am stärksten geprägt hat.
 
-Your character's community grants them a **community feature.** Each community card also lists six adjectives you can use as inspiration to create your character's personality, their relationship to their peers, their attitude toward their upbringing, or the demeanor with which they interact with the rest of the party.
+Die Gemeinschaft eures Charakters gewährt ihm eine **Gemeinschaftsfähigkeit.** Jede Gemeinschaftskarte listet außerdem sechs Adjektive auf, die ihr als Inspiration nutzen könnt, um die Persönlichkeit eures Charakters, sein Verhältnis zu seinen Mitmenschen, seine Einstellung zu seiner Erziehung oder das Auftreten zu erschaffen, mit dem er mit dem Rest der Gruppe interagiert.
 
-The core ruleset includes the following communities: [Highborne](communities/Highborne.md), [Loreborne](communities/Loreborne.md), [Orderborne](communities/Orderborne.md), [Ridgeborne](communities/Ridgeborne.md), [Seaborne](communities/Seaborne.md), [Slyborne](communities/Slyborne.md), [Underborne](communities/Underborne.md), [Wanderborne](communities/Wanderborne.md), [Wildborne](communities/Wildborne.md).
+Das Kernregelwerk enthält die folgenden Gemeinschaften: [Von den Noblen](gemeinschaften/Von%20den%20Noblen.md), [Von den Weisen](gemeinschaften/Von%20den%20Weisen.md), [Von der Ordnung](gemeinschaften/Von%20der%20Ordnung.md), [Aus den Bergen](gemeinschaften/Aus%20den%20Bergen.md), [Von den Wassern](gemeinschaften/Von%20den%20Wassern.md), [Aus den Schatten](gemeinschaften/Aus%20den%20Schatten.md), [Aus den Höhlen](gemeinschaften/Aus%20den%20H%C3%B6hlen.md), [Von den Wegen](gemeinschaften/Von%20den%20Wegen.md), [Aus der Wildnis](gemeinschaften/Aus%20der%20Wildnis.md).
 
-## CORE MECHANICS
+## GRUNDMECHANIKEN
 
-### FLOW OF THE GAME
+### DER SPIELFLUSS
 
-Daggerheart is a conversation. The GM describes fictional scenarios involving the PCs, and the players take turns describing how their characters react. The goal of every person at the table is to build upon everyone else's ideas and collaboratively tell a satisfying story. The system facilitates this collaborative process by providing structure to the conversation and mechanics for resolving moments of tension where fate or fortune determine the outcome of events.
+Daggerheart ist ein Gespräch. Die SL beschreibt fiktive Szenarien mit den SC, und die Spielenden beschreiben abwechselnd, wie ihre Charaktere reagieren. Das Ziel aller am Tisch ist es, auf den Ideen der anderen aufzubauen und gemeinsam eine befriedigende Geschichte zu erzählen. Das System erleichtert diesen kollaborativen Prozess, indem es dem Gespräch eine Struktur gibt und Mechaniken zur Auflösung von Spannungsmomenten bereitstellt, in denen Schicksal oder Glück den Ausgang der Ereignisse bestimmen.
 
-#### PLAYER PRINCIPLES & BEST PRACTICES
+#### PRINZIPIEN UND BEWÄHRTE PRAKTIKEN FÜR SPIELENDE
 
-To get the most out of Daggerheart, we recommend players keep the following principles and practices in mind throughout each session:
+Um das Beste aus Daggerheart herauszuholen, empfehlen wir, dass Spielende die folgenden Prinzipien und Praktiken während jeder Spielsitzung im Kopf behalten:
 
-##### PRINCIPLES
+##### PRINZIPIEN
 
-- Be a fan of your character and their journey.
-- Spotlight your friends.
-- Address the characters and address the players.
-- Build the world together.
-- Play to find out what happens.
-- Hold on gently.
+- Seid ein Fan eures Charakters und seiner Reise.
+- Lasst die anderen glänzen.
+- Sprecht die Charaktere an und sprecht die Spielenden an.
+- Baut die Welt gemeinsam auf.
+- Spielt, um herauszufinden, was passiert.
+- Seid flexibel.
 
-##### BEST PRACTICES
+##### BEWÄHRTE PRAKTIKEN
 
-- Embrace danger.
-- Use your resources.
-- Tell the story.
-- Discover your character.
+- Nehmt Gefahren an.
+- Nutzt eure Ressourcen.
+- Erzählt die Geschichte.
+- Entdeckt euren Charakter.
 
-> _For more information, see the Daggerheart Core Rulebook, pages 9 and 108._
+> _Weitere Informationen findet ihr im Daggerheart-Grundregelwerk auf den Seiten 9 und 108._
 
-### CORE GAMEPLAY LOOP
+### DER ZENTRALE SPIELABLAUF
 
-The **core gameplay loop** is the procedure that drives every scene, both in and out of combat:
+Der **zentrale Spielablauf** ist das Verfahren, das jede Szene antreibt – sowohl im Kampf als auch außerhalb:
 
-##### STEP 1: SET THE SCENE
+##### SCHRITT 1: DIE SZENE AUFBAUEN
 
-The GM describes a scenario, establishing the PCs' surroundings and any dangers, NPCs, or other important details the characters would notice.
+Die SL beschreibt ein Szenario und legt dabei die Umgebung der SC sowie alle Gefahren, NSC oder andere wichtige Details fest, die die Charaktere bemerken würden.
 
-##### STEP 2: ASK AND ANSWER QUESTIONS
+##### SCHRITT 2: FRAGEN STELLEN UND BEANTWORTEN
 
-The players ask clarifying questions to explore the scene more deeply and gather information that could inform their characters' actions. The GM responds to these questions by giving the players information their characters could easily obtain, or by asking questions of their own to the players. The players also respond to any questions the GM poses to them. In this way, the table builds out the fiction collaboratively.
+Die Spielenden stellen klärende Fragen, um die Szene tiefer zu erkunden und Informationen zu sammeln, die die Handlungen ihrer Charaktere beeinflussen könnten. Die SL beantwortet diese Fragen, indem sie den Spielenden Informationen gibt, die ihre Charaktere leicht erhalten könnten, oder indem sie selbst Fragen an die Spielenden stellt. Die Spielenden beantworten auch alle Fragen, die die SL ihnen stellt. Auf diese Weise baut die Spielrunde die Geschichte gemeinsam auf.
 
-##### STEP 3: BUILD ON THE FICTION
+##### SCHRITT 3: AUF DER GESCHICHTE AUFBAUEN
 
-As the scene develops, the players find opportunities to take action—problems to solve, obstacles to overcome, mysteries to investigate, and so on. The players describe how their characters proceed; if their proposed actions carry no chance of failure (or if failure would be boring), they automatically succeed. But if the outcome of their action is unknown, the GM calls for an action roll. Either way, the table works the outcome into the story and moves the fiction forward, narrating how the PC's actions have changed things.
+Während sich die Szene entwickelt, finden die Spielenden Gelegenheiten zum Handeln – Probleme, die es zu lösen gilt, Hindernisse, die es zu überwinden gilt, Geheimnisse, die es zu untersuchen gilt, und so weiter. Die Spielenden beschreiben, wie ihre Charaktere vorgehen; wenn ihre vorgeschlagenen Aktionen keine Chance des Scheiterns bergen (oder wenn ein Scheitern langweilig wäre), gelingen sie automatisch. Ist der Ausgang ihrer Aktion jedoch unbekannt, verlangt die SL einen Aktionswurf. In beiden Fällen arbeitet die Spielrunde das Ergebnis in die Geschichte ein und bewegt die Geschichte voran, indem sie erzählt, wie die Handlungen der SC die Dinge verändert haben.
 
-##### STEP 4: GO BACK TO STEP 1
+##### SCHRITT 4: ZURÜCK ZU SCHRITT 1
 
-The process repeats from the beginning, with the GM relaying any updated details or material changes to the players. This process continues until the end of the scene is triggered by a mechanic or arrives organically.
+Der Prozess wiederholt sich von vorn, wobei die SL den Spielenden alle aktualisierten Details oder wesentlichen Veränderungen mitteilt. Dieser Prozess setzt sich fort, bis das Ende der Szene durch eine Mechanik ausgelöst wird oder sich organisch ergibt.
 
-### THE SPOTLIGHT
+### DER FOKUS
 
-The **spotlight** is a symbol that represents the table's attention—and therefore the immediate focus of both the narrative and the game mechanics. Any time a character or player becomes the focus of a scene, they "are in the spotlight" or "have the spotlight."
+Der **Fokus** ist ein Symbol, das die Aufmerksamkeit der Spielrunde darstellt – und damit die unmittelbare Mitte sowohl der Geschichte als auch der Spielmechaniken. Jedes Mal, wenn ein Charakter oder eine spielende Person zum Mittelpunkt einer Szene wird, „steht sie im Fokus“ oder „hat den Fokus“.
 
-The spotlight moves around the table organically as scenes unfold unless a mechanical trigger determines where the spotlight goes next. For example, when a player fails an action roll, the mechanics prompt the GM to seize the spotlight and make a GM move.
+Der Fokus wandert im Verlauf der Szenen natürlich um den Tisch, es sei denn, ein mechanischer Auslöser bestimmt, wohin der Fokus als Nächstes geht. Wenn zum Beispiel eine spielende Person einen Aktionswurf verpatzt, veranlassen die Mechaniken die SL, den Fokus an sich zu reißen und einen SL-Zug auszuführen.
 
-### TURN ORDER & ACTION ECONOMY
+### ZUGREIHENFOLGE UND AKTIONSÖKONOMIE
 
-Daggerheart's turns don't follow a traditional, rigid format: there is no explicit initiative mechanic and characters don't have a set number of actions they can take or things they can do before the spotlight passes to someone else. A player with the spotlight describes what their character does and the spotlight simply swings to whoever:
+Die Züge von Daggerheart folgen keinem traditionellen, starren Format: Es gibt keine ausdrückliche Initiative-Mechanik, und Charaktere haben keine feste Anzahl von Aktionen oder Dingen, die sie tun können, bevor der Fokus an jemand anderen übergeht. Eine spielende Person mit dem Fokus beschreibt, was ihr Charakter tut, und der Fokus wechselt einfach zu wem auch immer:
 
-1. the fiction would naturally turn it toward
-2. hasn't had the focus in a while, or
-3. a triggered mechanic puts it on
+1. die Geschichte ihn auf natürliche Weise hinführt,
+2. wer schon länger nicht im Mittelpunkt stand, oder
+3. auf wen eine ausgelöste Mechanik ihn lenkt.
 
-> **Optional: Spotlight Tracker Tool**
+> **Optional: Fokus-Marker-Werkzeug**
 >
-> If your group prefers a more traditional action economy, you can use tokens to track how many times a player has had the spotlight: At the start of a session or scene, each player adds a certain number of tokens (we recommend 3) to their character sheet and removes a token each time they take an action. If the spotlight would swing to someone without any tokens, it swings to someone else instead. Once every player has used all their available tokens, players refill their character sheet with the same number of tokens as before, then continue playing.
+> Wenn eure Gruppe eine traditionellere Aktionsökonomie bevorzugt, könnt ihr Marker verwenden, um nachzuverfolgen, wie oft eine spielende Person im Fokus stand: Zu Beginn einer Spielsitzung oder Szene legt jede spielende Person eine bestimmte Anzahl Marker (wir empfehlen 3) auf ihren Charakterbogen und entfernt jedes Mal einen Marker, wenn sie eine Aktion ausführt. Würde der Fokus auf jemanden ohne Marker übergehen, wechselt er stattdessen zu jemand anderem. Sobald alle Spielenden alle ihre verfügbaren Marker verbraucht haben, füllen sie ihren Charakterbogen wieder mit derselben Anzahl Marker wie zuvor auf und spielen weiter.
 
-### MAKING MOVES & TAKING ACTION
+### ZÜGE MACHEN UND AKTIONEN AUSFÜHREN
 
-Any time a character does something to advance the story, such as speaking with another character, interacting with the environment, making an attack, casting a spell, or using a class feature, they are making a move.
+Jedes Mal, wenn ein Charakter etwas tut, um die Geschichte voranzubringen – etwa mit einem anderen Charakter spricht, mit der Umgebung interagiert, einen Angriff ausführt, einen Zauber wirkt oder eine Klassenfähigkeit einsetzt –, macht er einen Zug.
 
-##### ACTION ROLLS
+##### AKTIONSWÜRFE
 
-Any move where success would be trivial or failure would be boring automatically succeeds, but any move that's dicult to accomplish or risky to attempt triggers an **action roll.**
+Jeder Zug, bei dem der Erfolg trivial wäre oder das Scheitern langweilig, gelingt automatisch, aber jeder Zug, der schwer zu bewerkstelligen oder riskant ist, löst einen **Aktionswurf** aus.
 
-##### OVERVIEW
+##### ÜBERBLICK
 
-All action rolls require a pair of d12s called **Duality Dice.** These are two visually distinct twelve-sided dice, with one die representing Hope and the other representing Fear.
+Alle Aktionswürfe erfordern ein Paar W12, die **Dualwürfel** genannt werden. Es sind zwei optisch unterscheidbare zwölfseitige Würfel, wobei einer für Hoffnung und einer für Furcht steht.
 
-To make an action roll, you roll the Duality Dice, sum the results, apply any relevant modifiers, and compare the total to a Difficulty number to determine the outcome:
+Um einen Aktionswurf auszuführen, würfelt ihr die Dualwürfel, summiert die Ergebnisse, wendet alle passenden Modifikatoren an und vergleicht die Summe mit einem Schwierigkeitsgrad, um den Ausgang zu bestimmen:
 
-- **Success with Hope:** If your total meets or beats the Difficulty AND your Hope Die shows a higher result than your Fear Die, you rolled a "Success with Hope." You succeed and gain a Hope.
-- **Success with Fear:** If your total meets or beats the Difficulty AND your Fear Die shows a higher result than your Hope Die, you rolled a "Success with Fear." You succeed with a cost or complication, but the GM gains a Fear.
-- **Failure with Hope:** If your total is less than the Difficulty AND your Hope Die shows a higher result than your Fear Die, you rolled a "Failure with Hope." You fail with a minor consequence and gain a Hope, then the spotlight swings to the GM.
-- **Failure with Fear:** If your total is less than the Difficulty AND your Fear Die shows a higher result than your Hope Die, you rolled a "Failure with Fear." You fail with a major consequence and the GM gains a Fear, then the spotlight swings to the GM.
-- **Critical Success:** If the Duality Dice show matching results, you rolled a "Critical Success" ("Crit"). You automatically succeed with a bonus, gain a Hope, and clear a Stress. If this was an attack roll, you deal critical damage.
-- _Note: A Critical Success counts as a roll "with Hope."_
+- **Erfolg mit Hoffnung:** Erreicht oder übertrifft eure Summe den Schwierigkeitsgrad UND zeigt euer Hoffnungswürfel ein höheres Ergebnis als euer Furchtwürfel, habt ihr einen „Erfolg mit Hoffnung“ erzielt. Ihr habt Erfolg und erhaltet 1 Hoffnung.
+- **Erfolg mit Furcht:** Erreicht oder übertrifft eure Summe den Schwierigkeitsgrad UND zeigt euer Furchtwürfel ein höheres Ergebnis als euer Hoffnungswürfel, habt ihr einen „Erfolg mit Furcht“ erzielt. Ihr habt um den Preis einer Konsequenz oder Komplikation Erfolg, aber die SL erhält 1 Furcht.
+- **Misserfolg mit Hoffnung:** Liegt eure Summe unter dem Schwierigkeitsgrad UND zeigt euer Hoffnungswürfel ein höheres Ergebnis als euer Furchtwürfel, habt ihr einen „Misserfolg mit Hoffnung“ erzielt. Ihr scheitert mit einer geringfügigen Konsequenz und erhaltet 1 Hoffnung, dann geht der Fokus an die SL über.
+- **Misserfolg mit Furcht:** Liegt eure Summe unter dem Schwierigkeitsgrad UND zeigt euer Furchtwürfel ein höheres Ergebnis als euer Hoffnungswürfel, habt ihr einen „Misserfolg mit Furcht“ erzielt. Ihr scheitert mit einer schwerwiegenden Konsequenz und die SL erhält 1 Furcht, dann geht der Fokus an die SL über.
+- **Kritischer Erfolg:** Zeigen die Dualwürfel übereinstimmende Ergebnisse, habt ihr einen „Kritischen Erfolg“ („Krit“) erzielt. Ihr habt automatisch mit einem Bonus Erfolg, erhaltet 1 Hoffnung und löscht 1 Stress. Handelte es sich um einen Angriffswurf, fügt ihr kritischen Schaden zu.
+- _Hinweis: Ein Kritischer Erfolg gilt als Wurf „mit Hoffnung“._
 
-After resolving the action roll, the table works together to weave the outcome into the narrative and play continues.
+Nach der Auflösung des Aktionswurfs arbeitet die Spielrunde zusammen, um das Ergebnis in die Geschichte einzuweben, und das Spiel geht weiter.
 
-###### FAILING FORWARD
+###### MISSERFOLGE TREIBEN DIE HANDLUNG VORAN
 
-In Daggerheart, every time you roll the dice, the scene changes in some way. There is no such thing as a roll where "nothing happens," because the fiction constantly evolves based on the successes and failures of the characters.
+In Daggerheart verändert sich die Szene bei jedem Würfelwurf auf irgendeine Weise. Es gibt keinen Wurf, bei dem „nichts passiert“, weil sich die Geschichte ständig auf der Grundlage der Erfolge und Misserfolge der Charaktere weiterentwickelt.
 
-##### PROCEDURE
+##### ABLAUF
 
-The following steps describe in more detail the procedure that all action rolls utilize:
+Die folgenden Schritte beschreiben detaillierter den Ablauf, den alle Aktionswürfe verwenden:
 
-###### STEP 1: PICK AN APPROPRIATE TRAIT
+###### SCHRITT 1: EIN PASSENDES ATTRIBUT WÄHLEN
 
-Some actions and effects specify in their description which trait applies to the roll; otherwise, the GM tells the acting player which character trait best applies to the action being attempted. If more than one trait could apply to the roll, the GM chooses or lets the acting player decide.
+Manche Aktionen und Effekte geben in ihrer Beschreibung an, welches Attribut für den Wurf gilt; andernfalls sagt die SL der handelnden spielenden Person, welches Charakterattribut am besten auf die versuchte Aktion zutrifft. Könnten mehr als ein Attribut für den Wurf in Frage kommen, wählt die SL oder lässt die handelnde spielende Person entscheiden.
 
-###### STEP 2: DETERMINE THE DIFFICULTY
+###### SCHRITT 2: DEN SCHWIERIGKEITSGRAD BESTIMMEN
 
-Some actions and features say in their description what the Difficulty is. Otherwise, the GM determines the Difficulty based on the scenario. The GM can choose whether to share the Difficulty with the table. In either case, the GM should communicate the potential consequences of failure to the acting player.
+Manche Aktionen und Fähigkeiten geben in ihrer Beschreibung an, wie hoch der Schwierigkeitsgrad ist. Andernfalls legt die SL den Schwierigkeitsgrad auf der Grundlage des Szenarios fest. Die SL kann entscheiden, ob sie den Schwierigkeitsgrad mit der Spielrunde teilt. In jedem Fall sollte die SL der handelnden spielenden Person die möglichen Konsequenzen eines Scheiterns mitteilen.
 
-###### STEP 3: APPLY EXTRA DICE AND MODIFIERS
+###### SCHRITT 3: ZUSÄTZLICHE WÜRFEL UND MODIFIKATOREN ANWENDEN
 
-The acting player decides whether to Utilize an Experience or activate other effects, then, if applicable, adds the appropriate tokens and dice (such as advantage or Rally dice) to their dice pool.
+Die handelnde spielende Person entscheidet, ob sie eine Erfahrung nutzt oder andere Effekte aktiviert, und fügt dann, falls zutreffend, die passenden Marker und Würfel (etwa Vorteils- oder Rally-Würfel) ihrem Würfelpool hinzu.
 
-> _**Note:** Unless an action, ability, or feature specifically allows for it, a player must declare the use of any Experiences, extra dice, or other modifiers before they roll._
+> _**Hinweis:** Sofern eine Aktion, Fähigkeit oder Eigenschaft es nicht ausdrücklich erlaubt, muss eine spielende Person die Verwendung von Erfahrungen, zusätzlichen Würfeln oder anderen Modifikatoren ankündigen, bevor sie würfelt._
 
-###### STEP 4: ROLL THE DICE
+###### SCHRITT 4: DIE WÜRFEL WERFEN
 
-The acting player rolls their entire dice pool and announces the results in the format of "[total result] with [Hope/Fear]" or "Critical Success!" in the case of matching Duality Dice.
+Die handelnde spielende Person würfelt ihren gesamten Würfelpool und verkündet die Ergebnisse im Format „[Gesamtergebnis] mit [Hoffnung/Furcht]“ oder „Kritischer Erfolg!“, falls die Dualwürfel übereinstimmen.
 
-> _**Example:** A player is making an action roll with a +1 in the relevant trait and no other modifiers; they roll the Duality Dice and get a result of 5 on their Hope Die and 7 on their Fear Die, then announce "I rolled a 13 with Fear!"_
+> _**Beispiel:** Eine spielende Person führt einen Aktionswurf mit +1 im passenden Attribut und ohne andere Modifikatoren aus; sie würfelt die Dualwürfel und erzielt eine 5 auf ihrem Hoffnungswürfel und eine 7 auf ihrem Furchtwürfel, dann verkündet sie „Ich habe eine 13 mit Furcht gewürfelt!“_
 
-##### STEP 5: RESOLVE THE OUTCOME
+##### SCHRITT 5: DEN AUSGANG AUFLÖSEN
 
-The active player and the GM work together, along with the suggestions and support of the rest of the table, to resolve the outcome of the action.
+Die aktive spielende Person und die SL arbeiten zusammen – mit Vorschlägen und Unterstützung des Rests der Spielrunde –, um den Ausgang der Aktion aufzulösen.
 
-#### GM MOVES AND ADVERSARY ACTIONS
+#### SL-ZÜGE UND GEGNERISCHE AKTIONEN
 
-GMs also make moves. They should consider making a move when a player does one of the following things:
+Auch die SL macht Züge. Sie sollte erwägen, einen Zug zu machen, wenn eine spielende Person Folgendes tut:
 
-- Rolls with Fear on an action roll.
-- Fails an action roll.
-- Does something that would have consequences.
-- Gives them a golden opportunity.
-- Looks to them for what happens next.
+- Mit Furcht auf einen Aktionswurf würfelt.
+- Einen Aktionswurf verpatzt.
+- Etwas tut, das Konsequenzen haben würde.
+- Ihr eine goldene Gelegenheit bietet.
+- Zu ihr aufschaut, um zu erfahren, was als Nächstes geschieht.
 
-After the GM turn is done, the spotlight goes back to the PCs.
+Nachdem der SL-Zug beendet ist, geht der Fokus zurück an die SC.
 
-Many adversaries and environments have **Fear Features**, especially powerful or consequential moves that the GM must spend Fear to activate.
+Viele Gegner*innen und Schauplätze haben **Furchtfähigkeiten** – besonders mächtige oder folgenreiche Züge, zu deren Aktivierung die SL Furcht ausgeben muss.
 
-> _**Note:** This Fear is in addition to any Fear the GM has previously spent to seize the spotlight or activate another action or ability._
+> _**Hinweis:** Diese Furcht kommt zu jeder Furcht hinzu, die die SL zuvor ausgegeben hat, um den Fokus zu übernehmen oder eine andere Aktion oder Fähigkeit zu aktivieren._
 
-#### ADVERSARY ACTIONS
+#### GEGNERISCHE AKTIONEN
 
-When play passes to the GM, the GM can make a GM move to spotlight an adversary. A spotlighted adversary can:
+Wenn das Spiel an die SL übergeht, kann die SL einen SL-Zug machen, um einen gegnerischen Charakter in den Fokus zu rücken. Ein im Fokus stehender gegnerischer Charakter kann:
 
-- Move within Close range and make a standard attack
-- Move within Close range and use an adversary action
-- Clear a condition
-- Sprint within Far or Very Far range on the battlefield
-- Do anything else the fiction demands or the GM deems appropriate
+- Sich innerhalb kurzer Distanz bewegen und einen Standardangriff ausführen
+- Sich innerhalb kurzer Distanz bewegen und eine gegnerische Aktion einsetzen
+- Einen Zustand löschen
+- Über weite oder sehr weite Distanz über das Schlachtfeld sprinten
+- Alles andere tun, was die Geschichte verlangt oder die SL für angemessen hält
 
-The GM can spend additional Fear to spotlight additional adversaries. Once the GM has finished, the spotlight swings back to the PCs.
+Die SL kann zusätzliche Furcht ausgeben, um weitere gegnerische Charaktere in den Fokus zu rücken. Sobald die SL fertig ist, schwingt der Fokus zurück zu den SC.
 
-#### SPECIAL ROLLS
+#### BESONDERE WÜRFE
 
-Some rolls have unique specifications or otherwise modify the action roll procedure: trait rolls, Spellcast Rolls, attack rolls, and damage rolls. Unless otherwise noted, you can apply any bonus, modifier, or effect to a special roll as if it were a standard action roll.
+Manche Würfe haben besondere Anforderungen oder modifizieren den Ablauf von Aktionswürfen: Attributswürfe, Zauberwürfe, Angriffswürfe und Schadenswürfe. Sofern nicht anders angegeben, könnt ihr jeden Bonus, Modifikator oder Effekt auf einen besonderen Wurf anwenden, als wäre er ein normaler Aktionswurf.
 
-###### TRAIT ROLLS
+###### ATTRIBUTSWÜRFE
 
-An action roll that specifies which character trait applies to it is called a **trait roll.** In the text of a feature or effect, a trait roll is referenced with the format "[Trait] Roll (Difficulty)" (e.g., "Agility Roll (12)"). If the text of an effect doesn't specify a trait roll's Difficulty, the GM sets the Difficulty based on the circumstances.
+Ein Aktionswurf, der angibt, welches Charakterattribut für ihn gilt, wird **Attributswurf** genannt. Im Text einer Fähigkeit oder eines Effekts wird ein Attributswurf im Format „[Attribut]swurf (Schwierigkeitsgrad)“ angegeben (z. B. „Agilitätswurf (12)“). Gibt der Text eines Effekts keinen Schwierigkeitsgrad für einen Attributswurf an, legt die SL den Schwierigkeitsgrad anhand der Umstände fest.
 
-Features and effects that affect a trait roll also affect any action roll that uses the same trait, including attack rolls, Spellcast rolls, and standard action rolls.
+Fähigkeiten und Effekte, die einen Attributswurf beeinflussen, wirken sich auch auf jeden Aktionswurf aus, der dasselbe Attribut verwendet – einschließlich Angriffswürfen, Zauberwürfen und normalen Aktionswürfen.
 
-> **Example:** The katari's ancestry feature "Feline Instincts," which allows the katari to reroll an Agility Roll, can also be used on a standard action roll using Agility to traverse dangerous terrain or on an attack roll made with a weapon that uses Agility.
+> **Beispiel:** Die Katari-Abstammungsfähigkeit „Katzeninstinkte“, die es dem Katari erlaubt, einen Agilitätswurf neu zu würfeln, kann auch für einen normalen Aktionswurf mit Agilität verwendet werden, um gefährliches Gelände zu durchqueren, oder für einen Angriffswurf mit einer Waffe, die Agilität verwendet.
 
-###### SPELLCAST ROLLS
+###### ZAUBERWÜRFE
 
-**Spellcast Rolls** are trait rolls that require you to use your Spellcast trait. Your Spellcast trait, if you have one, is determined by your subclass.
+**Zauberwürfe** sind Attributswürfe, bei denen ihr euer Zauberattribut verwenden müsst. Euer Zauberattribut wird – falls ihr eines habt – durch eure Subklasse bestimmt.
 
-Spellcast Rolls are only made when a character uses a feature that requires one. A successful Spellcast Roll activates the effect as described by the feature.
+Zauberwürfe werden nur dann ausgeführt, wenn ein Charakter eine Fähigkeit einsetzt, die einen solchen Wurf erfordert. Ein erfolgreicher Zauberwurf aktiviert den Effekt, wie von der Fähigkeit beschrieben.
 
-> _**Notes:**_
+> _**Hinweise:**_
 >
-> _A Spellcast Roll that can damage a target is also considered an attack roll._
+> _Ein Zauberwurf, der einem Ziel Schaden zufügen kann, gilt auch als Angriffswurf._
 >
-> _When you cast a spell, the text tells you when the effect ends. The GM can spend a Fear to end a temporary effect. If your spell doesn't specify when it ends, it ends when you choose or at a natural moment of the story. You can choose to end your spell early._
+> _Wenn ihr einen Zauber wirkt, sagt euch der Text, wann der Effekt endet. Die SL kann 1 Furcht ausgeben, um einen vorübergehenden Effekt zu beenden. Gibt euer Zauber nicht an, wann er endet, endet er, wenn ihr es wählt, oder an einem natürlichen Moment der Geschichte. Ihr könnt euch entscheiden, euren Zauber vorzeitig zu beenden._
 >
-> _You can cast and maintain the effects of more than one spell at the same time._
+> _Ihr könnt gleichzeitig die Effekte von mehr als einem Zauber wirken und aufrechterhalten._
 
-###### REACTION ROLLS
+###### REAKTIONSWÜRFE
 
-A **reaction roll** is made in response to an attack or a hazard, representing a character's attempt to avoid or withstand an imminent effect.
+Ein **Reaktionswurf** wird als Reaktion auf einen Angriff oder eine Gefahr ausgeführt und stellt den Versuch eines Charakters dar, einem unmittelbar bevorstehenden Effekt auszuweichen oder ihn zu überstehen.
 
-Reaction rolls work like action rolls, except they don't generate Hope or Fear, don't trigger additional GM moves, and other characters can't aid you with Help an Ally.
+Reaktionswürfe funktionieren wie Aktionswürfe, außer dass sie keine Hoffnung oder Furcht erzeugen, keine zusätzlichen SL-Züge auslösen und andere Charaktere euch nicht mit „Einen verbündeten Charakter unterstützen“ helfen können.
 
-If you critically succeed on a reaction roll, you don't clear a Stress or gain a Hope, but you do ignore any effects that would have impacted you on a success, such as taking damage or marking Stress.
+Erzielt ihr bei einem Reaktionswurf einen kritischen Erfolg, löscht ihr weder Stress noch erhaltet ihr Hoffnung, aber ihr ignoriert alle Effekte, die euch bei einem Erfolg beeinträchtigt hätten, etwa Schaden zu erleiden oder Stress zu markieren.
 
-###### GROUP ACTION ROLLS
+###### GRUPPENAKTIONSWÜRFE
 
-When multiple PCs take action together, the party chooses one PC to **lead the action.** Each other player then describes how their character collaborates on the task. The leader makes an action roll as usual, while the other players make reaction rolls using whichever traits they and the GM decide fit best.
+Wenn mehrere SC gemeinsam handeln, benennt die Gruppe einen SC, der die **Aktion anführt.** Jede andere spielende Person beschreibt anschließend, wie ihr Charakter bei der Aufgabe mitarbeitet. Die führende Person führt wie üblich einen Aktionswurf aus, während die anderen Spielenden Reaktionswürfe mit den Attributen ausführen, die sie und die SL für am besten geeignet halten.
 
-The lead character gains a +1 bonus to their lead action roll for each of these reaction rolls that succeeded and a -1 penalty for each these reaction rolls that failed.
+Der führende Charakter erhält für jeden dieser Reaktionswürfe, der gelungen ist, einen Bonus von +1 auf seinen führenden Aktionswurf und für jeden dieser Reaktionswürfe, der gescheitert ist, einen Malus von –1.
 
-###### TAG TEAM ROLLS
+###### TEAMWÜRFE
 
-Each player can, once per session, initiate a **Tag Team Roll** between their character and another PC by spending 3 Hope. The players work with one another to describe how they combine their actions in a unique and exciting way. Both players make separate action rolls; before resolving the roll's outcome, choose one of the rolls to apply to both actions. On a roll with Hope, all PCs involved gain a Hope. On a roll with Fear, the GM gains a Fear token for each PC involved.
+Jede spielende Person kann einmal pro Spielsitzung einen **Teamwurf** zwischen ihrem Charakter und einem anderen SC einleiten, indem sie 3 Hoffnung ausgibt. Die Spielenden arbeiten zusammen, um zu beschreiben, wie sie ihre Aktionen auf einzigartige und aufregende Weise kombinieren. Beide Spielenden führen getrennte Aktionswürfe aus; bevor der Ausgang des Wurfes aufgelöst wird, wählt ihr einen der Würfe, den ihr auf beide Aktionen anwendet. Bei einem Wurf mit Hoffnung erhalten alle beteiligten SC 1 Hoffnung. Bei einem Wurf mit Furcht erhält die SL für jeden beteiligten SC einen Furcht-Marker.
 
-On a successful Tag Team attack roll, both players roll damage and add the totals together to determine the damage dealt, which is then treated as if it came from a single source. If the attacks deal different types of damage, the players choose which type to deal.
+Bei einem erfolgreichen Team-Angriffswurf würfeln beide Spielenden den Schaden und addieren die Ergebnisse, um den verursachten Schaden zu bestimmen, der dann so behandelt wird, als stamme er aus einer einzigen Quelle. Verursachen die Angriffe unterschiedliche Schadensarten, wählen die Spielenden, welche Art sie anwenden.
 
-> _**Notes:**_
+> _**Hinweise:**_
 >
-> _A Tag Team Roll counts as a single action roll for the purposes of any countdowns or features that track action rolls._
+> _Ein Teamwurf gilt für alle Countdowns oder Fähigkeiten, die Aktionswürfe zählen, als ein einziger Aktionswurf._
 >
-> _Though each player may only initiate one Tag Team Roll per session, one PC can be involved in multiple Tag Team Rolls._
+> _Auch wenn jede spielende Person nur einen Teamwurf pro Spielsitzung einleiten kann, kann ein SC an mehreren Teamwürfen beteiligt sein._
 
-#### ADVANTAGE & DISADVANTAGE
+#### VORTEIL UND NACHTEIL
 
-Some features and effects let you roll with advantage or disadvantage on an action or reaction roll:
+Manche Fähigkeiten und Effekte ermöglichen es euch, mit Vorteil oder Nachteil auf einen Aktions- oder Reaktionswurf zu würfeln:
 
-- **Advantage** represents an opportunity that you seize to increase your chances of success. When you roll with advantage, you roll a d6 advantage die with your dice pool and add its result to your total.
-- **Disadvantage** represents an additional Difficulty, hardship, or challenge you face when attempting an action. When you roll with disadvantage, you roll a d6 disadvantage die with your dice pool and subtract its result from your total.
+- **Vorteil** steht für eine Gelegenheit, die ihr ergreift, um eure Erfolgschancen zu erhöhen. Wenn ihr mit Vorteil würfelt, würfelt ihr einen W6-Vorteilswürfel zusammen mit eurem Würfelpool und addiert sein Ergebnis zu eurer Summe.
+- **Nachteil** steht für eine zusätzliche Schwierigkeit, Härte oder Herausforderung, der ihr bei dem Versuch einer Aktion gegenübersteht. Wenn ihr mit Nachteil würfelt, würfelt ihr einen W6-Nachteilswürfel zusammen mit eurem Würfelpool und subtrahiert sein Ergebnis von eurer Summe.
 
-Advantage or disadvantage can be granted or imposed by mechanical triggers or at the GM's discretion. When a PC aids you with Help an Ally, they roll their own advantage die and you add it to your total.
+Vorteil oder Nachteil können durch mechanische Auslöser oder nach Ermessen der SL gewährt bzw. auferlegt werden. Wenn ein SC euch mit „Einen verbündeten Charakter unterstützen“ hilft, würfelt er seinen eigenen Vorteilswürfel und ihr addiert ihn zu eurer Summe.
 
-Advantage and disadvantage dice cancel each out, one-forone, when they would be added to the same dice pool, so you'll never roll both at the same time. If you have advantage or disadvantage from other sources that don't affect your own dice pool, such as another player's Help an Ally move, their effects stack with your rolled results.
+Vorteils- und Nachteilswürfel heben sich eins zu eins gegeneinander auf, wenn sie demselben Würfelpool hinzugefügt würden, sodass ihr nie beide gleichzeitig würfelt. Habt ihr Vorteil oder Nachteil aus anderen Quellen, die euren eigenen Würfelpool nicht beeinflussen – etwa durch den Zug „Einen verbündeten Charakter unterstützen“ einer anderen spielenden Person –, addieren sich ihre Effekte mit euren gewürfelten Ergebnissen.
 
-#### HOPE & FEAR
+#### HOFFNUNG UND FURCHT
 
-**Hope** and **Fear** are metacurrencies representing the cosmic forces that shape the events of your table's story. Hope powers PC abilities and features, while Fear powers the abilities of the GM and the adversaries and environments they control.
+**Hoffnung** und **Furcht** sind Metaressourcen, die die kosmischen Kräfte darstellen, welche die Ereignisse der Geschichte eurer Spielrunde formen. Hoffnung treibt die Fähigkeiten und Eigenschaften der SC an, während Furcht die Fähigkeiten der SL und der von ihr kontrollierten Gegner*innen und Schauplätze antreibt.
 
-###### HOPE
+###### HOFFNUNG
 
-Every PC starts with 2 Hope at character creation and gains more throughout play. A PC can have a maximum of 6 Hope at one time, and Hope carries over between sessions.
+Jeder SC beginnt bei der Charaktererschaffung mit 2 Hoffnung und erhält im Laufe des Spiels weitere. Ein SC kann gleichzeitig maximal 6 Hoffnung haben, und Hoffnung wird zwischen Spielsitzungen übertragen.
 
-Players can spend Hope to:
+Spielende können Hoffnung ausgeben, um:
 
-- **Help an Ally.** When you Help an Ally who is making an action roll, describe how you do so and roll an advantage die. Multiple players can spend Hope to help the same acting player, but that player only adds the highest result to their final total.
-- **Utilize an Experience.** When you Utilize an Experience on a relevant roll, add its modifier to the result. You can spend multiple Hope to utilize multiple Experiences.
-- **Initiate a Tag Team Roll.** Spend 3 Hope to initiate a Tag Team roll, combining the actions of two PCs into one impressive act of synergy. When you make a Tag Team roll, both players roll their action rolls and then choose which set of results to apply to the outcome.
-- **Activate a Hope Feature.** A Hope Feature is any effect that allows (or requires) you to spend a specified amount of Hope to activate it. **Class Hope features** are class-specific features, detailed on your character sheet, that cost 3 Hope to activate.
+- **Einen verbündeten Charakter zu unterstützen.** Wenn ihr einen verbündeten Charakter unterstützt, der einen Aktionswurf ausführt, beschreibt ihr, wie ihr das tut, und würfelt einen Vorteilswürfel. Mehrere Spielende können Hoffnung ausgeben, um dieselbe handelnde Person zu unterstützen, aber diese Person addiert nur das höchste Ergebnis zu ihrer endgültigen Summe.
+- **Eine Erfahrung zu nutzen.** Wenn ihr eine Erfahrung bei einem passenden Wurf nutzt, addiert ihren Modifikator zum Ergebnis. Ihr könnt mehrere Hoffnung ausgeben, um mehrere Erfahrungen zu nutzen.
+- **Einen Teamwurf einzuleiten.** Gebt 3 Hoffnung aus, um einen Teamwurf einzuleiten und die Aktionen zweier SC zu einem beeindruckenden Akt der Synergie zu verbinden. Wenn ihr einen Teamwurf macht, führen beide Spielenden ihre Aktionswürfe aus und wählen dann, welches Ergebnispaar auf den Ausgang angewendet wird.
+- **Eine Hoffnungsfähigkeit zu aktivieren.** Eine Hoffnungsfähigkeit ist jeder Effekt, der es euch erlaubt (oder von euch verlangt), eine bestimmte Menge Hoffnung auszugeben, um ihn zu aktivieren. **Klassen-Hoffnungsfähigkeiten** sind klassenspezifische Fähigkeiten, die auf eurem Charakterbogen beschrieben sind und deren Aktivierung 3 Hoffnung kostet.
 
-> _**Note:** When using a Hope Feature, if you rolled with Hope for that action, the Hope you gain from that roll can be spent on that feature (or toward it, if it requires spending multiple Hope)._
+> _**Hinweis:** Wenn ihr eine Hoffnungsfähigkeit einsetzt und für diese Aktion mit Hoffnung gewürfelt habt, kann die Hoffnung, die ihr aus diesem Wurf erhaltet, für diese Fähigkeit ausgegeben werden (oder dazu beitragen, wenn sie mehrere Hoffnung erfordert)._
 
-##### FEAR
+##### FURCHT
 
-The GM gains Fear whenever a player rolls with Fear and can spend Fear at any time to make or enhance a GM move or to use a Fear Feature. The GM can have up to 12 Fear at one time. Fear carries over between sessions.
+Die SL erhält Furcht, wann immer eine spielende Person mit Furcht würfelt, und kann Furcht jederzeit ausgeben, um einen SL-Zug auszuführen oder zu verstärken oder um eine Furchtfähigkeit zu nutzen. Die SL kann gleichzeitig bis zu 12 Furcht haben. Furcht wird zwischen Spielsitzungen übertragen.
 
-### COMBAT
+### KAMPF
 
-Though Daggerheart relies on the same flow of collaborative storytelling in and out of combat, physical conflicts rely more heavily on several key mechanics related to attacking, maneuvering, and taking damage.
+Obwohl Daggerheart im Kampf und außerhalb auf demselben Fluss kollaborativen Geschichtenerzählens beruht, stützen sich körperliche Konflikte stärker auf einige Schlüsselmechaniken, die mit Angreifen, Manövrieren und Schaden erleiden zusammenhängen.
 
-#### EVASION
+#### AUSWEICHEN
 
-**Evasion** represents a character's ability to avoid attacks and other unwanted effects. Any roll made against a PC has a Difficulty equal to the target's Evasion. A PC's base Evasion is determined by their class, but can be modified by domain cards, equipment, conditions, and other effects.
+**Ausweichen** steht für die Fähigkeit eines Charakters, Angriffen und anderen unerwünschten Effekten auszuweichen. Jeder Wurf gegen einen SC hat einen Schwierigkeitsgrad in Höhe des Ausweichens des Ziels. Das Basis-Ausweichen eines SC wird durch seine Klasse bestimmt, kann aber durch Domänenkarten, Ausrüstung, Zustände und andere Effekte modifiziert werden.
 
-> _**Note**: attacks rolled against adversaries use the target's Difficulty instead of Evasion._
+> _**Hinweis:** Angriffswürfe gegen Gegner*innen verwenden stattdessen den Schwierigkeitsgrad des Ziels._
 
-#### HIT POINTS & DAMAGE THRESHOLDS
+#### TREFFERPUNKTE UND SCHADENSSCHWELLEN
 
-**Hit Points (HP)** represent a character's ability to withstand physical injury. When a character takes damage, they mark 1 to 3 HP, based on their **damage thresholds:**
+**Trefferpunkte (TP)** stehen für die Fähigkeit eines Charakters, körperliche Verletzungen zu überstehen. Wenn ein Charakter Schaden erleidet, markiert er je nach seinen **Schadensschwellen** 1 bis 3 TP:
 
-- If the final damage is at or above the character's Severe damage threshold, they mark 3 HP.
-- If the final damage is at or above the character's Major damage threshold but below their Severe damage threshold, they mark 2 HP.
-- If the final damage is below the character's Major damage threshold, they mark 1 HP.
-- If incoming damage is ever reduced to 0 or less, no HP is marked.
+- Liegt der endgültige Schaden auf oder über der Schweren Schadensschwelle des Charakters, markiert er 3 TP.
+- Liegt der endgültige Schaden auf oder über der Mittleren Schadensschwelle des Charakters, aber unter seiner Schweren Schadensschwelle, markiert er 2 TP.
+- Liegt der endgültige Schaden unter der Mittleren Schadensschwelle des Charakters, markiert er 1 TP.
+- Wird eingehender Schaden jemals auf 0 oder weniger reduziert, werden keine TP markiert.
 
-You'll be able to increase the number of Hit Point slots you have available as you level up, to a maximum of 12.
+Ihr könnt die Anzahl eurer verfügbaren Trefferpunktfelder beim Stufenaufstieg erhöhen, bis zu einem Maximum von 12.
 
-A PC's damage thresholds are calculated by adding their level to the listed damage thresholds of their equipped armor. A PC's starting HP is based on their class, but they can gain additional Hit Points through advancements, features, and other effects.
+Die Schadensschwellen eines SC werden berechnet, indem man seine Stufe zu den angegebenen Schadensschwellen seiner ausgerüsteten Rüstung addiert. Die Start-TP eines SC basieren auf seiner Klasse, aber er kann durch Fortschritte, Fähigkeiten und andere Effekte zusätzliche Trefferpunkte erhalten.
 
-An adversary's Damage Thresholds and HP are listed in their stat blocks.
+Die Schadensschwellen und TP eines gegnerischen Charakters sind in seinem Wertekasten aufgeführt.
 
-When a character marks their last Hit Point, they fall. If a PC falls, they make a death move.
+Wenn ein Charakter seinen letzten Trefferpunkt markiert, fällt er. Fällt ein SC, macht er einen Todeszug.
 
-Characters can clear Hit Points by taking downtime moves (see: Downtime) or by activating relevant special abilities or effects.
+Charaktere können Trefferpunkte löschen, indem sie Auszeit-Züge ausführen (siehe: Auszeit) oder passende besondere Fähigkeiten oder Effekte aktivieren.
 
-> _**Optional Rule: Massive Damage**_
+> _**Optionale Regel: Massive Schäden**_
 >
-> If a character ever takes damage equal to twice their Severe threshold, they mark 4 HP instead of 3.
+> _Erleidet ein Charakter jemals Schaden in Höhe des Doppelten seiner Schweren Schwelle, markiert er 4 TP statt 3._
 
 ### STRESS
 
-**Stress** represents how much mental, physical, and emotional strain a character can endure. All classes start with 6 Stress slots. You'll be able to increase the number of Stress slots you have available as you level up, to a maximum of 12. Some special abilities or effects require the character activating them to mark Stress, and the GM can require a PC to mark Stress as a GM move or to represent the cost, complication, or consequence of an action roll.
+**Stress** steht dafür, wie viel geistige, körperliche und emotionale Belastung ein Charakter ertragen kann. Alle Klassen beginnen mit 6 Stressfeldern. Ihr könnt die Anzahl eurer verfügbaren Stressfelder beim Stufenaufstieg erhöhen, bis zu einem Maximum von 12. Manche besonderen Fähigkeiten oder Effekte verlangen von dem Charakter, der sie aktiviert, Stress zu markieren, und die SL kann von einem SC verlangen, Stress als SL-Zug zu markieren oder um die Kosten, Komplikation oder Konsequenz eines Aktionswurfs darzustellen.
 
-When a character marks their last Stress, they become _Vulnerable_ (see: Conditions) until they clear at least 1 Stress.
+Wenn ein Charakter seinen letzten Stress markiert, wird er _Verwundbar_ (siehe: Zustände), bis er mindestens 1 Stress löscht.
 
-When a character must mark 1 or more Stress but can't, they mark 1 HP instead. A character can't use a move that requires them to mark Stress if all of their Stress is marked.
+Wenn ein Charakter 1 oder mehr Stress markieren muss, es aber nicht kann, markiert er stattdessen 1 TP. Ein Charakter kann keinen Zug einsetzen, der das Markieren von Stress erfordert, wenn sein gesamter Stress markiert ist.
 
-PCs can clear Stress by making downtime moves (see: Downtime). A PC's maximum Stress is determined by their class, but they can increase it through advancements, abilities, and other effects.
+SC können Stress löschen, indem sie Auszeit-Züge ausführen (siehe: Auszeit). Der maximale Stress eines SC wird durch seine Klasse bestimmt, aber er kann ihn durch Fortschritte, Fähigkeiten und andere Effekte erhöhen.
 
-### ATTACKING
+### ANGREIFEN
 
-###### ATTACK ROLLS
+###### ANGRIFFSWÜRFE
 
-An **attack roll** is an action roll intended to inflict harm. The trait that applies to an attack roll is specified by the weapon or spell being used. Unarmed attack rolls use either Strength or Finesse (GM's choice). An attack roll's Difficulty, unless otherwise noted, is equal to the Difficulty score of its target.
+Ein **Angriffswurf** ist ein Aktionswurf, der darauf abzielt, Schaden zuzufügen. Das Attribut, das für einen Angriffswurf gilt, wird durch die verwendete Waffe oder den verwendeten Zauber festgelegt. Unbewaffnete Angriffswürfe verwenden entweder Stärke oder Geschick (Wahl der SL). Der Schwierigkeitsgrad eines Angriffswurfs entspricht, sofern nicht anders angegeben, dem Schwierigkeitsgrad seines Ziels.
 
-###### DAMAGE ROLLS
+###### SCHADENSWÜRFE
 
-On a successful attack, roll damage. Damage is calculated from the **damage roll** listed in the attack's description with the format "xdy+[modifier]" _(e.g., for a spell that inflicts "1d8+2" damage, you roll an eight-sided and add 2 to the result; the damage dealt is equal to the total)._
+Bei einem erfolgreichen Angriff würfelt ihr Schaden. Der Schaden wird anhand des **Schadenswurfs** berechnet, der in der Beschreibung des Angriffs im Format „xWy+[Modifikator]“ angegeben ist _(z. B. würfelt ihr bei einem Zauber, der „1W8+2“ Schaden zufügt, einen Achtseiter und addiert 2 zum Ergebnis; der zugefügte Schaden entspricht der Summe)._
 
-Any time an effect says to deal damage using your Spellcast trait, you roll a number of dice equal to your Spellcast trait.
+Jedes Mal, wenn ein Effekt besagt, dass ihr Schaden mit eurem Zauberattribut zufügt, würfelt ihr eine Anzahl Würfel in Höhe eures Zauberattributs.
 
-> _**Note:** If your Spellcast trait is +0 or lower, you don't roll anything._
+> _**Hinweis:** Ist euer Zauberattribut +0 oder niedriger, würfelt ihr nichts._
 
-For weapons, the number of damage dice you roll is equal to your **Proficiency.** _Note that your Proficiency multiplies the number of dice you roll, but doesn't affect the modifier. For example, a PC with Proficiency 2 and wielding a weapon with a damage rating of "d8+2" deals damage equal to "2d8+2" on a successful attack._
+Bei Waffen entspricht die Anzahl der Schadenswürfel, die ihr würfelt, eurer **Übung.** _Beachtet, dass eure Übung die Anzahl der Würfel, die ihr würfelt, multipliziert, aber den Modifikator nicht beeinflusst. Beispielsweise fügt ein SC mit Übung 2, der eine Waffe mit einem Schadenswert von „W8+2“ führt, bei einem erfolgreichen Angriff „2W8+2“ Schaden zu._
 
-Successful unarmed attacks inflict [Proficiency]d4 damage.
+Erfolgreiche unbewaffnete Angriffe fügen [Übung]W4 Schaden zu.
 
-###### CRITICAL DAMAGE
+###### KRITISCHER SCHADEN
 
-When you get a critical success (i.e., you roll matching values on your Duality Dice) on an attack roll, you deal extra damage. Make the damage roll as usual, but add the maximum possible result of the damage dice to the final total. For instance, if an attack would normally deal 2d8+1 damage, a critical success would deal 2d8+1+16.
+Wenn ihr bei einem Angriffswurf einen kritischen Erfolg erzielt (d. h. auf euren Dualwürfeln übereinstimmende Werte würfelt), fügt ihr zusätzlichen Schaden zu. Führt den Schadenswurf wie üblich aus, addiert aber das maximal mögliche Ergebnis der Schadenswürfel zur endgültigen Summe. Würde ein Angriff beispielsweise normalerweise 2W8+1 Schaden zufügen, würde ein kritischer Erfolg 2W8+1+16 Schaden zufügen.
 
-###### DAMAGE TYPES
+###### SCHADENSARTEN
 
-There are two damage types: **physical damage (phy)** and **magic damage (mag)**. Unless stated otherwise, mundane weapons and unarmed attacks deal physical damage, and spells deal magic damage.
+Es gibt zwei Schadensarten: **physischer Schaden (phy)** und **magischer Schaden (mag).** Sofern nicht anders angegeben, fügen weltliche Waffen und unbewaffnete Angriffe physischen Schaden zu, und Zauber fügen magischen Schaden zu.
 
-###### RESISTANCE, IMMUNITY, AND DIRECT DAMAGE
+###### RESISTENZ, IMMUNITÄT UND DIREKTER SCHADEN
 
-If a target has **resistance** to a damage type, then they reduce incoming damage of that type by half before comparing it to their Hit Point Thresholds. If the target has additional ways of reducing incoming damage, such as marking Armor Slots, they apply the resistance effect first. The effects of multiple resistances to the same damage type do not stack.
+Hat ein Ziel **Resistenz** gegen eine Schadensart, reduziert es eingehenden Schaden dieser Art um die Hälfte, bevor er mit seinen Trefferpunkt-Schwellen verglichen wird. Hat das Ziel zusätzliche Möglichkeiten, eingehenden Schaden zu reduzieren, etwa durch das Markieren von Rüstungsfeldern, wendet es zuerst den Resistenz-Effekt an. Die Effekte mehrerer Resistenzen gegen dieselbe Schadensart addieren sich nicht.
 
-If a target has **immunity** to a damage type, they ignore incoming damage of that type.
+Hat ein Ziel **Immunität** gegen eine Schadensart, ignoriert es eingehenden Schaden dieser Art.
 
-If an attack deals both physical and magic damage, a character can only benefit from resistance or immunity if they are resistant or immune to both damage types.
+Fügt ein Angriff sowohl physischen als auch magischen Schaden zu, kann ein Charakter nur dann von Resistenz oder Immunität profitieren, wenn er gegen beide Schadensarten resistent bzw. immun ist.
 
-**Direct damage** is damage that can't be reduced by marking Armor Slots.
+**Direkter Schaden** ist Schaden, der nicht durch das Markieren von Rüstungsfeldern reduziert werden kann.
 
-###### MULTI-TARGET ATTACK ROLLS
+###### ANGRIFFSWÜRFE GEGEN MEHRERE ZIELE
 
-If a spell or ability allows you to target multiple adversaries, make one attack roll and one damage roll, then apply the results to each target individually.
+Erlaubt ein Zauber oder eine Fähigkeit euch, mehrere Gegner*innen ins Ziel zu nehmen, führt ihr einen Angriffswurf und einen Schadenswurf aus und wendet die Ergebnisse dann auf jedes Ziel einzeln an.
 
-###### MULTIPLE DAMAGE SOURCES
+###### MEHRERE SCHADENSQUELLEN
 
-Damage dealt simultaneously from multiple sources is always totaled before it's compared to its target's damage thresholds.
+Gleichzeitig aus mehreren Quellen zugefügter Schaden wird immer summiert, bevor er mit den Schadensschwellen des Ziels verglichen wird.
 
-> For example, if a PC with orc ancestry makes a successful attack against a target in Melee range and decides to spend a Hope to use their "Tusks" feature (which gives them an extra 1d6 damage on a damage roll), they would roll their normal weapon damage and add a d6 to the result, then deal that total damage to the adversary.
+> Wenn zum Beispiel ein SC mit Ork-Abstammung einen erfolgreichen Angriff gegen ein Ziel in unmittelbarer Distanz ausführt und beschließt, 1 Hoffnung auszugeben, um seine „Hauer“-Fähigkeit einzusetzen (die ihm bei einem Schadenswurf zusätzlichen 1W6 Schaden gewährt), würfelt er seinen normalen Waffenschaden und addiert einen W6 zum Ergebnis, dann fügt er diesen Gesamtschaden dem Gegner zu.
 
-### MAPS, RANGE, AND MOVEMENT
+### KARTEN, DISTANZ UND BEWEGUNG
 
-You can play Daggerheart using "theater of the mind" or maps and miniatures. The conversions below from abstract ranges to physical measurements assume 1 inch of map represents about 5 feet of fictional space.
+Ihr könnt Daggerheart mit „Theater des Geistes“ oder mit Karten und Miniaturen spielen. Die folgenden Umrechnungen von abstrakten Distanzen in physische Maße gehen davon aus, dass 1 Zentimeter auf einer Karte etwa einen halben Meter fiktiven Raums darstellt.
 
-Daggerheart uses the following **ranges** to translate fictional positioning into relative distance for the purposes of targeting, movement, and other game mechanics:
+Daggerheart verwendet die folgenden **Distanzen**, um fiktive Positionen in relative Entfernungen zu übersetzen – für Zielauswahl, Bewegung und andere Spielmechaniken:
 
-- **Melee:** Close enough to touch, up to a few feet away.
-- **Very Close:** Close enough to see fine details, about 5-10 feet away. While in danger, a character can move, as part of their action, from Very Close range into Melee range. _On a map: anything within the shortest length of a game card (2-3 inches)._
-- **Close:** Close enough to see prominent details, about 10-30 feet away. While in danger, a character can move, as part of their action, from Close range into Melee range. _On a map: anything within the length of a pencil (5-6 inches)._
-- **Far:** Close enough to see very little detail, about 30-100 feet away. While in danger, a character must make an Agility Roll to safely move from Far range into Melee range. _On a map: anything within the length of the long edge of a piece of copy paper (11-12 inches)._
-- **Very Far:** Too far to make out any details, about 100-300 feet away. While in danger, a character must make an Agility Roll to safely move from Very Far range into Melee range. _On a map: anything beyond Far range, but still within the bounds of the conflict or scene._
-- **Out of Range:** Anything beyond a character's Very Far range is Out of Range and usually can't be targeted.
+- **Unmittelbar:** Nah genug, um sich zu berühren – etwa in Armlänge Entfernung.
+- **Sehr kurz:** Nah genug, um feine Details zu erkennen, etwa 1,5–3 Meter entfernt. In Gefahr kann sich ein Charakter als Teil seiner Aktion von sehr kurzer Distanz in unmittelbare Distanz bewegen. _Auf einer Karte: alles innerhalb der kürzesten Länge einer Spielkarte (5–6 Zentimeter)._
+- **Kurz:** Nah genug, um auffällige Details zu erkennen, etwa 3–10 Meter entfernt. In Gefahr kann sich ein Charakter als Teil seiner Aktion von kurzer Distanz in unmittelbare Distanz bewegen. _Auf einer Karte: alles innerhalb einer Bleistiftlänge (12–15 Zentimeter)._
+- **Weit:** Nah genug, um sehr wenig Detail zu erkennen, etwa 10–30 Meter entfernt. In Gefahr muss ein Charakter einen Agilitätswurf bestehen, um sich sicher von weiter Distanz in unmittelbare Distanz zu bewegen. _Auf einer Karte: alles innerhalb der Länge der langen Kante eines Blattes Kopierpapier (etwa 30 Zentimeter)._
+- **Sehr weit:** Zu weit entfernt, um Details zu erkennen, etwa 30–100 Meter entfernt. In Gefahr muss ein Charakter einen Agilitätswurf bestehen, um sich sicher von sehr weiter Distanz in unmittelbare Distanz zu bewegen. _Auf einer Karte: alles jenseits der weiten Distanz, aber noch innerhalb der Grenzen des Konflikts oder der Szene._
+- **Außer Reichweite:** Alles jenseits der sehr weiten Distanz eines Charakters ist außer Reichweite und kann normalerweise nicht als Ziel dienen.
 
-Range is measured from the source of an effect, such as the attacker or spellcaster, to the target or object of an effect.
+Die Distanz wird von der Quelle eines Effekts aus gemessen – etwa von der angreifenden oder zaubernden Person – bis zum Ziel oder Objekt des Effekts.
 
-A weapon, spell, ability, item, or other effect's stated range is a maximum range; unless otherwise noted, it can be used at closer distances.
+Die angegebene Distanz einer Waffe, eines Zaubers, einer Fähigkeit, eines Gegenstands oder eines anderen Effekts ist eine maximale Distanz; sofern nicht anders angegeben, kann er auf kürzere Distanzen verwendet werden.
 
-> **Optional Rule: Defined Ranges**
+> **Optionale Regel: Genaue Distanzen**
 >
-> _If your table would rather operate with more precise range rules, you can use a 1-inch grid battle map during combat. If you do, use the following guidelines for play:_
+> _Wenn eure Spielrunde lieber mit präziseren Distanzregeln spielt, könnt ihr während des Kampfes eine karierte Karte verwenden. Wenn ihr das tut, verwendet die folgenden Richtlinien:_
 >
-> - **Melee:** 1 square
-> - **Very Close:** 3 squares
-> - **Close:** 6 squares
-> - **Far:** 12 squares
-> - **Very Far:** 13+ squares
-> - **Out of Range:** Off the battlemap
+> - **Unmittelbar:** 1 Kästchen
+> - **Sehr kurz:** 3 Kästchen
+> - **Kurz:** 6 Kästchen
+> - **Weit:** 12 Kästchen
+> - **Sehr weit:** 13+ Kästchen
+> - **Außer Reichweite:** außerhalb der Karte
 
-###### MOVEMENT UNDER PRESSURE
+###### BEWEGUNG UNTER DRUCK
 
-When you're under pressure or in danger and make an action roll, you can move to a location within Close range as part of that action. If you're not already making an action roll, or if you want to move farther than your Close range, you need to succeed on an Agility Roll to safely reposition yourself.
+Wenn ihr unter Druck oder in Gefahr seid und einen Aktionswurf ausführt, könnt ihr euch als Teil dieser Aktion an einen Ort innerhalb kurzer Distanz bewegen. Wenn ihr nicht bereits einen Aktionswurf ausführt oder euch weiter als eure kurze Distanz bewegen wollt, müsst ihr einen Agilitätswurf bestehen, um euch sicher neu zu positionieren.
 
-An adversary can move within Close range for free as part of an action, or within Very Far range as a separate action.
+Ein gegnerischer Charakter kann sich als Teil einer Aktion kostenlos innerhalb kurzer Distanz bewegen oder als separate Aktion innerhalb sehr weiter Distanz.
 
-###### AREA OF EFFECT
+###### FLÄCHENWIRKUNG
 
-Unless stated otherwise, all the targets of a group effect must be within Very Close range of a single origin point within your effect's range.
+Sofern nicht anders angegeben, müssen sich alle Ziele eines Gruppeneffekts innerhalb sehr kurzer Distanz von einem einzigen Ursprungspunkt innerhalb der Distanz eures Effekts befinden.
 
-###### LINE OF SIGHT & COVER
+###### SICHTKONTAKT UND DECKUNG
 
-Unless stated otherwise, a ranged attacker must have **line of sight** to their intended target to make an attack roll. If a partial obstruction lies between the attacker and target, the target has **cover.** Attacks made through cover are rolled with disadvantage. If the obstruction is total, there is no line of sight.
+Sofern nicht anders angegeben, muss eine Fernkampfangreifende Person **Sichtkontakt** zu ihrem beabsichtigten Ziel haben, um einen Angriffswurf auszuführen. Befindet sich zwischen Angreifer und Ziel eine teilweise Abschirmung, hat das Ziel **Deckung.** Angriffe durch Deckung werden mit Nachteil gewürfelt. Ist die Abschirmung vollständig, besteht kein Sichtkontakt.
 
-### CONDITIONS
+### ZUSTÄNDE
 
-**Conditions** are effects that grant specific benefits or drawbacks to the target they are attached to.
+**Zustände** sind Effekte, die dem Ziel, an dem sie haften, bestimmte Vorteile oder Nachteile verleihen.
 
-##### STANDARD CONDITIONS
+##### STANDARDZUSTÄNDE
 
-Daggerheart has three standard conditions:
+Daggerheart hat drei Standardzustände:
 
-###### HIDDEN
+###### VERSTECKT
 
-While you're out of sight from all enemies and they don't otherwise know your location, you gain the _Hidden_ condition. Any rolls against a _Hidden_ creature have disadvantage. After an adversary moves to where they would see you, you move into their line of sight, or you make an attack, you are no longer _Hidden_.
+Solange ihr außer Sichtweite aller Feinde seid und diese euren Aufenthaltsort nicht anderweitig kennen, erlangt ihr den Zustand _Versteckt._ Alle Würfe gegen eine _Versteckte_ Kreatur haben Nachteil. Nachdem sich ein gegnerischer Charakter an eine Stelle bewegt hat, von der aus er euch sehen würde, ihr euch in seine Sichtlinie begebt oder ihr einen Angriff ausführt, seid ihr nicht länger _Versteckt._
 
-###### RESTRAINED
+###### FESTGESETZT
 
-_Restrained_ characters can't move, but you can still take actions from their current position.
+_Festgesetzte_ Charaktere können sich nicht bewegen, aber sie können weiterhin von ihrer gegenwärtigen Position aus Aktionen ausführen.
 
-###### VULNERABLE
+###### VERWUNDBAR
 
-When a creature is _Vulnerable,_ all rolls targeting them have advantage.
+Wenn eine Kreatur _Verwundbar_ ist, haben alle Würfe gegen sie Vorteil.
 
-Some features can apply special or unique conditions, which work as described in the feature text.
+Manche Fähigkeiten können besondere oder einzigartige Zustände anwenden, die wie im Text der Fähigkeit beschrieben funktionieren.
 
-Unless otherwise noted, the same condition can't be applied more than once to the same target.
+Sofern nicht anders angegeben, kann derselbe Zustand nicht mehr als einmal auf dasselbe Ziel angewendet werden.
 
-##### TEMPORARY TAGS & SPECIAL CONDITIONS
+##### VORÜBERGEHENDE ZUSTÄNDE UND BESONDERE ZUSTÄNDE
 
-The **temporary** tag denotes a condition or effect that the affected creature can clear by making a move against it. When an affected PC makes a move to clear a temporary condition or effect, it normally requires a successful action roll using an appropriate trait. When an affected adversary makes a move to clear a temporary condition or effect, the GM puts the spotlight on the adversary and describes how they do it; this doesn't require a roll but it does use up that adversary's spotlight.
+Das Kennzeichen **vorübergehend** bezeichnet einen Zustand oder Effekt, den die betroffene Kreatur löschen kann, indem sie einen Zug gegen ihn macht. Wenn ein betroffener SC einen Zug macht, um einen vorübergehenden Zustand oder Effekt zu löschen, erfordert das normalerweise einen erfolgreichen Aktionswurf mit einem passenden Attribut. Wenn ein betroffener gegnerischer Charakter einen Zug macht, um einen vorübergehenden Zustand oder Effekt zu löschen, rückt die SL den gegnerischen Charakter in den Fokus und beschreibt, wie er es tut; das erfordert keinen Wurf, verbraucht aber den Fokus des gegnerischen Charakters.
 
-**Special conditions** are only cleared when specific requirements are met, such as completing a certain action or using a particular item. The requirements for clearing these conditions are stated in the text of the effect that applies the condition.
+**Besondere Zustände** werden nur gelöscht, wenn bestimmte Voraussetzungen erfüllt sind, etwa das Ausführen einer bestimmten Aktion oder die Verwendung eines bestimmten Gegenstands. Die Voraussetzungen zum Löschen dieser Zustände sind im Text des Effekts angegeben, der den Zustand anwendet.
 
-### DOWNTIME
+### AUSZEIT
 
-Between conflicts, the party can take a **rest** to recover expended resources and deepen their bonds. During a rest, each PC can make up to two downtime moves.
+Zwischen Konflikten kann die Gruppe eine **Rast** einlegen, um verbrauchte Ressourcen wiederherzustellen und ihre Bande zu vertiefen. Während einer Rast kann jeder SC bis zu zwei Auszeit-Züge ausführen.
 
-When the party rests, they must choose between a short rest and a long rest. If a party takes three short rests in a row, their next rest must be a long rest.
+Wenn die Gruppe rastet, muss sie zwischen einer kurzen Rast und einer langen Rast wählen. Nimmt die Gruppe drei kurze Rasten in Folge, muss ihre nächste Rast eine lange Rast sein.
 
-If a **short rest** is interrupted, such as by an adversary's attack, the characters don't gain its benefits. If a long rest is interrupted, the characters only gain the benefits of a short rest.
+Wird eine **kurze Rast** unterbrochen – etwa durch einen Angriff eines gegnerischen Charakters –, erhalten die Charaktere ihre Vorteile nicht. Wird eine lange Rast unterbrochen, erhalten die Charaktere nur die Vorteile einer kurzen Rast.
 
-A **short rest** lasts enough time for the party to catch its breath, about an hour in-world. Each player can move domain cards between their loadout and vault for free, then choose twice from the following list of downtime moves (players can choose the same move twice):
+Eine **kurze Rast** dauert lange genug, damit die Gruppe durchatmen kann – etwa eine Stunde in der Spielwelt. Jede spielende Person kann Domänenkarten kostenlos zwischen ihrer Auslage und ihrer Reserve bewegen und wählt dann zweimal aus der folgenden Liste von Auszeit-Zügen (Spielende können denselben Zug zweimal wählen):
 
-- **Tend to Wounds:** Clear 1d4+Tier Hit Points for yourself or an ally.
-- **Clear Stress:** Clear 1d4+Tier Stress.
-- **Repair Armor:** Clear 1d4+Tier Armor Slots from your or an ally's armor.
-- **Prepare:** Describe how you prepare yourself for the path ahead, then gain a Hope. If you choose to Prepare with one or more members of your party, you each gain 2 Hope.
+- **Wunden versorgen:** Löscht 1W4+Rang Trefferpunkte für euch selbst oder einen Verbündeten.
+- **Stress löschen:** Löscht 1W4+Rang Stress.
+- **Rüstung reparieren:** Löscht 1W4+Rang Rüstungsfelder von eurer Rüstung oder der eines Verbündeten.
+- **Vorbereiten:** Beschreibt, wie ihr euch auf den Weg vorbereitet, und erhaltet dann 1 Hoffnung. Wenn ihr euch gemeinsam mit einem oder mehreren Mitgliedern eurer Gruppe vorbereitet, erhaltet ihr jeweils 2 Hoffnung.
 
-**At the end of a short rest,** any features or effects with a limited number of uses per rest refresh and any features or effects that last until your next rest expire.
+**Am Ende einer kurzen Rast** werden alle Fähigkeiten oder Effekte mit einer begrenzten Anzahl von Nutzungen pro Rast aufgefrischt, und alle Fähigkeiten oder Effekte, die bis zu eurer nächsten Rast andauern, enden.
 
-A **long rest** is when the characters make camp and relax or sleep for several in-game hours. Each player can move domain cards between their loadout and vault for free, then choose twice from the following list of downtime moves (players can choose the same move twice):
+Eine **lange Rast** liegt vor, wenn die Charaktere ein Lager aufschlagen und sich mehrere Spielstunden lang entspannen oder schlafen. Jede spielende Person kann Domänenkarten kostenlos zwischen ihrer Auslage und ihrer Reserve bewegen und wählt dann zweimal aus der folgenden Liste von Auszeit-Zügen (Spielende können denselben Zug zweimal wählen):
 
-- **Tend to All Wounds:** Clear all Hit Points for yourself or an ally.
-- **Clear All Stress:** Clear all Stress.
-- **Repair All Armor:** Clear all Armor Slots from your or an ally's armor
-- **Prepare:** Describe how you prepare for the next day's adventure, then gain a Hope. If you choose to Prepare with one or more members of your party, you each gain 2 Hope.
-- **Work on a Project:** With GM approval, a PC may pursue a long-term project, such as deciphering an ancient text or crafting a new weapon. The first time they start a new project, assign it a countdown. Each time a PC makes the Work on a Project move, they either advance their project's countdown automatically or make an action roll to advance it (GM's choice).
+- **Alle Wunden versorgen:** Löscht alle Trefferpunkte für euch selbst oder einen Verbündeten.
+- **Den gesamten Stress löschen:** Löscht den gesamten Stress.
+- **Die gesamte Rüstung reparieren:** Löscht alle Rüstungsfelder von eurer Rüstung oder der eines Verbündeten.
+- **Vorbereiten:** Beschreibt, wie ihr euch auf das Abenteuer des nächsten Tages vorbereitet, und erhaltet dann 1 Hoffnung. Wenn ihr euch gemeinsam mit einem oder mehreren Mitgliedern eurer Gruppe vorbereitet, erhaltet ihr jeweils 2 Hoffnung.
+- **An einem Projekt arbeiten:** Mit Genehmigung der SL kann ein SC ein langfristiges Projekt verfolgen, etwa das Entziffern eines uralten Textes oder das Schmieden einer neuen Waffe. Wenn sie ein neues Projekt beginnen, weist ihr ihm einen Countdown zu. Jedes Mal, wenn ein SC den Zug „An einem Projekt arbeiten“ ausführt, schreitet der Countdown seines Projekts entweder automatisch voran, oder er führt einen Aktionswurf aus, um ihn voranzutreiben (Wahl der SL).
 
-At the end of a long rest, any features or effects with a limited number of uses per rest or per long rest refresh and any features or effects that last until your next rest or until your next long rest expire.
+Am Ende einer langen Rast werden alle Fähigkeiten oder Effekte mit einer begrenzten Anzahl von Nutzungen pro Rast oder pro langer Rast aufgefrischt, und alle Fähigkeiten oder Effekte, die bis zu eurer nächsten Rast oder bis zu eurer nächsten langen Rast andauern, enden.
 
-###### DOWNTIME CONSEQUENCES
+###### KONSEQUENZEN DER AUSZEIT
 
-On a short rest, the GM gains 1d4 Fear. On a long rest, they gain Fear equal to 1d4 + the number of PCs, and they can advance a **long-term countdown** of their choice.
+Bei einer kurzen Rast erhält die SL 1W4 Furcht. Bei einer langen Rast erhält sie Furcht in Höhe von 1W4 + der Anzahl der SC, und sie kann einen **langfristigen Countdown** ihrer Wahl vorantreiben.
 
-### DEATH
+### TOD
 
-When a PC marks their last Hit Point, they must make a **death move** by choosing one of the following options:
+Wenn ein SC seinen letzten Trefferpunkt markiert, muss er einen **Todeszug** ausführen, indem er eine der folgenden Optionen wählt:
 
-- **Blaze of Glory:** Your character embraces death and goes out in a blaze of glory. Take one final action. It automatically critically succeeds (with GM approval), and then you cross through the veil of death.
-- **Avoid Death:** Your character avoids death and faces the consequences. They temporarily drop unconscious, and then you work with the GM to describe how the situation worsens. While unconscious, your character can't move or act, and they can't be targeted by an attack. They return to consciousness when an ally clears 1 or more of their marked Hit Points or when the party finishes a long rest. After your character falls unconscious, roll your Hope Die. If its value is equal to or less than your character's level, they gain a scar: permanently cross out a Hope slot and work with the GM to determine its lasting narrative impact and how, if possible, it can be restored. If you ever cross out your last Hope slot, your character's journey ends.
-- **Risk It All:** Roll your Duality Dice. If the Hope Die is higher, your character stays on their feet and clears a number of Hit Points or Stress equal to the value of the Hope Die (you can divide the Hope Die value between Hit Points and Stress however you'd prefer). If the Fear Die is higher, your character crosses through the veil of death. If the Duality Dice show matching results, your character stays up and clears all Hit Points and Stress.
+- **Der Große Knall:** Euer Charakter heißt den Tod willkommen und tritt mit einem großen Knall ab. Führt eine letzte Aktion aus. Sie gelingt automatisch kritisch (mit Genehmigung der SL), dann schreitet ihr durch den Schleier des Todes.
+- **Von der Schippe springen:** Euer Charakter entkommt dem Tod und nimmt die Konsequenzen in Kauf. Er wird vorübergehend bewusstlos, und dann arbeitet ihr mit der SL zusammen, um zu beschreiben, wie sich die Situation verschlechtert. Während er bewusstlos ist, kann euer Charakter sich nicht bewegen oder handeln und kann nicht Ziel eines Angriffs werden. Er kehrt zum Bewusstsein zurück, wenn ein Verbündeter 1 oder mehr seiner markierten Trefferpunkte löscht oder wenn die Gruppe eine lange Rast beendet. Nachdem euer Charakter bewusstlos geworden ist, würfelt ihr mit eurem Hoffnungswürfel. Ist sein Wert kleiner oder gleich der Stufe eures Charakters, trägt er eine Narbe davon: Streicht dauerhaft ein Hoffnungsfeld durch und arbeitet mit der SL zusammen, um seine nachhaltige erzählerische Wirkung zu bestimmen und wie er, wenn möglich, wiederhergestellt werden kann. Streicht ihr jemals euer letztes Hoffnungsfeld durch, endet die Reise eures Charakters.
+- **Alles auf eine Karte:** Würfelt mit den Dualwürfeln. Ist der Hoffnungswürfel höher, bleibt euer Charakter auf den Beinen und löscht eine Anzahl Trefferpunkte oder Stress in Höhe des Werts des Hoffnungswürfels (ihr könnt den Wert des Hoffnungswürfels nach Belieben zwischen Trefferpunkten und Stress aufteilen). Ist der Furchtwürfel höher, schreitet euer Charakter durch den Schleier des Todes. Zeigen die Dualwürfel übereinstimmende Ergebnisse, bleibt euer Charakter auf den Beinen und löscht alle Trefferpunkte und den gesamten Stress.
 
-If your character dies, work with the GM before the next session to create a new character at the current level of the rest of the party.
+Stirbt euer Charakter, arbeitet vor der nächsten Spielsitzung mit der SL zusammen, um einen neuen Charakter auf der aktuellen Stufe des Rests der Gruppe zu erschaffen.
 
-### ADDITIONAL RULES
+### ZUSÄTZLICHE REGELN
 
-_The following rules apply to many aspects of the game._
+_Die folgenden Regeln gelten für viele Aspekte des Spiels._
 
-###### ROUNDING UP
+###### AUFRUNDEN
 
-This game doesn't use fractions; if you need to round to a whole number, round up unless otherwise specified. When in doubt, resolve any ambiguity in favor of the PCs.
+Dieses Spiel verwendet keine Brüche; wenn ihr auf eine ganze Zahl runden müsst, rundet auf, sofern nicht anders angegeben. Im Zweifelsfall löst jede Unklarheit zugunsten der SC auf.
 
-###### REROLLING DICE
+###### WÜRFEL NEU WÜRFELN
 
-When a feature allows you to reroll a die, you always take the new result unless the feature specifically says otherwise.
+Erlaubt eine Fähigkeit euch, einen Würfel neu zu würfeln, übernehmt ihr immer das neue Ergebnis, sofern die Fähigkeit nicht ausdrücklich etwas anderes sagt.
 
-###### INCOMING DAMAGE
+###### EINGEHENDER SCHADEN
 
-Incoming damage means the total damage from a single attack or source, before Armor Slots are marked.
+Eingehender Schaden bedeutet den gesamten Schaden aus einem einzelnen Angriff oder einer einzelnen Quelle, bevor Rüstungsfelder markiert werden.
 
-###### SIMULTANEOUS EFFECTS
+###### GLEICHZEITIGE EFFEKTE
 
-If the resolution order of multiple effects is unclear, the person in control of the effects (player or GM) decides what order to resolve them in.
+Ist die Reihenfolge der Auflösung mehrerer Effekte unklar, entscheidet die Person, die die Effekte kontrolliert (Spielende oder SL), in welcher Reihenfolge sie aufgelöst werden.
 
-###### STACKING EFFECTS
+###### SICH ÜBERLAGERNDE EFFEKTE
 
-Unless stated otherwise, all effects beside conditions and advantage/disadvantage can stack.
+Sofern nicht anders angegeben, können sich alle Effekte außer Zuständen und Vorteil/Nachteil überlagern.
 
-###### ONGOING SPELL EFFECTS
+###### ANHALTENDE ZAUBEREFFEKTE
 
-If an effect doesn't have a listed mechanical expiration, it only ends when decided by the controlling player, the GM, or the demands of the fiction.
+Wenn ein Effekt kein angegebenes mechanisches Ablaufdatum hat, endet er nur, wenn die kontrollierende spielende Person, die SL oder die Anforderungen der Geschichte es entscheiden.
 
-###### SPENDING RESOURCES
+###### RESSOURCEN AUSGEBEN
 
-Unless an effect states otherwise, you can't spend Hope or mark Stress multiple times on the same feature to increase or repeat its effects on the same roll.
+Sofern ein Effekt nichts anderes angibt, könnt ihr nicht mehrmals Hoffnung ausgeben oder Stress markieren, um die Effekte derselben Fähigkeit beim selben Wurf zu erhöhen oder zu wiederholen.
 
-###### USING FEATURES AFTER A ROLL
+###### FÄHIGKEITEN NACH EINEM WURF EINSETZEN
 
-If a feature allows you to affect a roll after the result has been totaled, you can use it after the GM declares whether the roll succeeds or fails, but not after the consequences unfold or another roll is made.
+Erlaubt eine Fähigkeit euch, einen Wurf zu beeinflussen, nachdem das Ergebnis summiert wurde, könnt ihr sie einsetzen, nachdem die SL erklärt hat, ob der Wurf gelingt oder scheitert – aber nicht, nachdem sich die Konsequenzen entfalten oder ein weiterer Wurf ausgeführt wurde.
 
-### LEVELING UP
+### EINE NEUE STUFE ERREICHEN
 
-Your party levels up whenever the GM decides you've reached a narrative milestone (usually about every 3 sessions). All party members level up at the same time.
+Eure Gruppe steigt immer dann auf, wenn die SL entscheidet, dass ihr einen erzählerischen Meilenstein erreicht habt (normalerweise etwa alle 3 Spielsitzungen). Alle Gruppenmitglieder steigen gleichzeitig auf.
 
-Daggerheart has 10 PC levels divided into 4 tiers:
+Daggerheart hat 10 SC-Stufen, die in 4 Ränge unterteilt sind:
 
-> → Tier 1 encompasses level 1 only.
-> → Tier 2 encompasses levels 2-4.
-> → Tier 3 encompasses levels 5-7.
-> → Tier 4 encompasses levels 8-10.
+> → Rang 1 umfasst nur Stufe 1.
+> → Rang 2 umfasst die Stufen 2–4.
+> → Rang 3 umfasst die Stufen 5–7.
+> → Rang 4 umfasst die Stufen 8–10.
 
-Your tier affects your damage thresholds, tier achievements, and access to advancements.
+Euer Rang beeinflusst eure Schadensschwellen, Rang-Errungenschaften und den Zugang zu Fortschritten.
 
-##### STEP ONE: TIER ACHIEVEMENTS
+##### SCHRITT EINS: RANG-ERRUNGENSCHAFTEN
 
-Take any applicable tier **achievements**
+Nehmt alle zutreffenden Rang-**Errungenschaften**
 
-- At level 2, you gain a new Experience at +2 and permanently increase your Proficiency by 1.
-- At level 5, you gain a new Experience at +2, permanently increase your Proficiency by 1, and clear any marked traits.
-- At level 8, you gain a new Experience at +2, permanently increase your Proficiency by 1, and clear any marked traits.
+- Auf Stufe 2 erhaltet ihr eine neue Erfahrung mit +2 und erhöht eure Übung dauerhaft um 1.
+- Auf Stufe 5 erhaltet ihr eine neue Erfahrung mit +2, erhöht eure Übung dauerhaft um 1 und löscht alle markierten Attribute.
+- Auf Stufe 8 erhaltet ihr eine neue Erfahrung mit +2, erhöht eure Übung dauerhaft um 1 und löscht alle markierten Attribute.
 
-##### STEP TWO: ADVANCEMENTS
+##### SCHRITT ZWEI: FORTSCHRITTE
 
-Choose any two **advancements** with at least one unmarked slot from your tier or below. Options with multiple slots can be chosen more than once. When you choose an advancement, mark one of its slots.
+Wählt zwei **Fortschritte** mit mindestens einem unmarkierten Feld aus eurem Rang oder darunter. Optionen mit mehreren Feldern können mehrfach gewählt werden. Wenn ihr einen Fortschritt wählt, markiert ihr eines seiner Felder.
 
-- _When you choose to increase two unmarked character traits and mark them:_ Choose two unmarked character traits and gain a permanent +1 bonus to them. You can't increase these stats again until the next tier (when your tier achievement allows you to clear those marks).
-- _When you choose to permanently add 1 or more Hit Point slots:_ Darken the outline of the next rectangle in the Hit Point section of your character sheet in pen or permanent marker.
-- _When you choose to permanently add 1 or more Stress slots:_ Darken the outline of the next rectangle in the Stress section of your character sheet in pen or permanent marker.
-- _When you choose to increase your Experience:_ Choose two Experiences on your character sheet and gain a permanent +1 bonus to both.
-- _When you take an additional domain card:_ You can choose an additional domain card at or below your level or from your class's domains. If you've multiclassed, you can instead select a card at or below half your level from your chosen multiclass domain.
-- _When you choose to increase your Evasion:_ Gain a permanent +1 bonus to your Evasion.
-- _When you choose to take an upgraded subclass card:_ Take the next card for your subclass. If you have only the foundation card, take a specialization; if you have a specialization already, take a mastery. Then cross out this tier's multiclass option.
-- _When you choose to increase your Proficiency:_ Fill in one of the open circles in the "Proficiency" section of your character sheet, then increase your weapon's number of damage dice by 1. _The black box around this advancement's slots indicates you must spend two advancements and mark both level-up slots in order to take it as an option._
-- _When you choose to multiclass:_ Choose an additional class, select one of its domains, and gain its class feature. Add the appropriate **multiclass module** to your character sheet and take the foundation card from one of its subclasses. Then cross out the "upgraded subclass" advancement option in this tier and all other "multiclass" advancement options on your character sheet. _The black box around this advancement's slots indicates you must spend two advancements and mark both level-up slots in order to take it as an option._
+- _Wenn ihr euch entscheidet, zwei unmarkierte Charakterattribute zu erhöhen und zu markieren:_ Wählt zwei unmarkierte Charakterattribute und erhaltet einen dauerhaften Bonus von +1 auf beide. Ihr könnt diese Werte erst im nächsten Rang wieder erhöhen (wenn eure Rang-Errungenschaft es euch erlaubt, diese Markierungen zu löschen).
+- _Wenn ihr euch entscheidet, dauerhaft 1 oder mehr Trefferpunktfelder hinzuzufügen:_ Dunkelt den Umriss des nächsten Rechtecks im Trefferpunkt-Bereich eures Charakterbogens mit Stift oder Permanentmarker ein.
+- _Wenn ihr euch entscheidet, dauerhaft 1 oder mehr Stressfelder hinzuzufügen:_ Dunkelt den Umriss des nächsten Rechtecks im Stress-Bereich eures Charakterbogens mit Stift oder Permanentmarker ein.
+- _Wenn ihr euch entscheidet, eure Erfahrung zu erhöhen:_ Wählt zwei Erfahrungen auf eurem Charakterbogen und erhaltet einen dauerhaften Bonus von +1 auf beide.
+- _Wenn ihr eine zusätzliche Domänenkarte nehmt:_ Ihr könnt eine zusätzliche Domänenkarte auf oder unter eurer Stufe oder aus den Domänen eurer Klasse wählen. Habt ihr eine Multiklasse gewählt, könnt ihr stattdessen eine Karte auf oder unter der Hälfte eurer Stufe aus eurer gewählten Multiklassen-Domäne wählen.
+- _Wenn ihr euch entscheidet, euer Ausweichen zu erhöhen:_ Erhaltet einen dauerhaften Bonus von +1 auf euer Ausweichen.
+- _Wenn ihr euch entscheidet, eine aufgewertete Subklassenkarte zu nehmen:_ Nehmt die nächste Karte für eure Subklasse. Habt ihr nur die Basiskarte, nehmt eine Spezialisierung; habt ihr bereits eine Spezialisierung, nehmt eine Meisterschaft. Dann streicht ihr die Multiklassen-Option dieses Rangs durch.
+- _Wenn ihr euch entscheidet, eure Übung zu erhöhen:_ Füllt einen der offenen Kreise im Abschnitt „Übung“ eures Charakterbogens aus und erhöht dann die Anzahl der Schadenswürfel eurer Waffe um 1. _Der schwarze Rahmen um die Felder dieses Fortschritts zeigt an, dass ihr zwei Fortschritte ausgeben und beide Stufenaufstiegs-Felder markieren müsst, um ihn als Option zu wählen._
+- _Wenn ihr euch entscheidet, eine Multiklasse zu wählen:_ Wählt eine zusätzliche Klasse, wählt eine ihrer Domänen und erhaltet ihre Klassenfähigkeit. Fügt das passende **Multiklassenmodul** zu eurem Charakterbogen hinzu und nehmt die Basiskarte einer ihrer Subklassen. Dann streicht ihr die Option „Aufgewertete Subklassenkarte“ dieses Rangs und alle anderen „Multiklasse“-Fortschrittsoptionen auf eurem Charakterbogen durch. _Der schwarze Rahmen um die Felder dieses Fortschritts zeigt an, dass ihr zwei Fortschritte ausgeben und beide Stufenaufstiegs-Felder markieren müsst, um ihn als Option zu wählen._
 
-##### STEP THREE: DAMAGE THRESHOLDS
+##### SCHRITT DREI: SCHADENSSCHWELLEN
 
-Increase all damage thresholds by 1.
+Erhöht alle Schadensschwellen um 1.
 
-##### STEP FOUR: DOMAIN CARDS
+##### SCHRITT VIER: DOMÄNENKARTEN
 
-Acquire a new domain card at your level or lower from one of your class's domains and add it to your loadout or vault. If your loadout is already full, you can't add the new card to it until you move another into your vault. You can also exchange one domain card you've previously acquired for a different domain card of the same level or lower.
+Erwerbt eine neue Domänenkarte auf oder unter eurer Stufe aus einer der Domänen eurer Klasse und fügt sie eurer Auslage oder Reserve hinzu. Ist eure Auslage bereits voll, könnt ihr die neue Karte erst hinzufügen, wenn ihr eine andere in eure Reserve bewegt. Ihr könnt außerdem eine zuvor erworbene Domänenkarte gegen eine andere Domänenkarte derselben oder einer niedrigeren Stufe tauschen.
 
-### MULTICLASSING
+### MULTIKLASSE
 
-Starting at level 5, you can choose multiclassing as an option when leveling up. When you multiclass, you choose an additional class, gain access to one of its domains, and acquire its class feature. Take the appropriate multiclass module and add it to the right side of your character sheet, then choose a foundation card from one of its subclasses. If your foundation cards specify different Spellcast traits, you can choose which one to apply when making a Spellcast roll.
+Ab Stufe 5 könnt ihr beim Stufenaufstieg die Option Multiklasse wählen. Wenn ihr eine Multiklasse wählt, wählt ihr eine zusätzliche Klasse, erhaltet Zugang zu einer ihrer Domänen und erwerbt ihre Klassenfähigkeit. Nehmt das passende Multiklassenmodul und fügt es rechts an euren Charakterbogen an, dann wählt eine Basiskarte aus einer ihrer Subklassen. Wenn eure Basiskarten unterschiedliche Zauberattribute angeben, könnt ihr wählen, welches ihr bei einem Zauberwurf verwendet.
 
-Whenever you have the option to acquire a new domain card, you can choose from cards at or below half your current level (rounded up) from the domain you chose when you selected the multiclass advancement.
+Wann immer ihr die Möglichkeit habt, eine neue Domänenkarte zu erwerben, könnt ihr aus Karten auf oder unter der Hälfte eurer aktuellen Stufe (aufgerundet) aus der Domäne wählen, die ihr bei der Wahl des Multiklassen-Fortschritts gewählt habt.
 
-### EQUIPMENT
+### AUSRÜSTUNG
 
-Your **equipped** weapons and armor are the ones listed in the "Active Weapons" and "Active Armor" sections of your character sheet. Your character can only attack with weapons, benefit from armor, and gain features from items they have equipped. You can't equip weapons or armor with a higher tier than you.
+Eure **ausgerüsteten** Waffen und Rüstungen sind die, die in den Abschnitten „Aktive Waffen“ und „Aktive Rüstung“ eures Charakterbogens aufgeführt sind. Euer Charakter kann nur mit ausgerüsteten Waffen angreifen, nur von ausgerüsteter Rüstung profitieren und nur aus ausgerüsteten Gegenständen Fähigkeiten erhalten. Ihr könnt keine Waffen oder Rüstungen mit einem höheren Rang als euch ausrüsten.
 
-PCs can carry up to two additional weapons in the "Inventory Weapon" areas of the character sheet.
+SC können bis zu zwei zusätzliche Waffen in den „Inventarwaffen“-Bereichen des Charakterbogens mit sich führen.
 
-You can swap an Inventory Weapon with an Active Weapon at no cost during a rest or moment of calm; otherwise, you must mark a Stress to do so.
+Ihr könnt eine Inventarwaffe während einer Rast oder in einem Moment der Ruhe kostenlos gegen eine aktive Waffe tauschen; andernfalls müsst ihr dafür 1 Stress markieren.
 
-Your character can only have one Active Armor at a time. They can't equip armor while in danger or under pressure; otherwise, they can equip or unequip armor without cost. Each armor has its own Armor Slots; if your character unequips their armor, track how many of its Armor Slots are marked. You can't carry armor in your inventory. When your character equips or unequips armor, recalculate your damage thresholds.
+Euer Charakter kann jeweils nur eine aktive Rüstung haben. Er kann Rüstung nicht ausrüsten, während er in Gefahr oder unter Druck ist; andernfalls kann er Rüstung kostenlos an- oder ablegen. Jede Rüstung hat ihre eigenen Rüstungsfelder; legt euer Charakter seine Rüstung ab, verfolgt nach, wie viele ihrer Rüstungsfelder markiert sind. Ihr könnt Rüstung nicht in eurem Inventar tragen. Wenn euer Charakter Rüstung an- oder ablegt, berechnet eure Schadensschwellen neu.
 
-### WEAPONS
+### WAFFEN
 
-All weapons have a tier, trait, range, damage die, damage type, and burden. Some weapons also have a feature.
+Alle Waffen haben einen Rang, ein Attribut, eine Distanz, einen Schadenswürfel, eine Schadensart und eine Führung. Manche Waffen haben außerdem ein Merkmal.
 
-###### CATEGORY
+###### KATEGORIE
 
-A weapon's **category** specifies whether it is a Primary or Secondary weapon. Your character can only equip up to one weapon of each category at a time.
+Die **Kategorie** einer Waffe gibt an, ob es sich um eine Primär- oder Sekundärwaffe handelt. Euer Charakter kann jeweils nur eine Waffe jeder Kategorie ausrüsten.
 
-###### TRAIT
+###### ATTRIBUT
 
-A weapon's **trait** specifies which trait to use when making an attack roll with it.
+Das **Attribut** einer Waffe gibt an, welches Attribut bei einem Angriffswurf mit ihr verwendet wird.
 
-###### RANGE
+###### DISTANZ
 
-A weapon's **range** specifies the maximum distance between the attacker and their target when attacking with it.
+Die **Distanz** einer Waffe gibt die maximale Entfernung zwischen Angreifer und Ziel bei einem Angriff mit ihr an.
 
-###### DAMAGE
+###### SCHADEN
 
-A weapon's **damage** indicates the size of the damage dice you roll on a successful attack with it; you roll a number of dice equal to your Proficiency. If the damage includes a flat modifier, this number is added to the total damage rolled, but is not altered or affected by Proficiency.
+Der **Schaden** einer Waffe gibt die Größe der Schadenswürfel an, die ihr bei einem erfolgreichen Angriff mit ihr würfelt; ihr würfelt eine Anzahl Würfel in Höhe eurer Übung. Enthält der Schaden einen flachen Modifikator, wird diese Zahl zur insgesamt gewürfelten Schadenssumme addiert, aber nicht durch die Übung verändert oder beeinflusst.
 
-###### DAMAGE TYPE
+###### SCHADENSART
 
-A weapon's **damage type** indicates whether it deals physical or magic damage. Weapons that deal magic damage can only be wielded by characters with a Spellcast trait.
+Die **Schadensart** einer Waffe gibt an, ob sie physischen oder magischen Schaden zufügt. Waffen, die magischen Schaden zufügen, können nur von Charakteren mit einem Zauberattribut geführt werden.
 
-###### BURDEN
+###### FÜHRUNG
 
-A weapon's **burden** indicates how many **hands** it occupies when equipped. Your character's maximum burden is 2 hands.
+Die **Führung** einer Waffe gibt an, wie viele **Hände** sie beim Ausrüsten beansprucht. Die maximale Führung eures Charakters beträgt 2 Hände.
 
-###### FEATURE
+###### MERKMAL
 
-A weapon's **feature** is a special rule that stays in effect while the weapon is equipped.
+Das **Merkmal** einer Waffe ist eine besondere Regel, die wirksam bleibt, solange die Waffe ausgerüstet ist.
 
-You can throw an equipped weapon at a target within Very Close range, making the attack roll with Finesse. On a success, deal damage as usual for that weapon. Once thrown, the weapon is no longer considered equipped. Until you retrieve and re-equip it, you can't attack with it or benefit from its features.
+Ihr könnt eine ausgerüstete Waffe auf ein Ziel innerhalb sehr kurzer Distanz werfen und den Angriffswurf mit Geschick ausführen. Bei einem Erfolg fügt ihr wie üblich für diese Waffe Schaden zu. Nach dem Wurf gilt die Waffe nicht mehr als ausgerüstet. Bis ihr sie wieder aufhebt und ausrüstet, könnt ihr weder mit ihr angreifen noch von ihren Merkmalen profitieren.
 
-#### PRIMARY WEAPON TABLES
+#### PRIMÄRWAFFENTABELLEN
 
-_Players can choose one Tier 1 primary weapon during character creation. The GM can make other weapons available throughout the campaign as the PCs level up._
+_Spielende können bei der Charaktererschaffung eine Rang-1-Primärwaffe wählen. Die SL kann im Verlauf der Kampagne weitere Waffen verfügbar machen, während die SC aufsteigen._
 
-##### TIER 1 (LEVEL 1) Physical Weapons
+##### RANG 1 (STUFE 1) Physische Waffen
 
-| Name         | Trait    | Range      | Damage    | Burden     | Feature                                                                                                            |
+| Name         | Attribut    | Distanz      | Schaden    | Führung     | Merkmal                                                                                                            |
 | ------------ | -------- | ---------- | --------- | ---------- | ------------------------------------------------------------------------------------------------------------------ |
-| [Broadsword](weapons/Broadsword.md) | Agility  | Melee      | d8 phy    | One-Handed | **_Reliable:_** +1 to attack rolls                                                                                 |
-| [Longsword](weapons/Longsword.md) | Agility  | Melee      | d10+3 phy | Two-Handed | —                                                                                                                  |
-| [Battleaxe](weapons/Battleaxe.md) | Strength | Melee      | d10+3 phy | Two-Handed | —                                                                                                                  |
-| [Greatsword](weapons/Greatsword.md) | Strength | Melee      | d10+3 phy | Two-Handed | **_Massive:_** -1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result. |
-| [Mace](weapons/Mace.md) | Strength | Melee      | d8+1 phy  | One-Handed | —                                                                                                                  |
-| [Warhammer](weapons/Warhammer.md) | Strength | Melee      | d12+3 phy | Two-Handed | **_Heavy:_** -1 to Evasion                                                                                         |
-| [Dagger](weapons/Dagger.md) | Finesse  | Melee      | d8+1 phy  | One-Handed | —                                                                                                                  |
-| [Quarterstaff](weapons/Quarterstaff.md) | Instinct | Melee      | d10+3 phy | Two-Handed | —                                                                                                                  |
-| [Cutlass](weapons/Cutlass.md) | Presence | Melee      | d8+1 phy  | One-Handed | —                                                                                                                  |
-| [Rapier](weapons/Rapier.md) | Presence | Melee      | d8 phy    | One-Handed | **_Quick:_** When you make an attack, you can mark a Stress to target another creature within range.               |
-| [Halberd](weapons/Halberd.md) | Strength | Very Close | d10+2 phy | Two-Handed | **_Cumbersome:_** -1 to Finesse                                                                                    |
-| [Spear](weapons/Spear.md) | Finesse  | Very Close | d8+3 phy  | Two-Handed | —                                                                                                                  |
-| [Shortbow](weapons/Shortbow.md) | Agility  | Far        | d6+3 phy  | Two-Handed | —                                                                                                                  |
-| [Crossbow](weapons/Crossbow.md) | Finesse  | Far        | d6+1 phy  | One-Handed | —                                                                                                                  |
-| [Longbow](weapons/Longbow.md) | Agility  | Very Far   | d8+3 phy  | Two-Handed | **_Cumbersome:_** -1 to Finesse                                                                                    |
+| [Breitschwert](waffen/Breitschwert.md) | Agilität  | unmittelbar      | W8 phy    | einhändig | **_Zuverlässig:_** +1 auf Angriffswürfe                                                                                 |
+| [Langschwert](waffen/Langschwert.md) | Agilität  | unmittelbar      | W10+3 phy | zweihändig | —                                                                                                                  |
+| [Streitaxt](waffen/Streitaxt.md) | Stärke | unmittelbar      | W10+3 phy | zweihändig | —                                                                                                                  |
+| [Großschwert](waffen/Gro%C3%9Fschwert.md) | Stärke | unmittelbar      | W10+3 phy | zweihändig | **_Massiv:_** –1 auf Ausweichen; würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus. |
+| [Streitkolben](waffen/Streitkolben.md) | Stärke | unmittelbar      | W8+1 phy  | einhändig | —                                                                                                                  |
+| [Kriegshammer](waffen/Kriegshammer.md) | Stärke | unmittelbar      | W12+3 phy | zweihändig | **_Schwer:_** –1 auf Ausweichen                                                                                         |
+| [Dolch](waffen/Dolch.md) | Geschick  | unmittelbar      | W8+1 phy  | einhändig | —                                                                                                                  |
+| [Quartstab](waffen/Kampfstab.md) | Instinkt | unmittelbar      | W10+3 phy | zweihändig | —                                                                                                                  |
+| [Entermesser](waffen/Entermesser.md) | Präsenz | unmittelbar      | W8+1 phy  | einhändig | —                                                                                                                  |
+| [Degen](waffen/Rapier.md) | Präsenz | unmittelbar      | W8 phy    | einhändig | **_Schnell:_** Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen.               |
+| [Hellebarde](waffen/Hellebarde.md) | Stärke | sehr kurz | W10+2 phy | zweihändig | **_Unhandlich:_** –1 auf Geschick                                                                                    |
+| [Speer](waffen/Spie%C3%9F.md) | Geschick  | sehr kurz | W8+3 phy  | zweihändig | —                                                                                                                  |
+| [Kurzbogen](waffen/Kurzbogen.md) | Agilität  | weit        | W6+3 phy  | zweihändig | —                                                                                                                  |
+| [Armbrust](waffen/Armbrust.md) | Geschick  | weit        | W6+1 phy  | einhändig | —                                                                                                                  |
+| [Langbogen](waffen/Langbogen.md) | Agilität  | sehr weit   | W8+3 phy  | zweihändig | **_Unhandlich:_** –1 auf Geschick                                                                                    |
 
-##### TIER 1 (LEVEL 1) Magic Weapons
+##### RANG 1 (STUFE 1) Magische Waffen
 
-> _All magic weapons require a Spellcast trait_
+> _Alle magischen Waffen erfordern ein Zauberattribut_
 
-| NAME             | TRAIT     | RANGE      | DAMAGE    | BURDEN     | FEATURE                                                                                                             |
+| NAME             | ATTRIBUT     | DISTANZ      | SCHADEN    | FÜHRUNG     | MERKMAL                                                                                                             |
 | ---------------- | --------- | ---------- | --------- | ---------- | ------------------------------------------------------------------------------------------------------------------- |
-| [Arcane Gauntlets](weapons/Arcane%20Gauntlets.md) | Strength  | Melee      | d10+3 mag | Two-Handed | —                                                                                                                   |
-| [Hallowed Axe](weapons/Hallowed%20Axe.md) | Strength  | Melee      | d8+1 mag  | One-Handed | —                                                                                                                   |
-| [Glowing Rings](weapons/Glowing%20Rings.md) | Agility   | Very Close | d10+2 mag | Two-Handed | —                                                                                                                   |
-| [Hand Runes](weapons/Hand%20Runes.md) | Instinct  | Very Close | d10 mag   | One-Handed | —                                                                                                                   |
-| [Returning Blade](weapons/Returning%20Blade.md) | Finesse   | Close      | d8 mag    | One-Handed | **_Returning:_** When this weapon is thrown within its range, it appears in your hand immediately after the attack. |
-| [Shortstaff](weapons/Shortstaff.md) | Instinct  | Close      | d8+1 mag  | One-Handed | —                                                                                                                   |
-| [Dualstaff](weapons/Dualstaff.md) | Instinct  | Far        | d6+3 mag  | Two-Handed | —                                                                                                                   |
-| [Scepter](weapons/Scepter.md) | Presence  | Far        | d6 mag    | Two-Handed | **_Versatile:_** This weapon can also be used with these statistics—Presence, Melee, d8.                            |
-| [Wand](weapons/Wand.md) | Knowledge | Far        | d6+1 mag  | One-Handed | —                                                                                                                   |
-| [Greatstaff](weapons/Greatstaff.md) | Knowledge | Very Far   | d6 mag    | Two-Handed | **_Powerful:_** On a successful attack, roll an additional damage die and discard the lowest result.                |
+| [Arkane Handschuhe](waffen/Arkane%20Kampfandschuhe.md) | Stärke  | unmittelbar      | W10+3 mag | zweihändig | —                                                                                                                   |
+| [Geweihte Axt](waffen/Geheiligte%20Axt.md) | Stärke  | unmittelbar      | W8+1 mag  | einhändig | —                                                                                                                   |
+| [Leuchtende Ringe](waffen/Leuchtende%20Ringe.md) | Agilität   | sehr kurz | W10+2 mag | zweihändig | —                                                                                                                   |
+| [Handrunen](waffen/Handrunen.md) | Instinkt  | sehr kurz | W10 mag   | einhändig | —                                                                                                                   |
+| [Zurückkehrende Klinge](waffen/Wiederkehrende%20Klinge.md) | Geschick   | kurz      | W8 mag    | einhändig | **_Zurückkehrend:_** Wenn diese Waffe innerhalb ihrer Distanz geworfen wird, erscheint sie sofort nach dem Angriff in deiner Hand. |
+| [Kurzstab](waffen/Kurzstab.md) | Instinkt  | kurz      | W8+1 mag  | einhändig | —                                                                                                                   |
+| [Dualstab](waffen/Dualstab.md) | Instinkt  | weit        | W6+3 mag  | zweihändig | —                                                                                                                   |
+| [Zepter](waffen/Zepter.md) | Präsenz  | weit        | W6 mag    | zweihändig | **_Vielseitig:_** Diese Waffe kann auch mit folgenden Werten verwendet werden: Präsenz, unmittelbar, W8.                            |
+| [Zauberstab](waffen/Zauberstab.md) | Wissen | weit        | W6+1 mag  | einhändig | —                                                                                                                   |
+| [Großstab](waffen/Gro%C3%9Fstab.md) | Wissen | sehr weit   | W6 mag    | zweihändig | **_Mächtig:_** Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                |
 
-##### TIER 2 (LEVELS 2-4) Physical Weapons
+##### RANG 2 (STUFEN 2–4) Physische Waffen
 
-| Name                  | Trait    | Range      | Damage    | Burden     | Feature                                                                                                                                            |
+| Name                  | Attribut    | Distanz      | Schaden    | Führung     | Merkmal                                                                                                                                            |
 | --------------------- | -------- | ---------- | --------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Improved Broadsword](weapons/Improved%20Broadsword.md) | Agility  | Melee      | d8+3 phy  | One-Handed | **_Reliable:_** +1 to attack rolls                                                                                                                 |
-| [Improved Longsword](weapons/Improved%20Longsword.md) | Agility  | Melee      | d10+6 phy | Two-Handed | —                                                                                                                                                  |
-| [Improved Battleaxe](weapons/Improved%20Battleaxe.md) | Strength | Melee      | d10+6 phy | Two-Handed | —                                                                                                                                                  |
-| [Improved Greatsword](weapons/Improved%20Greatsword.md) | Strength | Melee      | d10+6 phy | Two-Handed | **_Massive:_** -1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result.                                 |
-| [Improved Mace](weapons/Improved%20Mace.md) | Strength | Melee      | d8+4 phy  | One-Handed | —                                                                                                                                                  |
-| [Improved Warhammer](weapons/Improved%20Warhammer.md) | Strength | Melee      | d12+6 phy | Two-Handed | **_Heavy:_** -1 to Evasion                                                                                                                         |
-| [Improved Dagger](weapons/Improved%20Dagger.md) | Finesse  | Melee      | d8+4 phy  | One-Handed | —                                                                                                                                                  |
-| [Improved Quarterstaff](weapons/Improved%20Quarterstaff.md) | Instinct | Melee      | d10+6 phy | Two-Handed | —                                                                                                                                                  |
-| [Improved Cutlass](weapons/Improved%20Cutlass.md) | Presence | Melee      | d8+4 phy  | One-Handed | —                                                                                                                                                  |
-| [Improved Rapier](weapons/Improved%20Rapier.md) | Presence | Melee      | d8+3 phy  | One-Handed | **_Quick:_** When you make an attack, you can mark a Stress to target another creature within range.                                               |
-| [Improved Halberd](weapons/Improved%20Halberd.md) | Strength | Very Close | d10+5 phy | Two-Handed | **_Cumbersome:_** -1 to Finesse                                                                                                                    |
-| [Improved Spear](weapons/Improved%20Spear.md) | Finesse  | Very Close | d8+6 phy  | Two-Handed | —                                                                                                                                                  |
-| [Improved Shortbow](weapons/Improved%20Shortbow.md) | Agility  | Far        | d6+6 phy  | Two-Handed | —                                                                                                                                                  |
-| [Improved Crossbow](weapons/Improved%20Crossbow.md) | Finesse  | Far        | d6+4 phy  | One-Handed | —                                                                                                                                                  |
-| [Improved Longbow](weapons/Improved%20Longbow.md) | Agility  | Very Far   | d8+6 phy  | Two-Handed | **_Cumbersome:_** -1 to Finesse                                                                                                                    |
-| [Gilded Falchion](weapons/Gilded%20Falchion.md) | Strength | Melee      | d10+4 phy | One-Handed | **_Powerful:_** On a successful attack, roll an additional damage die and discard the lowest result.                                               |
-| [Knuckle Blades](weapons/Knuckle%20Blades.md) | Strength | Melee      | d10+6 phy | Two-Handed | **_Brutal:_** When you roll the maximum value on a damage die, roll an additional damage die.                                                      |
-| [Urok Broadsword](weapons/Urok%20Broadsword.md) | Finesse  | Melee      | d8+3 phy  | One-Handed | **_Deadly:_** When you deal Severe damage, the target must mark an additional HP.                                                                  |
-| [Bladed Whip](weapons/Bladed%20Whip.md) | Agility  | Very Close | d8+3 phy  | One-Handed | **_Quick:_** When you make an attack, you can mark a Stress to target another creature within range.                                               |
-| [Steelforged Halberd](weapons/Steelforged%20Halberd.md) | Strength | Very Close | d8+4 phy  | Two-Handed | **_Scary:_** On a successful attack, the target must mark a Stress.                                                                                |
-| [War Scythe](weapons/War%20Scythe.md) | Finesse  | Very Close | d8+5 phy  | Two-Handed | **_Reliable:_** +1 to attack rolls                                                                                                                 |
-| [Blunderbuss](weapons/Blunderbuss.md) | Finesse  | Close      | d8+6 phy  | Two-Handed | **_Reloading:_** After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again. |
-| [Greatbow](weapons/Greatbow.md) | Strength | Far        | d6+6 phy  | Two-Handed | **_Powerful:_** On a successful attack, roll an additional damage die and discard the lowest result.                                               |
-| [Finehair Bow](weapons/Finehair%20Bow.md) | Agility  | Very Far   | d6+5 phy  | Two-Handed | **_Reliable:_** +1 to attack rolls                                                                                                                 |
+| [Verbessertes Breitschwert](waffen/Verbessertes%20Breitschwert.md) | Agilität  | unmittelbar      | W8+3 phy  | einhändig | **_Zuverlässig:_** +1 auf Angriffswürfe                                                                                                                 |
+| [Verbessertes Langschwert](waffen/Verbessertes%20Langschwert.md) | Agilität  | unmittelbar      | W10+6 phy | zweihändig | —                                                                                                                                                  |
+| [Verbesserte Streitaxt](waffen/Verbesserte%20Streitaxt.md) | Stärke | unmittelbar      | W10+6 phy | zweihändig | —                                                                                                                                                  |
+| [Verbessertes Großschwert](waffen/Verbessertes%20Gro%C3%9Fschwert.md) | Stärke | unmittelbar      | W10+6 phy | zweihändig | **_Massiv:_** –1 auf Ausweichen; würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                 |
+| [Verbesserter Streitkolben](waffen/Verbesserter%20Streitkolben.md) | Stärke | unmittelbar      | W8+4 phy  | einhändig | —                                                                                                                                                  |
+| [Verbesserter Kriegshammer](waffen/Verbesserter%20Kriegshammer.md) | Stärke | unmittelbar      | W12+6 phy | zweihändig | **_Schwer:_** –1 auf Ausweichen                                                                                                                         |
+| [Verbesserter Dolch](waffen/Verbesserter%20Dolch.md) | Geschick  | unmittelbar      | W8+4 phy  | einhändig | —                                                                                                                                                  |
+| [Verbesserter Quartstab](waffen/Verbesserter%20Kampfstab.md) | Instinkt | unmittelbar      | W10+6 phy | zweihändig | —                                                                                                                                                  |
+| [Verbessertes Entermesser](waffen/Verbessertes%20Entermesser.md) | Präsenz | unmittelbar      | W8+4 phy  | einhändig | —                                                                                                                                                  |
+| [Verbesserter Degen](waffen/Verbessertes%20Rapier.md) | Präsenz | unmittelbar      | W8+3 phy  | einhändig | **_Schnell:_** Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen.                                               |
+| [Verbesserte Hellebarde](waffen/Verbesserte%20Hellebarde.md) | Stärke | sehr kurz | W10+5 phy | zweihändig | **_Unhandlich:_** –1 auf Geschick                                                                                                                    |
+| [Verbesserter Speer](waffen/Verbesserter%20Spie%C3%9F.md) | Geschick  | sehr kurz | W8+6 phy  | zweihändig | —                                                                                                                                                  |
+| [Verbesserter Kurzbogen](waffen/Verbesserter%20Kurzbogen.md) | Agilität  | weit        | W6+6 phy  | zweihändig | —                                                                                                                                                  |
+| [Verbesserte Armbrust](waffen/Verbesserte%20Armbrust.md) | Geschick  | weit        | W6+4 phy  | einhändig | —                                                                                                                                                  |
+| [Verbesserter Langbogen](waffen/Verbesserter%20Langbogen.md) | Agilität  | sehr weit   | W8+6 phy  | zweihändig | **_Unhandlich:_** –1 auf Geschick                                                                                                                    |
+| [Vergoldeter Falchion](waffen/Vergoldetes%20Falchion.md) | Stärke | unmittelbar      | W10+4 phy | einhändig | **_Mächtig:_** Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                               |
+| [Schlagringklingen](waffen/Schlagringmesser.md) | Stärke | unmittelbar      | W10+6 phy | zweihändig | **_Brutal:_** Wenn du den maximalen Wert auf einem Schadenswürfel würfelst, würfle einen zusätzlichen Schadenswürfel.                                                      |
+| [Urok-Breitschwert](waffen/Urok-Breitschwert.md) | Geschick  | unmittelbar      | W8+3 phy  | einhändig | **_Tödlich:_** Wenn du Schweren Schaden zufügst, muss das Ziel einen zusätzlichen TP markieren.                                                                  |
+| [Klingenpeitsche](waffen/Schwertpeitsche.md) | Agilität  | sehr kurz | W8+3 phy  | einhändig | **_Schnell:_** Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen.                                               |
+| [Stahlgeschmiedete Hellebarde](waffen/Stahlhellebarde.md) | Stärke | sehr kurz | W8+4 phy  | zweihändig | **_Furchteinflößend:_** Bei einem erfolgreichen Angriff muss das Ziel 1 Stress markieren.                                                                                |
+| [Kriegssense](waffen/Kriegssense.md) | Geschick  | sehr kurz | W8+5 phy  | zweihändig | **_Zuverlässig:_** +1 auf Angriffswürfe                                                                                                                 |
+| [Donnerbüchse](waffen/Donnerb%C3%BCchse.md) | Geschick  | kurz      | W8+6 phy  | zweihändig | **_Nachladen:_** Nachdem du einen Angriff ausgeführt hast, würfle einen W6. Bei einer 1 musst du 1 Stress markieren, um diese Waffe nachzuladen, bevor du sie erneut abfeuern kannst. |
+| [Großbogen](waffen/Gro%C3%9Fbogen.md) | Stärke | weit        | W6+6 phy  | zweihändig | **_Mächtig:_** Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                               |
+| [Feinhaarbogen](waffen/Feinhaarbogen.md) | Agilität  | sehr weit   | W6+5 phy  | zweihändig | **_Zuverlässig:_** +1 auf Angriffswürfe                                                                                                                 |
 
-##### TIER 2 (LEVELS 2-4) Magic Weapons
+##### RANG 2 (STUFEN 2–4) Magische Waffen
 
-> _All magic weapons require a Spellcast trait_
+> _Alle magischen Waffen erfordern ein Zauberattribut_
 
-| Name                      | Trait     | Range      | Damage    | Burden     | Feature                                                                                                                                                                             |
+| Name                      | Attribut     | Distanz      | Schaden    | Führung     | Merkmal                                                                                                                                                                             |
 | ------------------------- | --------- | ---------- | --------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Improved Arcane Gauntlets](weapons/Improved%20Arcane%20Gauntlets.md) | Strength  | Melee      | d10+6 mag | Two-Handed | —                                                                                                                                                                                   |
-| [Improved Hallowed Axe](weapons/Improved%20Hallowed%20Axe.md) | Strength  | Melee      | d8+4 mag  | One-Handed | —                                                                                                                                                                                   |
-| [Improved Glowing Rings](weapons/Improved%20Glowing%20Rings.md) | Agility   | Very Close | d10+5 mag | Two-Handed | —                                                                                                                                                                                   |
-| [Improved Hand Runes](weapons/Improved%20Hand%20Runes.md) | Instinct  | Very Close | d10+3 mag | One-Handed | —                                                                                                                                                                                   |
-| [Improved Returning Blade](weapons/Improved%20Returning%20Blade.md) | Finesse   | Close      | d8+3 mag  | One-Handed | **_Returning:_** When this weapon is thrown within its range, it appears in your hand immediately after the attack.                                                                 |
-| [Improved Shortstaff](weapons/Improved%20Shortstaff.md) | Instinct  | Close      | d8+4 mag  | One-Handed | —                                                                                                                                                                                   |
-| [Improved Dualstaff](weapons/Improved%20Dualstaff.md) | Instinct  | Far        | d6+6 mag  | Two-Handed | —                                                                                                                                                                                   |
-| [Improved Scepter](weapons/Improved%20Scepter.md) | Presence  | Far        | d6+3 mag  | Two-Handed | **_Versatile:_** This weapon can also be used with these statistics—Presence, Melee, d8+3.                                                                                          |
-| [Improved Wand](weapons/Improved%20Wand.md) | Knowledge | Far        | d6+4 mag  | One-Handed | —                                                                                                                                                                                   |
-| [Improved Greatstaff](weapons/Improved%20Greatstaff.md) | Knowledge | Very Far   | d6+3 mag  | Two-Handed | **_Powerful:_** On a successful attack, roll an additional damage die and discard the lowest result.                                                                                |
-| [Ego Blade](weapons/Ego%20Blade.md) | Agility   | Melee      | d12+4 mag | One-Handed | **_Pompous:_** You must have a Presence of 0 or lower to use this weapon.                                                                                                           |
-| [Casting Sword](weapons/Casting%20Sword.md) | Strength  | Melee      | d10+4 mag | Two-Handed | **_Versatile:_** This weapon can also be used with these statistics—Knowledge, Far, d6+3.                                                                                           |
-| [Devouring Dagger](weapons/Devouring%20Dagger.md) | Finesse   | Melee      | d8+4 mag  | One-Handed | **_Scary:_** On a successful attack, the target must mark a Stress.                                                                                                                 |
-| [Hammer of Exota](weapons/Hammer%20of%20Exota.md) | Instinct  | Melee      | d8+6 mag  | Two-Handed | **_Eruptive:_** On a successful attack against a target within Melee range, all other adversaries within Very Close range must succeed on a reaction roll (14) or take half damage. |
-| [Yutari Bloodbow](weapons/Yutari%20Bloodbow.md) | Finesse   | Far        | d6+4 mag  | Two-Handed | **_Brutal:_** When you roll the maximum value on a damage die, roll an additional damage die.                                                                                       |
-| [Elder Bow](weapons/Elder%20Bow.md) | Instinct  | Far        | d6+4 mag  | Two-Handed | **_Powerful:_** On a successful attack, roll an additional damage die and discard the lowest result.                                                                                |
-| [Scepter of Elias](weapons/Scepter%20of%20Elias.md) | Presence  | Far        | d6+3 mag  | One-Handed | **_Invigorating:_** On a successful attack, roll a d4. On a result of 4, clear a Stress.                                                                                            |
-| [Wand of Enthrallment](weapons/Wand%20of%20Enthrallment.md) | Presence  | Far        | d6+4 mag  | One-Handed | **_Persuasive:_** Before you make a Presence Roll, you can mark a Stress to gain a +2 bonus to the result.                                                                          |
-| [Keeper's Staff](weapons/Keepers%20Staff.md) | Knowledge | Far        | d6+4 mag  | Two-Handed | **_Reliable:_** +1 to attack rolls                                                                                                                                                  |
+| [Verbesserte Arkane Handschuhe](waffen/Verbesserte%20Arkane%20Kampfandschuhe.md) | Stärke  | unmittelbar      | W10+6 mag | zweihändig | —                                                                                                                                                                                   |
+| [Verbesserte Geweihte Axt](waffen/Verbesserte%20Geheiligte%20Axt.md) | Stärke  | unmittelbar      | W8+4 mag  | einhändig | —                                                                                                                                                                                   |
+| [Verbesserte Leuchtende Ringe](waffen/Verbesserte%20Leuchtende%20Ringe.md) | Agilität   | sehr kurz | W10+5 mag | zweihändig | —                                                                                                                                                                                   |
+| [Verbesserte Handrunen](waffen/Verbesserte%20Handrunen.md) | Instinkt  | sehr kurz | W10+3 mag | einhändig | —                                                                                                                                                                                   |
+| [Verbesserte Zurückkehrende Klinge](waffen/Verbesserte%20Wiederkehrende%20Klinge.md) | Geschick   | kurz      | W8+3 mag  | einhändig | **_Zurückkehrend:_** Wenn diese Waffe innerhalb ihrer Distanz geworfen wird, erscheint sie sofort nach dem Angriff in deiner Hand.                                                                 |
+| [Verbesserter Kurzstab](waffen/Verbesserter%20Kurzstab.md) | Instinkt  | kurz      | W8+4 mag  | einhändig | —                                                                                                                                                                                   |
+| [Verbesserter Dualstab](waffen/Verbesserter%20Dualstab.md) | Instinkt  | weit        | W6+6 mag  | zweihändig | —                                                                                                                                                                                   |
+| [Verbessertes Zepter](waffen/Verbesserter%20Zepter.md) | Präsenz  | weit        | W6+3 mag  | zweihändig | **_Vielseitig:_** Diese Waffe kann auch mit folgenden Werten verwendet werden: Präsenz, unmittelbar, W8+3.                                                                                          |
+| [Verbesserter Zauberstab](waffen/Verbesserter%20Zauberstab.md) | Wissen | weit        | W6+4 mag  | einhändig | —                                                                                                                                                                                   |
+| [Verbesserter Großstab](waffen/Verbesserter%20Gro%C3%9Fstab.md) | Wissen | sehr weit   | W6+3 mag  | zweihändig | **_Mächtig:_** Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                                                                |
+| [Ego-Klinge](waffen/Ego-Klinge.md) | Agilität   | unmittelbar      | W12+4 mag | einhändig | **_Eitel:_** Du musst eine Präsenz von 0 oder niedriger haben, um diese Waffe zu verwenden.                                                                                                           |
+| [Zauberndes Schwert](waffen/Wurfschwert.md) | Stärke  | unmittelbar      | W10+4 mag | zweihändig | **_Vielseitig:_** Diese Waffe kann auch mit folgenden Werten verwendet werden: Wissen, weit, W6+3.                                                                                           |
+| [Verschlingender Dolch](waffen/Verschlingender%20Dolch.md) | Geschick   | unmittelbar      | W8+4 mag  | einhändig | **_Furchteinflößend:_** Bei einem erfolgreichen Angriff muss das Ziel 1 Stress markieren.                                                                                                                 |
+| [Hammer von Exota](waffen/Hammer%20von%20Exota.md) | Instinkt  | unmittelbar      | W8+6 mag  | zweihändig | **_Eruptiv:_** Bei einem erfolgreichen Angriff gegen ein Ziel in unmittelbarer Distanz müssen alle anderen Gegner*innen innerhalb sehr kurzer Distanz einen Reaktionswurf (14) bestehen oder erleiden den halben Schaden. |
+| [Yutari-Blutbogen](waffen/Yutari-Blutbogen.md) | Geschick   | weit        | W6+4 mag  | zweihändig | **_Brutal:_** Wenn du den maximalen Wert auf einem Schadenswürfel würfelst, würfle einen zusätzlichen Schadenswürfel.                                                                                       |
+| [Altenbogen](waffen/Bogen%20der%20Alten.md) | Instinkt  | weit        | W6+4 mag  | zweihändig | **_Mächtig:_** Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                                                                |
+| [Zepter von Elias](waffen/Zepter%20von%20Elias.md) | Präsenz  | weit        | W6+3 mag  | einhändig | **_Belebend:_** Bei einem erfolgreichen Angriff würfle einen W4. Bei einer 4 löschst du 1 Stress.                                                                                            |
+| [Zauberstab der Verzauberung](waffen/Stab%20der%20Fesselung.md) | Präsenz  | weit        | W6+4 mag  | einhändig | **_Überzeugend:_** Bevor du einen Präsenzwurf ausführst, kannst du 1 Stress markieren, um einen +2 Bonus auf das Ergebnis zu erhalten.                                                                          |
+| [Stab der Hüterin](waffen/Stab%20des%20H%C3%BCters.md) | Wissen | weit        | W6+4 mag  | zweihändig | **_Zuverlässig:_** +1 auf Angriffswürfe                                                                                                                                                  |
 
-##### TIER 3 (LEVELS 5-7) Physical Weapons
+##### RANG 3 (STUFEN 5–7) Physische Waffen
 
-| NAME                  | TRAIT    | RANGE      | DAMAGE    | BURDEN     | FEATURE                                                                                                                                            |
+| NAME                  | ATTRIBUT    | DISTANZ      | SCHADEN    | FÜHRUNG     | MERKMAL                                                                                                                                            |
 | --------------------- | -------- | ---------- | --------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Advanced Broadsword](weapons/Advanced%20Broadsword.md) | Agility  | Melee      | d8+6 phy  | One-Handed | **_Reliable:_** +1 to attack rolls                                                                                                                 |
-| [Advanced Longsword](weapons/Advanced%20Longsword.md) | Agility  | Melee      | d10+9 phy | Two-Handed | —                                                                                                                                                  |
-| [Advanced Battleaxe](weapons/Advanced%20Battleaxe.md) | Strength | Melee      | d10+9 phy | Two-Handed | —                                                                                                                                                  |
-| [Advanced Greatsword](weapons/Advanced%20Greatsword.md) | Strength | Melee      | d10+9 phy | Two-Handed | **_Massive:_** -1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result.                                 |
-| [Advanced Mace](weapons/Advanced%20Mace.md) | Strength | Melee      | d8+7 phy  | One-Handed | —                                                                                                                                                  |
-| [Advanced Warhammer](weapons/Advanced%20Warhammer.md) | Strength | Melee      | d12+9 phy | Two-Handed | **_Heavy:_** -1 to Evasion                                                                                                                         |
-| [Advanced Dagger](weapons/Advanced%20Dagger.md) | Finesse  | Melee      | d8+7 phy  | One-Handed | —                                                                                                                                                  |
-| [Advanced Quarterstaff](weapons/Advanced%20Quarterstaff.md) | Instinct | Melee      | d10+9 phy | Two-Handed | —                                                                                                                                                  |
-| [Advanced Cutlass](weapons/Advanced%20Cutlass.md) | Presence | Melee      | d8+7 phy  | One-Handed | —                                                                                                                                                  |
-| [Advanced Rapier](weapons/Advanced%20Rapier.md) | Presence | Melee      | d8+6 phy  | One-Handed | **_Quick:_** When you make an attack, you can mark a Stress to target another creature within range.                                               |
-| [Advanced Halberd](weapons/Advanced%20Halberd.md) | Strength | Very Close | d10+8 phy | Two-Handed | **_Cumbersome:_** -1 to Finesse                                                                                                                    |
-| [Advanced Spear](weapons/Advanced%20Spear.md) | Finesse  | Very Close | d8+9 phy  | Two-Handed | —                                                                                                                                                  |
-| [Advanced Shortbow](weapons/Advanced%20Shortbow.md) | Agility  | Far        | d6+9 phy  | Two-Handed | —                                                                                                                                                  |
-| [Advanced Crossbow](weapons/Advanced%20Crossbow.md) | Finesse  | Far        | d6+7 phy  | One-Handed | —                                                                                                                                                  |
-| [Advanced Longbow](weapons/Advanced%20Longbow.md) | Agility  | Very Far   | d8+9 phy  | Two-Handed | **_Cumbersome:_** -1 to Finesse                                                                                                                    |
-| [Flickerfly Blade](weapons/Flickerfly%20Blade.md) | Agility  | Melee      | d8+5 phy  | One-Handed | **_Sharpwing:_** Gain a bonus to your damage rolls equal to your Agility.                                                                          |
-| [Bravesword](weapons/Bravesword.md) | Strength | Melee      | d12+7 phy | Two-Handed | **_Brave:_** -1 to Evasion; +3 to Severe damage threshold                                                                                          |
-| [Hammer of Wrath](weapons/Hammer%20of%20Wrath.md) | Strength | Melee      | d10+7 phy | Two-Handed | **_Devastating:_** Before you make an attack roll, you can mark a Stress to use a d20 as your damage die.                                          |
-| [Labrys Axe](weapons/Labrys%20Axe.md) | Strength | Melee      | d10+7 phy | Two-Handed | **_Protective:_** +1 to Armor Score                                                                                                                |
-| [Meridian Cutlass](weapons/Meridian%20Cutlass.md) | Presence | Melee      | d10+5 phy | One-Handed | **_Dueling:_** When there are no other creatures within Close range of the target, gain advantage on your attack roll against them.                |
-| [Retractable Saber](weapons/Retractable%20Saber.md) | Presence | Melee      | d10+7 phy | One-Handed | **_Retractable:_** The blade can be hidden in the hilt to avoid detection.                                                                         |
-| [Double Flail](weapons/Double%20Flail.md) | Agility  | Very Close | d10+8 phy | Two-Handed | **_Powerful:_** On a successful attack, roll an additional damage die and discard the lowest result.                                               |
-| [Talon Blades](weapons/Talon%20Blades.md) | Finesse  | Close      | d10+7 phy | Two-Handed | **_Brutal:_** When you roll the maximum value on a damage die, roll an additional damage die.                                                      |
-| [Black Powder Revolver](weapons/Black%20Powder%20Revolver.md) | Finesse  | Far        | d6+8 phy  | One-Handed | **_Reloading:_** After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again. |
-| [Spiked Bow](weapons/Spiked%20Bow.md) | Agility  | Very Far   | d6+7 phy  | Two-Handed | **_Versatile:_** This weapon can also be used with these statistics—Agility, Melee, d10+5.                                                         |
+| [Meisterliches Breitschwert](waffen/Meisterliches%20Breitschwert.md) | Agilität  | unmittelbar      | W8+6 phy  | einhändig | **_Zuverlässig:_** +1 auf Angriffswürfe                                                                                                                 |
+| [Meisterliches Langschwert](waffen/Meisterliches%20Langschwert.md) | Agilität  | unmittelbar      | W10+9 phy | zweihändig | —                                                                                                                                                  |
+| [Meisterliche Streitaxt](waffen/Meisterliche%20Streitaxt.md) | Stärke | unmittelbar      | W10+9 phy | zweihändig | —                                                                                                                                                  |
+| [Meisterliches Großschwert](waffen/Meisterliches%20Gro%C3%9Fschwert.md) | Stärke | unmittelbar      | W10+9 phy | zweihändig | **_Massiv:_** –1 auf Ausweichen; würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                 |
+| [Meisterlicher Streitkolben](waffen/Meisterlicher%20Streitkolben.md) | Stärke | unmittelbar      | W8+7 phy  | einhändig | —                                                                                                                                                  |
+| [Meisterlicher Kriegshammer](waffen/Meisterlicher%20Kriegshammer.md) | Stärke | unmittelbar      | W12+9 phy | zweihändig | **_Schwer:_** –1 auf Ausweichen                                                                                                                         |
+| [Meisterlicher Dolch](waffen/Meisterlicher%20Dolch.md) | Geschick  | unmittelbar      | W8+7 phy  | einhändig | —                                                                                                                                                  |
+| [Meisterlicher Quartstab](waffen/Meisterlicher%20Kampfstab.md) | Instinkt | unmittelbar      | W10+9 phy | zweihändig | —                                                                                                                                                  |
+| [Meisterliches Entermesser](waffen/Meisterliches%20Entermesser.md) | Präsenz | unmittelbar      | W8+7 phy  | einhändig | —                                                                                                                                                  |
+| [Meisterlicher Degen](waffen/Meisterliches%20Rapier.md) | Präsenz | unmittelbar      | W8+6 phy  | einhändig | **_Schnell:_** Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen.                                               |
+| [Meisterliche Hellebarde](waffen/Meisterliche%20Hellebarde.md) | Stärke | sehr kurz | W10+8 phy | zweihändig | **_Unhandlich:_** –1 auf Geschick                                                                                                                    |
+| [Meisterlicher Speer](waffen/Meisterlicher%20Spie%C3%9F.md) | Geschick  | sehr kurz | W8+9 phy  | zweihändig | —                                                                                                                                                  |
+| [Meisterlicher Kurzbogen](waffen/Meisterlicher%20Kurzbogen.md) | Agilität  | weit        | W6+9 phy  | zweihändig | —                                                                                                                                                  |
+| [Meisterliche Armbrust](waffen/Meisterliche%20Armbrust.md) | Geschick  | weit        | W6+7 phy  | einhändig | —                                                                                                                                                  |
+| [Meisterlicher Langbogen](waffen/Meisterlicher%20Langbogen.md) | Agilität  | sehr weit   | W8+9 phy  | zweihändig | **_Unhandlich:_** –1 auf Geschick                                                                                                                    |
+| [Blitzlibellen-Klinge](waffen/Libellenschwert.md) | Agilität  | unmittelbar      | W8+5 phy  | einhändig | **_Scharfschwinge:_** Erhalte einen Bonus auf deine Schadenswürfe in Höhe deiner Agilität.                                                                          |
+| [Kühnes Schwert](waffen/Schwert%20der%20K%C3%Bchnen.md) | Stärke | unmittelbar      | W12+7 phy | zweihändig | **_Kühn:_** –1 auf Ausweichen; +3 auf deine Schwere Schadensschwelle                                                                                          |
+| [Hammer des Zorns](waffen/Hammer%20des%20Ingrimms.md) | Stärke | unmittelbar      | W10+7 phy | zweihändig | **_Verheerend:_** Bevor du einen Angriffswurf ausführst, kannst du 1 Stress markieren, um einen W20 als deinen Schadenswürfel zu verwenden.                                          |
+| [Labrys-Axt](waffen/Doppelaxt.md) | Stärke | unmittelbar      | W10+7 phy | zweihändig | **_Schützend:_** +1 auf Rüstungswert                                                                                                                |
+| [Meridian-Entermesser](waffen/Meridian-Entermesser.md) | Präsenz | unmittelbar      | W10+5 phy | einhändig | **_Duellierend:_** Wenn sich keine anderen Kreaturen innerhalb kurzer Distanz des Ziels befinden, erhältst du Vorteil auf deinen Angriffswurf gegen sie.                |
+| [Einfahrbarer Säbel](waffen/Teleskops%C3%A4bel.md) | Präsenz | unmittelbar      | W10+7 phy | einhändig | **_Einfahrbar:_** Die Klinge kann im Griff versteckt werden, um der Entdeckung zu entgehen.                                                                         |
+| [Doppel-Flegel](waffen/Doppelflegel.md) | Agilität  | sehr kurz | W10+8 phy | zweihändig | **_Mächtig:_** Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                               |
+| [Krallenklingen](waffen/Klauenmesser.md) | Geschick  | kurz      | W10+7 phy | zweihändig | **_Brutal:_** Wenn du den maximalen Wert auf einem Schadenswürfel würfelst, würfle einen zusätzlichen Schadenswürfel.                                                      |
+| [Schwarzpulver-Revolver](waffen/Schwarzpulver-Revolver.md) | Geschick  | weit        | W6+8 phy  | einhändig | **_Nachladen:_** Nachdem du einen Angriff ausgeführt hast, würfle einen W6. Bei einer 1 musst du 1 Stress markieren, um diese Waffe nachzuladen, bevor du sie erneut abfeuern kannst. |
+| [Stachelbogen](waffen/Stachelbogen.md) | Agilität  | sehr weit   | W6+7 phy  | zweihändig | **_Vielseitig:_** Diese Waffe kann auch mit folgenden Werten verwendet werden: Agilität, unmittelbar, W10+5.                                                         |
 
-##### TIER 3 (LEVELS 5-7) Magic Weapons
+##### RANG 3 (STUFEN 5–7) Magische Waffen
 
-> _All magic weapons require a Spellcast trait_
+> _Alle magischen Waffen erfordern ein Zauberattribut_
 
-| NAME                      | TRAIT     | RANGE      | DAMAGE           | BURDEN     | FEATURE                                                                                                                                            |
+| NAME                      | ATTRIBUT     | DISTANZ      | SCHADEN           | FÜHRUNG     | MERKMAL                                                                                                                                            |
 | ------------------------- | --------- | ---------- | ---------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Advanced Arcane Gauntlets](weapons/Advanced%20Arcane%20Gauntlets.md) | Strength  | Melee      | d10+9 mag        | Two-Handed | —                                                                                                                                                  |
-| [Advanced Hallowed Axe](weapons/Advanced%20Hallowed%20Axe.md) | Strength  | Melee      | d8+7 mag         | One-Handed | —                                                                                                                                                  |
-| [Advanced Glowing Rings](weapons/Advanced%20Glowing%20Rings.md) | Agility   | Very Close | d10+8 mag        | Two-Handed | —                                                                                                                                                  |
-| [Advanced Hand Runes](weapons/Advanced%20Hand%20Runes.md) | Instinct  | Very Close | d10+6 mag        | One-Handed | —                                                                                                                                                  |
-| [Advanced Returning Blade](weapons/Advanced%20Returning%20Blade.md) | Finesse   | Close      | d8+6 mag         | One-Handed | **_Returning:_** When this weapon is thrown within its range, it appears in your hand immediately after the attack.                                |
-| [Advanced Shortstaff](weapons/Advanced%20Shortstaff.md) | Instinct  | Close      | d8+7 mag         | One-Handed | —                                                                                                                                                  |
-| [Advanced Dualstaff](weapons/Advanced%20Dualstaff.md) | Instinct  | Far        | d6+9 mag         | Two-Handed | —                                                                                                                                                  |
-| [Advanced Scepter](weapons/Advanced%20Scepter.md) | Presence  | Far        | d6+6 mag         | Two-Handed | **_Versatile:_** This weapon can also be used with these statistics—Presence, Melee, d8+4.                                                         |
-| [Advanced Wand](weapons/Advanced%20Wand.md) | Knowledge | Far        | d6+7 mag         | One-Handed | —                                                                                                                                                  |
-| [Advanced Greatstaff](weapons/Advanced%20Greatstaff.md) | Knowledge | Very Far   | d6+6 mag         | Two-Handed | **_Powerful:_** On a successful attack, roll an additional damage die and discard the lowest result.                                               |
-| [Axe of Fortunis](weapons/Axe%20of%20Fortunis.md) | Strength  | Melee      | d10+8 mag        | Two-Handed | **_Lucky:_** On a failed attack, you can mark a Stress to reroll your attack.                                                                      |
-| [Blessed Anlace](weapons/Blessed%20Anlace.md) | Instinct  | Melee      | d10+6 mag        | One-Handed | **_Healing:_** During downtime, automatically clear a Hit Point.                                                                                   |
-| [Ghostblade](weapons/Ghostblade.md) | Presence  | Melee      | d10+7 phy or mag | One-Handed | **_Otherworldly:_** On a successful attack, you can deal physical or magic damage.                                                                 |
-| [Runes of Ruination](weapons/Runes%20of%20Ruination.md) | Knowledge | Very Close | d20+4 mag        | One-Handed | **_Painful:_** Each time you make a successful attack, you must mark a Stress.                                                                     |
-| [Widogast Pendant](weapons/Widogast%20Pendant.md) | Knowledge | Close      | d10+5 mag        | One-Handed | **_Timebending:_** You choose the target of your attack after making your attack roll.                                                             |
-| [Gilded Bow](weapons/Gilded%20Bow.md) | Finesse   | Far        | d6+7 mag         | Two-Handed | **_Self-Correcting:_** When you roll a 1 on a damage die, it deals 6 damage instead.                                                               |
-| [Firestaff](weapons/Firestaff.md) | Instinct  | Far        | d6+7 mag         | Two-Handed | **_Burning:_** When you roll a 6 on a damage die, the target must mark a Stress.                                                                   |
-| [Mage Orb](weapons/Mage%20Orb.md) | Knowledge | Far        | d6+7 mag         | One-Handed | **_Powerful:_** On a successful attack, roll an additional damage die and discard the lowest result.                                               |
-| [Ilmari's Rifle](weapons/Ilmaris%20Rifle.md) | Finesse   | Very Far   | d6+6 mag         | One-Handed | **_Reloading:_** After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again. |
+| [Meisterliche Arkane Handschuhe](waffen/Meisterliche%20Arkane%20Kampfandschuhe.md) | Stärke  | unmittelbar      | W10+9 mag        | zweihändig | —                                                                                                                                                  |
+| [Meisterliche Geweihte Axt](waffen/Meisterliche%20Geheiligte%20Axt.md) | Stärke  | unmittelbar      | W8+7 mag         | einhändig | —                                                                                                                                                  |
+| [Meisterliche Leuchtende Ringe](waffen/Meisterliche%20Leuchtende%20Ringe.md) | Agilität   | sehr kurz | W10+8 mag        | zweihändig | —                                                                                                                                                  |
+| [Meisterliche Handrunen](waffen/Meisterliche%20Handrunen.md) | Instinkt  | sehr kurz | W10+6 mag        | einhändig | —                                                                                                                                                  |
+| [Meisterliche Zurückkehrende Klinge](waffen/Meisterliche%20Wiederkehrende%20Klinge.md) | Geschick   | kurz      | W8+6 mag         | einhändig | **_Zurückkehrend:_** Wenn diese Waffe innerhalb ihrer Distanz geworfen wird, erscheint sie sofort nach dem Angriff in deiner Hand.                                |
+| [Meisterlicher Kurzstab](waffen/Meisterlicher%20Kurzstab.md) | Instinkt  | kurz      | W8+7 mag         | einhändig | —                                                                                                                                                  |
+| [Meisterlicher Dualstab](waffen/Meisterlicher%20Dualstab.md) | Instinkt  | weit        | W6+9 mag         | zweihändig | —                                                                                                                                                  |
+| [Meisterliches Zepter](waffen/Meisterliches%20Zepter.md) | Präsenz  | weit        | W6+6 mag         | zweihändig | **_Vielseitig:_** Diese Waffe kann auch mit folgenden Werten verwendet werden: Präsenz, unmittelbar, W8+4.                                                         |
+| [Meisterlicher Zauberstab](waffen/Meisterlicher%20Zauberstab.md) | Wissen | weit        | W6+7 mag         | einhändig | —                                                                                                                                                  |
+| [Meisterlicher Großstab](waffen/Meisterlicher%20Gro%C3%9Fstab.md) | Wissen | sehr weit   | W6+6 mag         | zweihändig | **_Mächtig:_** Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                               |
+| [Axt von Fortunis](waffen/Axt%20von%20Fortunis.md) | Stärke  | unmittelbar      | W10+8 mag        | zweihändig | **_Glücklich:_** Bei einem fehlgeschlagenen Angriff kannst du 1 Stress markieren, um deinen Angriff neu zu würfeln.                                                                      |
+| [Gesegneter Anlace](waffen/Gesegneter%20Dolch.md) | Instinkt  | unmittelbar      | W10+6 mag        | einhändig | **_Heilend:_** Während einer Auszeit löschst du automatisch 1 Trefferpunkt.                                                                                   |
+| [Geisterklinge](waffen/Geisterklinge.md) | Präsenz  | unmittelbar      | W10+7 phy oder mag | einhändig | **_Jenseitig:_** Bei einem erfolgreichen Angriff kannst du physischen oder magischen Schaden zufügen.                                                                 |
+| [Runen der Verwüstung](waffen/Runen%20des%20Ruins.md) | Wissen | sehr kurz | W20+4 mag        | einhändig | **_Schmerzhaft:_** Jedes Mal, wenn du einen erfolgreichen Angriff ausführst, musst du 1 Stress markieren.                                                                     |
+| [Widogast-Anhänger](waffen/Widogast-Amulett.md) | Wissen | kurz      | W10+5 mag        | einhändig | **_Zeitbeugend:_** Du wählst das Ziel deines Angriffs, nachdem du deinen Angriffswurf ausgeführt hast.                                                             |
+| [Vergoldeter Bogen](waffen/Goldener%20Bogen.md) | Geschick   | weit        | W6+7 mag         | zweihändig | **_Selbstkorrigierend:_** Wenn du eine 1 auf einem Schadenswürfel würfelst, verursacht sie stattdessen 6 Schaden.                                                               |
+| [Feuerstab](waffen/Feuerstab.md) | Instinkt  | weit        | W6+7 mag         | zweihändig | **_Brennend:_** Wenn du eine 6 auf einem Schadenswürfel würfelst, muss das Ziel 1 Stress markieren.                                                                   |
+| [Magierkugel](waffen/Magische%20Kugel.md) | Wissen | weit        | W6+7 mag         | einhändig | **_Mächtig:_** Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                               |
+| [Ilmaris Gewehr](waffen/Ilmaris%20Gewehr.md) | Geschick   | sehr weit   | W6+6 mag         | einhändig | **_Nachladen:_** Nachdem du einen Angriff ausgeführt hast, würfle einen W6. Bei einer 1 musst du 1 Stress markieren, um diese Waffe nachzuladen, bevor du sie erneut abfeuern kannst. |
 
-##### TIER 4 (LEVELS 8-10) Physical Weapons
+##### RANG 4 (STUFEN 8–10) Physische Waffen
 
-| Name                   | Trait    | Range      | Damage     | Burden     | Feature                                                                                                                                  |
+| Name                   | Attribut    | Distanz      | Schaden     | Führung     | Merkmal                                                                                                                                  |
 | ---------------------- | -------- | ---------- | ---------- | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| [Legendary Broadsword](weapons/Legendary%20Broadsword.md) | Agility  | Melee      | d8+9 phy   | One-Handed | **_Reliable:_** +1 to attack rolls                                                                                                       |
-| [Legendary Longsword](weapons/Legendary%20Longsword.md) | Agility  | Melee      | d10+12 phy | Two-Handed | —                                                                                                                                        |
-| [Legendary Battleaxe](weapons/Legendary%20Battleaxe.md) | Strength | Melee      | d10+12 phy | Two-Handed | —                                                                                                                                        |
-| [Legendary Greatsword](weapons/Legendary%20Greatsword.md) | Strength | Melee      | d10+12 phy | Two-Handed | **_Massive:_** -1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result.                       |
-| [Legendary Mace](weapons/Legendary%20Mace.md) | Strength | Melee      | d8+10 phy  | One-Handed | —                                                                                                                                        |
-| [Legendary Warhammer](weapons/Legendary%20Warhammer.md) | Strength | Melee      | d12+12 phy | Two-Handed | **_Heavy:_** -1 to Evasion                                                                                                               |
-| [Legendary Dagger](weapons/Legendary%20Dagger.md) | Finesse  | Melee      | d8+9 phy   | One-Handed | —                                                                                                                                        |
-| [Legendary Quarterstaff](weapons/Legendary%20Quarterstaff.md) | Instinct | Melee      | d10+12 phy | Two-Handed | —                                                                                                                                        |
-| [Legendary Cutlass](weapons/Legendary%20Cutlass.md) | Presence | Melee      | d8+10 phy  | One-Handed | —                                                                                                                                        |
-| [Legendary Rapier](weapons/Legendary%20Rapier.md) | Presence | Melee      | d8+9 phy   | One-Handed | **_Quick:_** When you make an attack, you can mark a Stress to target another creature within range.                                     |
-| [Legendary Halberd](weapons/Legendary%20Halberd.md) | Strength | Very Close | d10+11 phy | Two-Handed | **_Cumbersome:_** -1 to Finesse                                                                                                          |
-| [Legendary Spear](weapons/Legendary%20Spear.md) | Finesse  | Very Close | d8+12 phy  | Two-Handed | —                                                                                                                                        |
-| [Legendary Shortbow](weapons/Legendary%20Shortbow.md) | Agility  | Far        | d6+12 phy  | Two-Handed | —                                                                                                                                        |
-| [Legendary Crossbow](weapons/Legendary%20Crossbow.md) | Finesse  | Far        | d6+10 phy  | One-Handed | —                                                                                                                                        |
-| [Legendary Longbow](weapons/Legendary%20Longbow.md) | Agility  | Very Far   | d8+12 phy  | Two-Handed | **_Cumbersome:_** -1 to Finesse                                                                                                          |
-| [Dual-Ended Sword](weapons/Dual-Ended%20Sword.md) | Agility  | Melee      | d10+9 phy  | Two-Handed | **Quick:** When you make an attack, you can mark a Stress to target another creature within range.                                       |
-| [Impact Gauntlet](weapons/Impact%20Gauntlet.md) | Strength | Melee      | d10+11 phy | One-Handed | **_Concussive:_** On a successful attack, you can spend a Hope to knock the target back to Far range.                                    |
-| [Sledge Axe](weapons/Sledge%20Axe.md) | Strength | Melee      | d12+13 phy | Two-Handed | **_Destructive:_** -1 to Agility; on a successful attack, all adversaries within Very Close range must mark a Stress.                    |
-| [Curved Dagger](weapons/Curved%20Dagger.md) | Finesse  | Melee      | d8+9 phy   | One-Handed | **_Serrated:_** When you roll a 1 on a damage die, it deals 8 damage instead.                                                            |
-| [Extended Polearm](weapons/Extended%20Polearm.md) | Finesse  | Very Close | d8+10 phy  | Two-Handed | **_Long:_** This weapon's attack targets all adversaries in a line within range.                                                         |
-| [Swinging Ropeblade](weapons/Swinging%20Ropeblade.md) | Presence | Close      | d8+9 phy   | Two-Handed | **_Grappling:_** On a successful attack, you can spend a Hope to Restrain the target or pull them into Melee range with you.             |
-| [Ricochet Axes](weapons/Ricochet%20Axes.md) | Agility  | Far        | d6+11 phy  | Two-Handed | **_Bouncing:_** Mark 1 or more Stress to hit that many targets in range of the attack.                                                   |
-| [Aantari Bow](weapons/Aantari%20Bow.md) | Finesse  | Far        | d6+11 phy  | Two-Handed | **_Reliable:_** +1 to attack rolls                                                                                                       |
-| [Hand Cannon](weapons/Hand%20Cannon.md) | Finesse  | Very Far   | d6+12 phy  | One-Handed | **_Reloading:_** After you make an attack, roll a d6. On a 1, you must mark a Stress to reload this weapon before you can fire it again. |
+| [Legendäres Breitschwert](waffen/Legend%C3%A4res%20Breitschwert.md) | Agilität  | unmittelbar      | W8+9 phy   | einhändig | **_Zuverlässig:_** +1 auf Angriffswürfe                                                                                                       |
+| [Legendäres Langschwert](waffen/Legend%C3%A4res%20Langschwert.md) | Agilität  | unmittelbar      | W10+12 phy | zweihändig | —                                                                                                                                        |
+| [Legendäre Streitaxt](waffen/Legend%C3%A4re%20Streitaxt.md) | Stärke | unmittelbar      | W10+12 phy | zweihändig | —                                                                                                                                        |
+| [Legendäres Großschwert](waffen/Legend%C3%A4res%20Gro%C3%9Fschwert.md) | Stärke | unmittelbar      | W10+12 phy | zweihändig | **_Massiv:_** –1 auf Ausweichen; würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                       |
+| [Legendärer Streitkolben](waffen/Legend%C3%A4rer%20Streitkolben.md) | Stärke | unmittelbar      | W8+10 phy  | einhändig | —                                                                                                                                        |
+| [Legendärer Kriegshammer](waffen/Legend%C3%A4rer%20Kriegshammer.md) | Stärke | unmittelbar      | W12+12 phy | zweihändig | **_Schwer:_** –1 auf Ausweichen                                                                                                               |
+| [Legendärer Dolch](waffen/Legend%C3%A4rer%20Dolch.md) | Geschick  | unmittelbar      | W8+9 phy   | einhändig | —                                                                                                                                        |
+| [Legendärer Quartstab](waffen/Legend%C3%A4rer%20Kampfstab.md) | Instinkt | unmittelbar      | W10+12 phy | zweihändig | —                                                                                                                                        |
+| [Legendäres Entermesser](waffen/Legend%C3%A4res%20Entermesser.md) | Präsenz | unmittelbar      | W8+10 phy  | einhändig | —                                                                                                                                        |
+| [Legendärer Degen](waffen/Legend%C3%A4res%20Rapier.md) | Präsenz | unmittelbar      | W8+9 phy   | einhändig | **_Schnell:_** Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen.                                     |
+| [Legendäre Hellebarde](waffen/Legend%C3%A4re%20Hellebarde.md) | Stärke | sehr kurz | W10+11 phy | zweihändig | **_Unhandlich:_** –1 auf Geschick                                                                                                          |
+| [Legendärer Speer](waffen/Legend%C3%A4rer%20Spie%C3%9F.md) | Geschick  | sehr kurz | W8+12 phy  | zweihändig | —                                                                                                                                        |
+| [Legendärer Kurzbogen](waffen/Legend%C3%A4rer%20Kurzbogen.md) | Agilität  | weit        | W6+12 phy  | zweihändig | —                                                                                                                                        |
+| [Legendäre Armbrust](waffen/Legend%C3%A4re%20Armbrust.md) | Geschick  | weit        | W6+10 phy  | einhändig | —                                                                                                                                        |
+| [Legendärer Langbogen](waffen/Legend%C3%A4rer%20Langbogen.md) | Agilität  | sehr weit   | W8+12 phy  | zweihändig | **_Unhandlich:_** –1 auf Geschick                                                                                                          |
+| [Doppelschneidiges Schwert](waffen/Doppelschwert.md) | Agilität  | unmittelbar      | W10+9 phy  | zweihändig | **Schnell:** Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen.                                       |
+| [Stoßhandschuh](waffen/Sto%C3%9Fhandschuh.md) | Stärke | unmittelbar      | W10+11 phy | einhändig | **_Erschütternd:_** Bei einem erfolgreichen Angriff kannst du 1 Hoffnung ausgeben, um das Ziel bis in weite Distanz zurückzustoßen.                                    |
+| [Spaltaxt](waffen/Spalthammer.md) | Stärke | unmittelbar      | W12+13 phy | zweihändig | **_Zerstörerisch:_** –1 auf Agilität; bei einem erfolgreichen Angriff müssen alle Gegner*innen innerhalb sehr kurzer Distanz 1 Stress markieren.                    |
+| [Gebogener Dolch](waffen/Krummdolch.md) | Geschick  | unmittelbar      | W8+9 phy   | einhändig | **_Gezähnt:_** Wenn du eine 1 auf einem Schadenswürfel würfelst, verursacht sie stattdessen 8 Schaden.                                                            |
+| [Verlängerte Stangenwaffe](waffen/Langspie%C3%9F.md) | Geschick  | sehr kurz | W8+10 phy  | zweihändig | **_Lang:_** Der Angriff dieser Waffe zielt auf alle Gegner*innen in einer Linie innerhalb der Distanz.                                                         |
+| [Schwingende Seilklinge](waffen/Lassomesser.md) | Präsenz | kurz      | W8+9 phy   | zweihändig | **_Festhaltend:_** Bei einem erfolgreichen Angriff kannst du 1 Hoffnung ausgeben, um das Ziel Festzusetzen oder es in unmittelbare Distanz zu dir zu ziehen.             |
+| [Abprallende Äxte](waffen/Prall%C3%A4xte.md) | Agilität  | weit        | W6+11 phy  | zweihändig | **_Abprallend:_** Markiere 1 oder mehr Stress, um ebenso viele Ziele in Reichweite des Angriffs zu treffen.                                                   |
+| [Aantari-Bogen](waffen/Aantari-Bogen.md) | Geschick  | weit        | W6+11 phy  | zweihändig | **_Zuverlässig:_** +1 auf Angriffswürfe                                                                                                       |
+| [Handkanone](waffen/Handkanone.md) | Geschick  | sehr weit   | W6+12 phy  | einhändig | **_Nachladen:_** Nachdem du einen Angriff ausgeführt hast, würfle einen W6. Bei einer 1 musst du 1 Stress markieren, um diese Waffe nachzuladen, bevor du sie erneut abfeuern kannst. |
 
-##### TIER 4 (LEVELS 8-10) Magic Weapons
+##### RANG 4 (STUFEN 8–10) Magische Waffen
 
-> _All magic weapons require a Spellcast trait_
+> _Alle magischen Waffen erfordern ein Zauberattribut_
 
-| Name                       | Trait     | Range      | Damage     | Burden     | Feature                                                                                                                                            |
+| Name                       | Attribut     | Distanz      | Schaden     | Führung     | Merkmal                                                                                                                                            |
 | -------------------------- | --------- | ---------- | ---------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Legendary Arcane Gauntlets](weapons/Legendary%20Arcane%20Gauntlets.md) | Strength  | Melee      | d10+12 mag | Two-Handed | —                                                                                                                                                  |
-| [Legendary Hallowed Axe](weapons/Legendary%20Hallowed%20Axe.md) | Strength  | Melee      | d8+10 mag  | One-Handed | —                                                                                                                                                  |
-| [Legendary Glowing Rings](weapons/Legendary%20Glowing%20Rings.md) | Agility   | Very Close | d10+11 mag | Two-Handed | —                                                                                                                                                  |
-| [Legendary Hand Runes](weapons/Legendary%20Hand%20Runes.md) | Instinct  | Very Close | d10+9 mag  | One-Handed | —                                                                                                                                                  |
-| [Legendary Returning Blade](weapons/Legendary%20Returning%20Blade.md) | Finesse   | Close      | d8+9 mag   | One-Handed | **_Returning:_** When this weapon is thrown within its range, it appears in your hand immediately after the attack.                                |
-| [Legendary Shortstaff](weapons/Legendary%20Shortstaff.md) | Instinct  | Close      | d8+10 mag  | One-Handed | —                                                                                                                                                  |
-| [Legendary Dualstaff](weapons/Legendary%20Dualstaff.md) | Instinct  | Far        | d8+12 mag  | Two-Handed | —                                                                                                                                                  |
-| [Legendary Scepter](weapons/Legendary%20Scepter.md) | Presence  | Far        | d6+9 mag   | Two-Handed | **_Versatile:_** This weapon can also be used with these statistics—Presence, Melee, d8+6.                                                         |
-| [Legendary Wand](weapons/Legendary%20Wand.md) | Knowledge | Far        | d6+10 mag  | One-Handed | —                                                                                                                                                  |
-| [Legendary Greatstaff](weapons/Legendary%20Greatstaff.md) | Knowledge | Very Far   | d6+9 mag   | Two-Handed | **_Powerful:_** On a successful attack, roll an additional damage die and discard the lowest result.                                               |
-| [Sword of Light & Flame](weapons/Sword%20of%20Light%20and%20Flame.md) | Strength  | Melee      | d10+11 mag | Two-Handed | **_Hot:_** This weapon cuts through solid material.                                                                                                |
-| [Siphoning Gauntlets](weapons/Siphoning%20Gauntlets.md) | Presence  | Melee      | d10+9 mag  | Two-Handed | **_Lifestealing:_** On a successful attack, roll a d6. On a result of 6, clear a Hit Point or clear a Stress.                                      |
-| [Midas Scythe](weapons/Midas%20Scythe.md) | Knowledge | Melee      | d10+9 mag  | Two-Handed | **_Greedy:_** Spend a handful of gold to gain a +1 bonus to your Proficiency on a damage roll.                                                     |
-| [Floating Bladeshards](weapons/Floating%20Bladeshards.md) | Instinct  | Close      | d8+9 mag   | One-Handed | **_Powerful:_** On a successful attack, roll an additional damage die and discard the lowest result.                                               |
-| [Bloodstaff](weapons/Bloodstaff.md) | Instinct  | Far        | d20+7 mag  | Two-Handed | **_Painful:_** Each time you make a successful attack, you must mark a Stress.                                                                     |
-| [Thistlebow](weapons/Thistlebow.md) | Instinct  | Far        | d6+13 mag  | Two-Handed | **_Reliable:_** +1 to attack rolls                                                                                                                 |
-| [Wand of Essek](weapons/Wand%20of%20Essek.md) | Knowledge | Far        | d8+13 mag  | One-Handed | **_Timebending:_** You can choose the target of your attack after making your attack roll.                                                         |
-| [Magus Revolver](weapons/Magus%20Revolver.md) | Finesse   | Very Far   | d6+13 mag  | One-Handed | **_Reloading:_** After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again. |
-| [Fusion Gloves](weapons/Fusion%20Gloves.md) | Knowledge | Very Far   | d6+9 mag   | Two-Handed | **_Bonded:_** Gain a bonus to your damage rolls equal to your level.                                                                               |
+| [Legendäre Arkane Handschuhe](waffen/Legend%C3%A4re%20Arkane%20Kampfandschuhe.md) | Stärke  | unmittelbar      | W10+12 mag | zweihändig | —                                                                                                                                                  |
+| [Legendäre Geweihte Axt](waffen/Legend%C3%A4re%20Geheiligte%20Axt.md) | Stärke  | unmittelbar      | W8+10 mag  | einhändig | —                                                                                                                                                  |
+| [Legendäre Leuchtende Ringe](waffen/Legend%C3%A4re%20Leuchtende%20Ringe.md) | Agilität   | sehr kurz | W10+11 mag | zweihändig | —                                                                                                                                                  |
+| [Legendäre Handrunen](waffen/Legend%C3%A4re%20Handrunen.md) | Instinkt  | sehr kurz | W10+9 mag  | einhändig | —                                                                                                                                                  |
+| [Legendäre Zurückkehrende Klinge](waffen/Legend%C3%A4re%20Wiederkehrende%20Klinge.md) | Geschick   | kurz      | W8+9 mag   | einhändig | **_Zurückkehrend:_** Wenn diese Waffe innerhalb ihrer Distanz geworfen wird, erscheint sie sofort nach dem Angriff in deiner Hand.                                |
+| [Legendärer Kurzstab](waffen/Legend%C3%A4rer%20Kurzstab.md) | Instinkt  | kurz      | W8+10 mag  | einhändig | —                                                                                                                                                  |
+| [Legendärer Dualstab](waffen/Legend%C3%A4rer%20Dualstab.md) | Instinkt  | weit        | W8+12 mag  | zweihändig | —                                                                                                                                                  |
+| [Legendäres Zepter](waffen/Legend%C3%A4res%20Zepter.md) | Präsenz  | weit        | W6+9 mag   | zweihändig | **_Vielseitig:_** Diese Waffe kann auch mit folgenden Werten verwendet werden: Präsenz, unmittelbar, W8+6.                                                         |
+| [Legendärer Zauberstab](waffen/Legend%C3%A4rer%20Zauberstab.md) | Wissen | weit        | W6+10 mag  | einhändig | —                                                                                                                                                  |
+| [Legendärer Großstab](waffen/Legend%C3%A4rer%20Gro%C3%9Fstab.md) | Wissen | sehr weit   | W6+9 mag   | zweihändig | **_Mächtig:_** Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                               |
+| [Schwert aus Licht & Flamme](waffen/Flammenschwert.md) | Stärke  | unmittelbar      | W10+11 mag | zweihändig | **_Heiß:_** Diese Waffe schneidet durch festes Material.                                                                                                |
+| [Absaugende Handschuhe](waffen/Raubhandschuhe.md) | Präsenz  | unmittelbar      | W10+9 mag  | zweihändig | **_Lebensraubend:_** Bei einem erfolgreichen Angriff würfle einen W6. Bei einer 6 löschst du einen Trefferpunkt oder löschst 1 Stress.                                      |
+| [Midas-Sense](waffen/Midas-Sense.md) | Wissen | unmittelbar      | W10+9 mag  | zweihändig | **_Habgierig:_** Gib eine Handvoll Gold aus, um einen +1 Bonus auf deine Übung bei einem Schadenswurf zu erhalten.                                                     |
+| [Schwebende Klingensplitter](waffen/Schwebende%20Klingen.md) | Instinkt  | kurz      | W8+9 mag   | einhändig | **_Mächtig:_** Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                               |
+| [Blutstab](waffen/Blutstab.md) | Instinkt  | weit        | W20+7 mag  | zweihändig | **_Schmerzhaft:_** Jedes Mal, wenn du einen erfolgreichen Angriff ausführst, musst du 1 Stress markieren.                                                                     |
+| [Distelbogen](waffen/Distelbogen.md) | Instinkt  | weit        | W6+13 mag  | zweihändig | **_Zuverlässig:_** +1 auf Angriffswürfe                                                                                                                 |
+| [Zauberstab von Essek](waffen/Stab%20von%20Essek.md) | Wissen | weit        | W8+13 mag  | einhändig | **_Zeitbeugend:_** Du kannst das Ziel deines Angriffs wählen, nachdem du deinen Angriffswurf ausgeführt hast.                                                         |
+| [Magus-Revolver](waffen/Magus-Revolver.md) | Geschick   | sehr weit   | W6+13 mag  | einhändig | **_Nachladen:_** Nachdem du einen Angriff ausgeführt hast, würfle einen W6. Bei einer 1 musst du 1 Stress markieren, um diese Waffe nachzuladen, bevor du sie erneut abfeuern kannst. |
+| [Fusionshandschuhe](waffen/Verschmelzungshandschuhe.md) | Wissen | sehr weit   | W6+9 mag   | zweihändig | **_Verbunden:_** Erhalte einen Bonus auf deine Schadenswürfe in Höhe deiner Stufe.                                                                               |
 
-#### SECONDARY WEAPON TABLES
+#### SEKUNDÄRWAFFENTABELLEN
 
-_Players can choose one Tier 1 secondary weapon during character creation. The GM can make other weapons available throughout the campaign as the PCs level up._
+_Spielende können bei der Charaktererschaffung eine Rang-1-Sekundärwaffe wählen. Die SL kann im Verlauf der Kampagne weitere Waffen verfügbar machen, während die SC aufsteigen._
 
-##### TIER 1 (LEVEL 1)
+##### RANG 1 (STUFE 1)
 
-| Name          | Trait    | Range      | Damage   | Burden     | Feature                                                                                                            |
+| Name          | Attribut    | Distanz      | Schaden   | Führung     | Merkmal                                                                                                            |
 | ------------- | -------- | ---------- | -------- | ---------- | ------------------------------------------------------------------------------------------------------------------ |
-| [Shortsword](weapons/Shortsword.md) | Agility  | Melee      | d8 phy   | One-Handed | **_Paired:_** +2 to primary weapon damage to targets within Melee range                                            |
-| [Round Shield](weapons/Round%20Shield.md) | Strength | Melee      | d4 phy   | One-Handed | **_Protective:_** +1 to Armor Score                                                                                |
-| [Tower Shield](weapons/Tower%20Shield.md) | Strength | Melee      | d6 phy   | One-Handed | **_Barrier:_** +2 to Armor Score; -1 to Evasion                                                                    |
-| [Small Dagger](weapons/Small%20Dagger.md) | Finesse  | Melee      | d8 phy   | One-Handed | **_Paired:_** +2 to primary weapon damage to targets within Melee range                                            |
-| [Whip](weapons/Whip.md) | Presence | Very Close | d6 phy   | One-Handed | **_Startling:_** Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range. |
-| [Grappler](weapons/Grappler.md) | Finesse  | Close      | d6 phy   | One-Handed | **_Hooked:_** On a successful attack, you can pull the target into Melee range.                                    |
-| [Hand Crossbow](weapons/Hand%20Crossbow.md) | Finesse  | Far        | d6+1 phy | One-Handed | —                                                                                                                  |
+| [Kurzschwert](waffen/Kurzschwert.md) | Agilität  | unmittelbar      | W8 phy   | einhändig | **_Paarweise:_** +2 auf den Schaden der Primärwaffe gegen Ziele in unmittelbarer Distanz                                            |
+| [Rundschild](waffen/Rundschild.md) | Stärke | unmittelbar      | W4 phy   | einhändig | **_Schützend:_** +1 auf Rüstungswert                                                                                |
+| [Turmschild](waffen/Langschild.md) | Stärke | unmittelbar      | W6 phy   | einhändig | **_Barriere:_** +2 auf Rüstungswert; –1 auf Ausweichen                                                                    |
+| [Kleiner Dolch](waffen/Kleiner%20Dolch.md) | Geschick  | unmittelbar      | W8 phy   | einhändig | **_Paarweise:_** +2 auf den Schaden der Primärwaffe gegen Ziele in unmittelbarer Distanz                                            |
+| [Peitsche](waffen/Peitsche.md) | Präsenz | sehr kurz | W6 phy   | einhändig | **_Erschreckend:_** Markiere 1 Stress, um mit der Peitsche zu knallen und alle Gegner*innen innerhalb unmittelbarer Distanz bis in kurze Distanz zurückzudrängen. |
+| [Enterhaken](waffen/Enterhaken.md) | Geschick  | kurz      | W6 phy   | einhändig | **_Eingehakt:_** Bei einem erfolgreichen Angriff kannst du das Ziel in unmittelbare Distanz ziehen.                                    |
+| [Handarmbrust](waffen/Hand-Armbrust.md) | Geschick  | weit        | W6+1 phy | einhändig | —                                                                                                                  |
 
-##### TIER 2 (LEVELS 2-4)
+##### RANG 2 (STUFEN 2–4)
 
-| Name                   | Trait    | Range      | Damage   | Burden     | Feature                                                                                                                                                                                                                                                |
+| Name                   | Attribut    | Distanz      | Schaden   | Führung     | Merkmal                                                                                                                                                                                                                                                |
 | ---------------------- | -------- | ---------- | -------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Improved Shortsword](weapons/Improved%20Shortsword.md) | Agility  | Melee      | d8+2 phy | One-Handed | **_Paired:_** +3 to primary weapon damage to targets within Melee range                                                                                                                                                                                |
-| [Improved Round Shield](weapons/Improved%20Round%20Shield.md) | Strength | Melee      | d4+2 phy | One-Handed | **_Protective:_** +2 to Armor Score                                                                                                                                                                                                                    |
-| [Improved Tower Shield](weapons/Improved%20Tower%20Shield.md) | Strength | Melee      | d6+2 phy | One-Handed | **_Barrier:_** +3 to Armor Score; -1 to Evasion                                                                                                                                                                                                        |
-| [Improved Small Dagger](weapons/Improved%20Small%20Dagger.md) | Finesse  | Melee      | d8+2 phy | One-Handed | **_Paired:_** +3 to primary weapon damage to targets within Melee range                                                                                                                                                                                |
-| [Improved Whip](weapons/Improved%20Whip.md) | Presence | Very Close | d6+2 phy | One-Handed | **_Startling:_** Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range.                                                                                                                                     |
-| [Improved Grappler](weapons/Improved%20Grappler.md) | Finesse  | Close      | d6+2 phy | One-Handed | **_Hooked:_** On a successful attack, you can pull the target into Melee range.                                                                                                                                                                        |
-| [Improved Hand Crossbow](weapons/Improved%20Hand%20Crossbow.md) | Finesse  | Far        | d6+3 phy | One-Handed | —                                                                                                                                                                                                                                                      |
-| [Spiked Shield](weapons/Spiked%20Shield.md) | Strength | Melee      | d6+2 phy | One-Handed | **_Double Duty:_** +1 to Armor Score; +1 to primary weapon damage within Melee range                                                                                                                                                                   |
-| [Parrying Dagger](weapons/Parrying%20Dagger.md) | Finesse  | Melee      | d6+2 phy | One-Handed | **_Parry:_** When you are attacked, roll this weapon's damage dice. If any of the attacker's damage dice rolled the same value as your dice, the matching results are discarded from the attacker's damage dice before the damage you take is totaled. |
-| [Returning Axe](weapons/Returning%20Axe.md) | Agility  | Close      | d6+4 phy | One-Handed | **_Returning:_** When this weapon is thrown within its range, it appears in your hand immediately after the attack.                                                                                                                                    |
+| [Verbessertes Kurzschwert](waffen/Verbessertes%20Kurzschwert.md) | Agilität  | unmittelbar      | W8+2 phy | einhändig | **_Paarweise:_** +3 auf den Schaden der Primärwaffe gegen Ziele in unmittelbarer Distanz                                                                                                                                                                                |
+| [Verbesserter Rundschild](waffen/Verbesserter%20Rundschild.md) | Stärke | unmittelbar      | W4+2 phy | einhändig | **_Schützend:_** +2 auf Rüstungswert                                                                                                                                                                                                                    |
+| [Verbesserter Turmschild](waffen/Verbesserter%20Langschild.md) | Stärke | unmittelbar      | W6+2 phy | einhändig | **_Barriere:_** +3 auf Rüstungswert; –1 auf Ausweichen                                                                                                                                                                                                        |
+| [Verbesserter Kleiner Dolch](waffen/Verbesserter%20Kleiner%20Dolch.md) | Geschick  | unmittelbar      | W8+2 phy | einhändig | **_Paarweise:_** +3 auf den Schaden der Primärwaffe gegen Ziele in unmittelbarer Distanz                                                                                                                                                                                |
+| [Verbesserte Peitsche](waffen/Verbesserte%20Peitsche.md) | Präsenz | sehr kurz | W6+2 phy | einhändig | **_Erschreckend:_** Markiere 1 Stress, um mit der Peitsche zu knallen und alle Gegner*innen innerhalb unmittelbarer Distanz bis in kurze Distanz zurückzudrängen.                                                                                                                                     |
+| [Verbesserter Enterhaken](waffen/Verbesserter%20Enterhaken.md) | Geschick  | kurz      | W6+2 phy | einhändig | **_Eingehakt:_** Bei einem erfolgreichen Angriff kannst du das Ziel in unmittelbare Distanz ziehen.                                                                                                                                                                        |
+| [Verbesserte Handarmbrust](waffen/Verbesserte%20Hand-Armbrust.md) | Geschick  | weit        | W6+3 phy | einhändig | —                                                                                                                                                                                                                                                      |
+| [Stachelschild](waffen/Stachelschild.md) | Stärke | unmittelbar      | W6+2 phy | einhändig | **_Doppelter Dienst:_** +1 auf Rüstungswert; +1 auf den Schaden der Primärwaffe innerhalb unmittelbarer Distanz                                                                                                                                                                   |
+| [Parierdolch](waffen/Parierdolch.md) | Geschick  | unmittelbar      | W6+2 phy | einhändig | **_Parieren:_** Wenn du angegriffen wirst, würfle die Schadenswürfel dieser Waffe. Wenn einer der Schadenswürfel des Angreifers denselben Wert wie deine Würfel erzielt hat, werden die übereinstimmenden Ergebnisse aus den Schadenswürfeln des Angreifers entfernt, bevor der Schaden, den du erleidest, summiert wird. |
+| [Zurückkehrende Axt](waffen/Wiederkehrende%20Axt.md) | Agilität  | kurz      | W6+4 phy | einhändig | **_Zurückkehrend:_** Wenn diese Waffe innerhalb ihrer Distanz geworfen wird, erscheint sie sofort nach dem Angriff in deiner Hand.                                                                                                                                    |
 
-##### TIER 3 (LEVELS 5-7)
+##### RANG 3 (STUFEN 5–7)
 
-| Name                   | Trait     | Range      | Damage   | Burden     | Feature                                                                                                                                                     |
+| Name                   | Attribut     | Distanz      | Schaden   | Führung     | Merkmal                                                                                                                                                     |
 | ---------------------- | --------- | ---------- | -------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Advanced Shortsword](weapons/Advanced%20Shortsword.md) | Agility   | Melee      | d8+4 phy | One-Handed | **_Paired:_** +4 to primary weapon damage to targets within Melee range                                                                                     |
-| [Advanced Round Shield](weapons/Advanced%20Round%20Shield.md) | Strength  | Melee      | d4+4 phy | One-Handed | **_Protective:_** +3 to Armor Score                                                                                                                         |
-| [Advanced Tower Shield](weapons/Advanced%20Tower%20Shield.md) | Strength  | Melee      | d6+4 phy | One-Handed | **_Barrier:_** +4 to Armor Score; -1 to Evasion                                                                                                             |
-| [Advanced Small Dagger](weapons/Advanced%20Small%20Dagger.md) | Finesse   | Melee      | d8+4 phy | One-Handed | **_Paired:_** +4 to primary weapon damage to targets within Melee range                                                                                     |
-| [Advanced Whip](weapons/Advanced%20Whip.md) | Presence  | Very Close | d6+4 phy | One-Handed | **_Startling:_** Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range.                                          |
-| [Advanced Grappler](weapons/Advanced%20Grappler.md) | Finesse   | Close      | d6+4 phy | One-Handed | **_Hooked:_** On a successful attack, you can pull the target into Melee range.                                                                             |
-| [Advanced Hand Crossbow](weapons/Advanced%20Hand%20Crossbow.md) | Finesse   | Far        | d6+5 phy | One-Handed | —                                                                                                                                                           |
-| [Buckler](weapons/Buckler.md) | Agility   | Melee      | d4+4 phy | One-Handed | **_Deflecting:_** When you are attacked, you can mark an Armor Slot to gain a bonus to your Evasion equal to your available Armor Score against the attack. |
-| [Powered Gauntlet](weapons/Powered%20Gauntlet.md) | Knowledge | Close      | d6+4 phy | One-Handed | **_Charged:_** Mark a Stress to gain a +1 bonus to your Proficiency on a primary weapon attack.                                                             |
-| [Hand Sling](weapons/Hand%20Sling.md) | Finesse   | Very Far   | d6+4 phy | One-Handed | **_Versatile:_** This weapon can also be used with these statistics—Finesse, Close, d8+4.                                                                   |
+| [Meisterliches Kurzschwert](waffen/Meisterliches%20Kurzschwert.md) | Agilität   | unmittelbar      | W8+4 phy | einhändig | **_Paarweise:_** +4 auf den Schaden der Primärwaffe gegen Ziele in unmittelbarer Distanz                                                                                     |
+| [Meisterlicher Rundschild](waffen/Meisterliches%20Rundschild.md) | Stärke  | unmittelbar      | W4+4 phy | einhändig | **_Schützend:_** +3 auf Rüstungswert                                                                                                                         |
+| [Meisterlicher Turmschild](waffen/Meisterliches%20Langschild.md) | Stärke  | unmittelbar      | W6+4 phy | einhändig | **_Barriere:_** +4 auf Rüstungswert; –1 auf Ausweichen                                                                                                             |
+| [Meisterlicher Kleiner Dolch](waffen/Meisterlicher%20Kleiner%20Dolch.md) | Geschick   | unmittelbar      | W8+4 phy | einhändig | **_Paarweise:_** +4 auf den Schaden der Primärwaffe gegen Ziele in unmittelbarer Distanz                                                                                     |
+| [Meisterliche Peitsche](waffen/Meisterliche%20Peitsche.md) | Präsenz  | sehr kurz | W6+4 phy | einhändig | **_Erschreckend:_** Markiere 1 Stress, um mit der Peitsche zu knallen und alle Gegner*innen innerhalb unmittelbarer Distanz bis in kurze Distanz zurückzudrängen.                                          |
+| [Meisterlicher Enterhaken](waffen/Meisterlicher%20Enterhaken.md) | Geschick   | kurz      | W6+4 phy | einhändig | **_Eingehakt:_** Bei einem erfolgreichen Angriff kannst du das Ziel in unmittelbare Distanz ziehen.                                                                             |
+| [Meisterliche Handarmbrust](waffen/Meisterliche%20Hand-Armbrust.md) | Geschick   | weit        | W6+5 phy | einhändig | —                                                                                                                                                           |
+| [Faustschild](waffen/Faustschild.md) | Agilität   | unmittelbar      | W4+4 phy | einhändig | **_Ablenkend:_** Wenn du angegriffen wirst, kannst du ein Rüstungsfeld markieren, um einen Bonus auf dein Ausweichen in Höhe deines verfügbaren Rüstungswerts gegen den Angriff zu erhalten. |
+| [Kraftgetriebener Handschuh](waffen/Krafthandschuh.md) | Wissen | kurz      | W6+4 phy | einhändig | **_Geladen:_** Markiere 1 Stress, um einen +1 Bonus auf deine Übung bei einem Angriff mit einer Primärwaffe zu erhalten.                                                             |
+| [Handschleuder](waffen/Schleuder.md) | Geschick   | sehr weit   | W6+4 phy | einhändig | **_Vielseitig:_** Diese Waffe kann auch mit folgenden Werten verwendet werden: Geschick, kurz, W8+4.                                                                   |
 
-##### TIER 4 (LEVELS 8-10)
+##### RANG 4 (STUFEN 8–10)
 
-| Name                    | Trait    | Range      | Damage   | Burden     | Feature                                                                                                                                     |
+| Name                    | Attribut    | Distanz      | Schaden   | Führung     | Merkmal                                                                                                                                     |
 | ----------------------- | -------- | ---------- | -------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Legendary Shortsword](weapons/Legendary%20Shortsword.md) | Agility  | Melee      | d8+6 phy | One-Handed | **_Paired:_** +5 to primary weapon damage to targets within Melee range                                                                     |
-| [Legendary Round Shield](weapons/Legendary%20Round%20Shield.md) | Strength | Melee      | d4+6 phy | One-Handed | **_Protective:_** +4 to Armor Score                                                                                                         |
-| [Legendary Tower Shield](weapons/Legendary%20Tower%20Shield.md) | Strength | Melee      | d6+6 phy | One-Handed | **_Barrier:_** +5 to Armor Score; -1 to Evasion.                                                                                            |
-| [Legendary Small Dagger](weapons/Legendary%20Small%20Dagger.md) | Finesse  | Melee      | d8+6 phy | One-Handed | **_Paired:_** +5 to primary weapon damage to targets within Melee range                                                                     |
-| [Legendary Whip](weapons/Legendary%20Whip.md) | Presence | Very Close | d6+6 phy | One-Handed | **_Startling:_** Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range.                          |
-| [Legendary Grappler](weapons/Legendary%20Grappler.md) | Finesse  | Close      | d6+6 phy | One-Handed | **_Hooked:_** On a successful attack, you can pull the target into Melee range.                                                             |
-| [Legendary Hand Crossbow](weapons/Legendary%20Hand%20Crossbow.md) | Finesse  | Far        | d6+7 phy | One-Handed | —                                                                                                                                           |
-| [Braveshield](weapons/Braveshield.md) | Agility  | Melee      | d4+6 phy | One-Handed | **_Sheltering:_** When you mark an Armor Slot, it reduces damage for you and all allies within Melee range of you who took the same damage. |
-| [Knuckle Claws](weapons/Knuckle%20Claws.md) | Strength | Melee      | d6+8 phy | One-Handed | **_Doubled Up:_** When you make an attack with your primary weapon, you can deal damage to another target within Melee range.               |
-| [Primer Shard](weapons/Primer%20Shard.md) | Instinct | Very Close | d4 phy   | One-Handed | **_Locked On:_** On a successful attack, your next attack against the same target with your primary weapon automatically succeeds.          |
+| [Legendäres Kurzschwert](waffen/Legend%C3%A4res%20Kurzschwert.md) | Agilität  | unmittelbar      | W8+6 phy | einhändig | **_Paarweise:_** +5 auf den Schaden der Primärwaffe gegen Ziele in unmittelbarer Distanz                                                                     |
+| [Legendärer Rundschild](waffen/Legend%C3%A4rer%20Rundschild.md) | Stärke | unmittelbar      | W4+6 phy | einhändig | **_Schützend:_** +4 auf Rüstungswert                                                                                                         |
+| [Legendärer Turmschild](waffen/Legend%C3%A4rer%20Langschild.md) | Stärke | unmittelbar      | W6+6 phy | einhändig | **_Barriere:_** +5 auf Rüstungswert; –1 auf Ausweichen.                                                                                            |
+| [Legendärer Kleiner Dolch](waffen/Legend%C3%A4rer%20Kleiner%20Dolch.md) | Geschick  | unmittelbar      | W8+6 phy | einhändig | **_Paarweise:_** +5 auf den Schaden der Primärwaffe gegen Ziele in unmittelbarer Distanz                                                                     |
+| [Legendäre Peitsche](waffen/Legend%C3%A4re%20Peitsche.md) | Präsenz | sehr kurz | W6+6 phy | einhändig | **_Erschreckend:_** Markiere 1 Stress, um mit der Peitsche zu knallen und alle Gegner*innen innerhalb unmittelbarer Distanz bis in kurze Distanz zurückzudrängen.                          |
+| [Legendärer Enterhaken](waffen/Legend%C3%A4rer%20Enterhaken.md) | Geschick  | kurz      | W6+6 phy | einhändig | **_Eingehakt:_** Bei einem erfolgreichen Angriff kannst du das Ziel in unmittelbare Distanz ziehen.                                                             |
+| [Legendäre Handarmbrust](waffen/Legend%C3%A4re%20Hand-Armbrust.md) | Geschick  | weit        | W6+7 phy | einhändig | —                                                                                                                                           |
+| [Kühnes Schild](waffen/Schild%20der%20K%C3%Bchnen.md) | Agilität  | unmittelbar      | W4+6 phy | einhändig | **_Schützend:_** Wenn du ein Rüstungsfeld markierst, reduziert es den Schaden für dich und alle Verbündeten innerhalb unmittelbarer Distanz von dir, die denselben Schaden erlitten haben. |
+| [Schlagringklauen](waffen/Kn%C3%B6chelsporne.md) | Stärke | unmittelbar      | W6+8 phy | einhändig | **_Doppelt wirken:_** Wenn du einen Angriff mit deiner Primärwaffe ausführst, kannst du einem anderen Ziel innerhalb unmittelbarer Distanz Schaden zufügen.               |
+| [Zündersplitter](waffen/Zielsplitter.md) | Instinkt | sehr kurz | W4 phy   | einhändig | **_Aufgespurt:_** Bei einem erfolgreichen Angriff gelingt dein nächster Angriff gegen dasselbe Ziel mit deiner Primärwaffe automatisch.          |
 
-### COMBAT WHEELCHAIR
+### KAMPFROLLSTUHL
 
-_By Mark Thompson_
+_Von Mark Thompson_
 
-The combat wheelchair is a ruleset designed to help you play a wheelchair user in Daggerheart. This section provides mechanics and narrative guidance for you to work from, but feel free to adapt the flavor text to best suit your character. Have fun with your character's wheelchair design, and make it as unique or tailored to them as you please.
+Der Kampfrollstuhl ist ein Regelsatz, der euch dabei helfen soll, in Daggerheart eine Person im Rollstuhl zu spielen. Dieser Abschnitt liefert Mechaniken und erzählerische Hinweise, von denen ihr ausgehen könnt, aber ihr könnt den Fluff-Text gerne an euren Charakter anpassen. Habt Spaß am Design des Rollstuhls eures Charakters und macht ihn so einzigartig oder maßgeschneidert, wie ihr möchtet.
 
-##### ACTION AND MOVEMENT
+##### AKTION UND BEWEGUNG
 
-When describing how your character moves, you can use descriptions such as the following:
+Wenn ihr beschreibt, wie sich euer Charakter bewegt, könnt ihr Beschreibungen wie die folgenden verwenden:
 
-- "I roll over to the door to see if it's open."
-- "I wheel myself over to the group to ask what's going on."
-- "I pull my brakes and skid to a halt, turning in my seat to level my bow at the intruder."
+- „Ich rolle zur Tür, um zu sehen, ob sie offen ist.“
+- „Ich fahre mit meinem Rollstuhl zur Gruppe, um zu fragen, was los ist.“
+- „Ich ziehe meine Bremsen und komme mit einem Ruck zum Stehen, drehe mich in meinem Sitz um und richte meinen Bogen auf den Eindringling.“
 
-##### CONSEQUENCES
+##### KONSEQUENZEN
 
-Here are some ways you might describe complications you encounter when your character uses their wheelchair:
+Hier sind einige Möglichkeiten, wie ihr Komplikationen beschreiben könnt, auf die ihr stoßt, wenn euer Charakter seinen Rollstuhl benutzt:
 
-- "I pull my brakes, but I don't think to account for the loose gravel on the ground."
-- "I hit a patch of ice awkwardly and am sent skidding out past my target."
-- "I go to push off in pursuit, but one of my front caster wheels snags on a crack in the pavement, stalling me for a moment."
+- „Ich ziehe meine Bremsen, aber ich denke nicht daran, den lockeren Kies auf dem Boden zu berücksichtigen.“
+- „Ich treffe unglücklich auf eine Eisschicht und schlittere an meinem Ziel vorbei.“
+- „Ich will mich zum Verfolgen abstoßen, aber eines meiner vorderen Lenkrollen bleibt an einem Riss im Pflaster hängen und bremst mich für einen Moment aus.“
 
-GMs should avoid breaking a character's wheelchair or otherwise removing it from play as a consequence, unless everyone at the table, especially the wheelchair user's player, gives their approval.
+SL sollten es vermeiden, den Rollstuhl eines Charakters zu beschädigen oder anderweitig aus dem Spiel zu nehmen, es sei denn, alle am Tisch – besonders die Person, die den Rollstuhlnutzer spielt – geben ihre Zustimmung.
 
-##### EVASION
+##### AUSWEICHEN
 
-Your character is assumed to be skilled in moving their wheelchair and navigating numerous situations in it. As a result, the only wheelchair that gives a penalty to a PC's Evasion is the Heavy Frame model.
+Es wird vorausgesetzt, dass euer Charakter geübt darin ist, seinen Rollstuhl zu bewegen und sich mit ihm in vielen Situationen zurechtzufinden. Deshalb ist der einzige Rollstuhl, der einen Malus auf das Ausweichen eines SC gibt, das Schwere-Modell.
 
-##### BURDEN
+##### FÜHRUNG
 
-All wheelchairs can be maneuvered using one or two hands outside of combat. However, when being used as a weapon, the chair is restricted to requiring one or two hands to perform attacks, depending on the model you've chosen. If you're playing a character who has limited to no mobility in their arms, their wheelchair can be attuned to them by magical means. For example, your character might use a psychic link to guide the chair around like a pseudo-electric wheelchair. All the rules presented here can be tailored and adapted to any character's needs.
+Alle Rollstühle können außerhalb des Kampfes mit einer oder zwei Händen bewegt werden. Wird der Rollstuhl jedoch als Waffe eingesetzt, erfordert er je nach gewähltem Modell eine oder zwei Hände, um Angriffe auszuführen. Wenn ihr einen Charakter spielt, der in seinen Armen eingeschränkt oder gar nicht beweglich ist, kann sein Rollstuhl auf magische Weise auf ihn abgestimmt werden. Zum Beispiel könnte euer Charakter eine psychische Verbindung nutzen, um den Stuhl wie einen elektrischen Rollstuhl zu lenken. Alle hier vorgestellten Regeln können an die Bedürfnisse jedes Charakters angepasst werden.
 
-##### CHOOSING YOUR MODEL
+##### WAHL DES MODELLS
 
-All combat wheelchairs are equipped as Primary Weapons. There are three models of wheelchair available: light, heavy, and arcane. You're encouraged to consider the type of character you're playing and the class they belong to, then choose the model that best matches that character concept.
+Alle Kampfrollstühle werden als Primärwaffen ausgerüstet. Es gibt drei Rollstuhlmodelle: leicht, schwer und arkan. Wir empfehlen, die Art eures Charakters und seine Klasse zu bedenken und dann das Modell zu wählen, das am besten zu diesem Charakterkonzept passt.
 
-###### Light Frame Models
+###### Modelle mit Leichtem Rahmen
 
-Though tough, these wheelchairs have light frames that allow the chair to move with your character in more acrobatic ways. These models are best suited to adventurers who rely on speed and flexibility.
+Obwohl sie robust sind, haben diese Rollstühle leichte Rahmen, die es dem Stuhl ermöglichen, sich mit eurem Charakter auf akrobatischere Weise zu bewegen. Diese Modelle eignen sich am besten für Abenteuernde, die auf Schnelligkeit und Flexibilität setzen.
 
-| Name                             | Tier | Trait   | Range | Damage   | Burden     | Feature                                                                                              |
+| Name                             | Rang | Attribut   | Distanz | Schaden   | Führung     | Merkmal                                                                                              |
 | -------------------------------- | ---- | ------- | ----- | -------- | ---------- | ---------------------------------------------------------------------------------------------------- |
-| Light-Frame Wheelchair           | 1    | Agility | Melee | d8 phy   | One-Handed | **_Quick:_** When you make an attack, you can mark a Stress to target another creature within range. |
-| Improved Light-Frame Wheelchair  | 2    | Agility | Melee | d8+3 phy | One-Handed | **_Quick:_** When you make an attack, you can mark a Stress to target another creature within range. |
-| Advanced Light-Frame Wheelchair  | 3    | Agility | Melee | d8+6 phy | One-Handed | **_Quick:_** When you make an attack, you can mark a Stress to target another creature within range. |
-| Legendary Light-Frame Wheelchair | 4    | Agility | Melee | d8+9 phy | One-Handed | **_Quick:_** When you make an attack, you can mark a Stress to target another creature within range. |
+| Leichter Rollstuhl               | 1    | Agilität | unmittelbar | W8 phy   | einhändig | **_Schnell:_** Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen. |
+| Verbesserter Leichter Rollstuhl  | 2    | Agilität | unmittelbar | W8+3 phy | einhändig | **_Schnell:_** Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen. |
+| Meisterlicher Leichter Rollstuhl | 3    | Agilität | unmittelbar | W8+6 phy | einhändig | **_Schnell:_** Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen. |
+| Legendärer Leichter Rollstuhl    | 4    | Agilität | unmittelbar | W8+9 phy | einhändig | **_Schnell:_** Wenn du einen Angriff ausführst, kannst du 1 Stress markieren, um eine weitere Kreatur innerhalb der Distanz anzugreifen. |
 
-###### Heavy Frame Models
+###### Modelle mit Schwerem Rahmen
 
-These wheelchairs have bulky and heavier frames, allowing the chair to lend its weight to your character's attacks. It also makes them a bigger target.
+Diese Rollstühle haben massivere und schwerere Rahmen, sodass der Stuhl seinen Angriffen Wucht verleihen kann. Außerdem machen sie den Nutzer zu einem größeren Ziel.
 
-| NAME                             | TIER | TRAIT    | RANGE | DAMAGE     | BURDEN     | FEATURE                    |
+| NAME                             | RANG | ATTRIBUT    | DISTANZ | SCHADEN     | FÜHRUNG     | MERKMAL                    |
 | -------------------------------- | ---- | -------- | ----- | ---------- | ---------- | -------------------------- |
-| Heavy-Frame Wheelchair           | 1    | Strength | Melee | d12+3 phy  | Two-Handed | **_Heavy:_** -1 to Evasion |
-| Improved Heavy-Frame Wheelchair  | 2    | Strength | Melee | d12+6 phy  | Two-Handed | **_Heavy:_** -1 to Evasion |
-| Advanced Heavy-Frame Wheelchair  | 3    | Strength | Melee | d12+9 phy  | Two-Handed | **_Heavy:_** -1 to Evasion |
-| Legendary Heavy-Frame Wheelchair | 4    | Strength | Melee | d12+12 phy | Two-Handed | **_Heavy:_** -1 to Evasion |
+| Schwerer Rollstuhl               | 1    | Stärke | unmittelbar | W12+3 phy  | zweihändig | **_Schwer:_** –1 auf Ausweichen |
+| Verbesserter Schwerer Rollstuhl  | 2    | Stärke | unmittelbar | W12+6 phy  | zweihändig | **_Schwer:_** –1 auf Ausweichen |
+| Meisterlicher Schwerer Rollstuhl | 3    | Stärke | unmittelbar | W12+9 phy  | zweihändig | **_Schwer:_** –1 auf Ausweichen |
+| Legendärer Schwerer Rollstuhl    | 4    | Stärke | unmittelbar | W12+12 phy | zweihändig | **_Schwer:_** –1 auf Ausweichen |
 
-###### Arcane Frame Models
+###### Modelle mit Arkaneem Rahmen
 
-These wheelchairs have frames that are attuned to your character and their magic, allowing them to channel their spells through the chair. Unlike other primary magic weapons, the arcane-frame model doesn't specify a trait to use when making an attack with it. Instead, you use the Spellcast trait indicated by your subclass.
+Diese Rollstühle haben Rahmen, die auf euren Charakter und seine Magie abgestimmt sind, sodass sie eure Zauber durch den Stuhl kanalisieren können. Anders als andere magische Primärwaffen gibt das arkan-gerahmte Modell kein Attribut für einen Angriff mit ihm vor. Stattdessen verwendet ihr das Zauberattribut, das durch eure Subklasse festgelegt ist.
 
-| Name                              | Tier | Trait     | Range | Damage   | Burden     | Feature                            |
+| Name                              | Rang | Attribut     | Distanz | Schaden   | Führung     | Merkmal                            |
 | --------------------------------- | ---- | --------- | ----- | -------- | ---------- | ---------------------------------- |
-| Arcane-Frame Wheelchair           | 1    | Spellcast | Far   | d6 mag   | One-Handed | **_Reliable:_** +1 to attack rolls |
-| Improved Arcane-Frame Wheelchair  | 2    | Spellcast | Far   | d6+3 mag | One-Handed | **_Reliable:_** +1 to attack rolls |
-| Advanced Arcane-Frame Wheelchair  | 3    | Spellcast | Far   | d6+6 mag | One-Handed | **_Reliable:_** +1 to attack rolls |
-| Legendary Arcane-Frame Wheelchair | 4    | Spellcast | Far   | d6+9 mag | One-Handed | **_Reliable:_** +1 to attack rolls |
+| Arkaner Rollstuhl                 | 1    | Zauberattribut | weit   | W6 mag   | einhändig | **_Zuverlässig:_** +1 auf Angriffswürfe |
+| Verbesserter Arkaner Rollstuhl    | 2    | Zauberattribut | weit   | W6+3 mag | einhändig | **_Zuverlässig:_** +1 auf Angriffswürfe |
+| Meisterlicher Arkaner Rollstuhl   | 3    | Zauberattribut | weit   | W6+6 mag | einhändig | **_Zuverlässig:_** +1 auf Angriffswürfe |
+| Legendärer Arkaner Rollstuhl      | 4    | Zauberattribut | weit   | W6+9 mag | einhändig | **_Zuverlässig:_** +1 auf Angriffswürfe |
 
-### ARMOR
+### RÜSTUNG
 
-Every armor has a name, base damage thresholds, and a base Armor Score. Some armor also has a feature.
+Jede Rüstung hat einen Namen, Basisschwellen und einen Basiswert. Manche Rüstungen haben außerdem ein Merkmal.
 
-- An armor's **base armor score** indicates how many Armor Slots it provides its wearer before additional bonuses are added to calculate their total Armor Score. A PC's Armor Score can't exceed 12.
-- An armor's **base thresholds** determine its wearer's Major and Severe damage thresholds before adding bonuses to calculate their final damage thresholds. When recording your character's damage thresholds in the "Damage & Health" section of your character sheet, you always add your character's level to those values.
-- An armor's **feature** is a special rule that stays in effect while the armor is equipped.
+- Der **Basiswert** einer Rüstung gibt an, wie viele Rüstungsfelder sie ihrer Trägerin bzw. ihrem Träger bietet, bevor zusätzliche Boni zur Berechnung des gesamten Rüstungswerts hinzugefügt werden. Der Rüstungswert eines SC kann 12 nicht überschreiten.
+- Die **Basisschwellen** einer Rüstung bestimmen die Mittlere und die Schwere Schadensschwelle ihrer Trägerin bzw. ihres Trägers, bevor Boni zur Berechnung der endgültigen Schadensschwellen hinzugefügt werden. Wenn ihr die Schadensschwellen eures Charakters im Abschnitt „Schaden & Gesundheit“ eures Charakterbogens notiert, addiert ihr immer die Stufe eures Charakters zu diesen Werten.
+- Das **Merkmal** einer Rüstung ist eine besondere Regel, die wirksam bleibt, solange die Rüstung ausgerüstet ist.
 
-While **unarmored,** your character's base Armor Score is 0, their Major threshold is equal to their level, and their Severe threshold is equal to twice their level.
+**Ohne Rüstung** beträgt der Basiswert eures Charakters 0, seine Mittlere Schwelle entspricht seiner Stufe und seine Schwere Schwelle dem Doppelten seiner Stufe.
 
-###### REDUCING INCOMING DAMAGE
+###### EINGEHENDEN SCHADEN REDUZIEREN
 
-When you take damage, you can mark one Armor Slot to reduce the severity of the damage by one threshold (Severe to Major, Major to Minor, Minor to Nothing). If your character has an Armor Score of 0, you can't mark Armor Slots. If an effect temporarily increases your Armor Score, it increases your available Armor Slots by the same amount; when the effect ends, so does the availability of these Armor Slots.
+Wenn ihr Schaden erleidet, könnt ihr ein Rüstungsfeld markieren, um die Schwere des Schadens um eine Schwelle zu reduzieren (Schwer zu Mittel, Mittel zu Leicht, Leicht zu Kein Schaden). Hat euer Charakter einen Rüstungswert von 0, könnt ihr keine Rüstungsfelder markieren. Erhöht ein Effekt vorübergehend euren Rüstungswert, erhöht er eure verfügbaren Rüstungsfelder um denselben Betrag; endet der Effekt, endet auch die Verfügbarkeit dieser Rüstungsfelder.
 
-#### ARMOR TABLES
+#### RÜSTUNGSTABELLEN
 
-##### TIER 1 (LEVEL 1)
+##### RANG 1 (STUFE 1)
 
-| Name             | Base Thresholds | Base Score | Feature                                        |
+| Name             | Basisschwellen | Basiswert | Merkmal                                        |
 | ---------------- | --------------- | ---------- | ---------------------------------------------- |
-| [Gambeson Armor](armor/Gambeson%20Armor.md) | 5 / 11          | 3          | **_Flexible:_** +1 to Evasion                  |
-| [Leather Armor](armor/Leather%20Armor.md) | 6 / 13          | 3          | —                                              |
-| [Chainmail Armor](armor/Chainmail%20Armor.md) | 7 / 15          | 4          | **_Heavy:_** -1 to Evasion                     |
-| [Full Plate Armor](armor/Full%20Plate%20Armor.md) | 8 / 17          | 4          | **_Very Heavy:_** -2 to Evasion; -1 to Agility |
+| [Gambeson-Rüstung](ruestungen/Textilr%C3%BCstung.md) | 5 / 11          | 3          | **_Flexibel:_** +1 auf Ausweichen                  |
+| [Lederrüstung](ruestungen/Lederr%C3%BCstung.md) | 6 / 13          | 3          | —                                              |
+| [Kettenpanzer](ruestungen/Kettenpanzer.md) | 7 / 15          | 4          | **_Schwer:_** –1 auf Ausweichen                     |
+| [Vollplattenrüstung](ruestungen/Metallr%C3%BCstung.md) | 8 / 17          | 4          | **_Sehr schwer:_** –2 auf Ausweichen; –1 auf Agilität |
 
-##### TIER 2 (LEVELS 2-4)
+##### RANG 2 (STUFEN 2–4)
 
-| NAME                       | BASE THRESHOLDS | BASE SCORE | FEATURE                                                                                                                                                 |
+| NAME                       | BASISSCHWELLEN | BASISWERT | MERKMAL                                                                                                                                                 |
 | -------------------------- | --------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Improved Gambeson Armor](armor/Improved%20Gambeson%20Armor.md) | 7 / 16          | 4          | **_Flexible:_** +1 to Evasion                                                                                                                           |
-| [Improved Leather Armor](armor/Improved%20Leather%20Armor.md) | 9 / 20          | 4          | —                                                                                                                                                       |
-| [Improved Chainmail Armor](armor/Improved%20Chainmail%20Armor.md) | 11 / 24         | 5          | **_Heavy:_** -1 to Evasion                                                                                                                              |
-| [Improved Full Plate Armor](armor/Improved%20Full%20Plate%20Armor.md) | 13 / 28         | 5          | **_Very Heavy:_** -2 to Evasion; -1 to Agility                                                                                                          |
-| [Elundrian Chain Armor](armor/Elundrian%20Chain%20Armor.md) | 9 / 21          | 4          | **_Warded:_** You reduce incoming magic damage by your Armor Score before applying it to your damage thresholds.                                        |
-| [Harrowbone Armor](armor/Harrowbone%20Armor.md) | 9 / 21          | 4          | **_Resilient:_** Before you mark your last Armor Slot, roll a d6. On a result of 6, reduce the severity by one threshold without marking an Armor Slot. |
-| [IronTree Breastplate Armor](armor/IronTree%20Breastplate%20Armor.md) | 9 / 20          | 4          | **_Reinforced:_** When you mark your last Armor Slot, increase your damage thresholds by +2 until you clear at least 1 Armor Slot.                      |
-| [Runetan Floating Armor](armor/Runetan%20Floating%20Armor.md) | 9 / 20          | 4          | **_Shifting:_** When you are targeted for an attack, you can mark an Armor Slot to give the attack roll against you disadvantage.                       |
-| [Tyris Soft Armor](armor/Tyris%20Soft%20Armor.md) | 8 / 18          | 5          | **_Quiet:_** You gain a +2 bonus to rolls you make to move silently.                                                                                    |
-| [Rosewild Armor](armor/Rosewild%20Armor.md) | 11 / 23         | 5          | **_Hopeful:_** When you would spend a Hope, you can mark an Armor Slot instead.                                                                         |
+| [Verbesserte Gambeson-Rüstung](ruestungen/Verbesserte%20Textilr%C3%BCstung.md) | 7 / 16          | 4          | **_Flexibel:_** +1 auf Ausweichen                                                                                                                           |
+| [Verbesserte Lederrüstung](ruestungen/Verbesserte%20Lederr%C3%BCstung.md) | 9 / 20          | 4          | —                                                                                                                                                       |
+| [Verbesserter Kettenpanzer](ruestungen/Verbesserter%20Kettenpanzer.md) | 11 / 24         | 5          | **_Schwer:_** –1 auf Ausweichen                                                                                                                              |
+| [Verbesserte Vollplattenrüstung](ruestungen/Verbesserte%20Metallr%C3%BCstung.md) | 13 / 28         | 5          | **_Sehr schwer:_** –2 auf Ausweichen; –1 auf Agilität                                                                                                          |
+| [Elundrianischer Kettenpanzer](ruestungen/Elundrian-Kettenr%C3%BCstung.md) | 9 / 21          | 4          | **_Verwahr:_** Du reduzierst eingehenden magischen Schaden um deinen Rüstungswert, bevor du ihn auf deine Schadensschwellen anwendest.                                        |
+| [Harrowbone-Rüstung](ruestungen/Hartknochenr%C3%BCstung.md) | 9 / 21          | 4          | **_Widerstandsfähig:_** Bevor du dein letztes Rüstungsfeld markierst, würfle einen W6. Senke bei einer 6 die Schwere des Schadens um eine Schwelle, ohne ein Rüstungsfeld zu markieren. |
+| [Eiserne-Baum-Brustplatte](ruestungen/Eisenstamm-Brustplattenr%C3%BCstung.md) | 9 / 20          | 4          | **_Verstärkt:_** Wenn du dein letztes Rüstungsfeld markierst, erhöhe deine Schadensschwellen um +2, bis du mindestens 1 Rüstungsfeld löschst.                      |
+| [Runetan-Schweberüstung](ruestungen/Runetan-Schweber%C3%BCstung.md) | 9 / 20          | 4          | **_Verschoben:_** Wenn du Ziel eines Angriffs wirst, kannst du ein Rüstungsfeld markieren, um dem Angriffswurf gegen dich einen Nachteil zu geben.                       |
+| [Tyris-Weichrüstung](ruestungen/Tyris-Weichpanzer.md) | 8 / 18          | 5          | **_Leise:_** Du erhältst einen +2 Bonus auf Würfe, die du zum lautlosen Bewegen ausführst.                                                                                    |
+| [Rosewild-Rüstung](ruestungen/Rosdorn-R%C3%BCstung.md) | 11 / 23         | 5          | **_Hoffnungsvoll:_** Wenn du Hoffnung ausgeben würdest, kannst du stattdessen ein Rüstungsfeld markieren.                                                                         |
 
-##### TIER 3 (LEVELS 5-7)
+##### RANG 3 (STUFEN 5–7)
 
-| Name                      | Base Thresholds | Base Score | Feature                                                                                                          |
+| Name                      | Basisschwellen | Basiswert | Merkmal                                                                                                          |
 | ------------------------- | --------------- | ---------- | ---------------------------------------------------------------------------------------------------------------- |
-| [Advanced Gambeson Armor](armor/Advanced%20Gambeson%20Armor.md) | 9 / 23          | 5          | **_Flexible:_** +1 to Evasion                                                                                    |
-| [Advanced Leather Armor](armor/Advanced%20Leather%20Armor.md) | 11 / 27         | 5          | —                                                                                                                |
-| [Advanced Chainmail Armor](armor/Advanced%20Chainmail%20Armor.md) | 13 / 31         | 6          | **_Heavy:_** -1 to Evasion                                                                                       |
-| [Advanced Full Plate Armor](armor/Advanced%20Full%20Plate%20Armor.md) | 15 / 35         | 6          | **_Very Heavy:_** -2 to Evasion; -1 to Agility                                                                   |
-| [Bellamoi Fine Armor](armor/Bellamoi%20Fine%20Armor.md) | 11 / 27         | 5          | **_Gilded:_** +1 to Presence                                                                                     |
-| [Dragonscale Armor](armor/Dragonscale%20Armor.md) | 11 / 27         | 5          | **_Impenetrable:_** Once per short rest, when you would mark your last Hit Point, you can instead mark a Stress. |
-| [Spiked Plate Armor](armor/Spiked%20Plate%20Armor.md) | 10 / 25         | 5          | **_Sharp:_** On a successful attack against a target within Melee range, add a d4 to the damage roll.            |
-| [Bladefare Armor](armor/Bladefare%20Armor.md) | 16 / 39         | 6          | **_Physical:_** You can't mark an Armor Slot to reduce magic damage.                                             |
-| [Monett's Cloak](armor/Monetts%20Cloak.md) | 16 / 39         | 6          | **_Magic:_** You can't mark an Armor Slot to reduce physical damage.                                             |
-| [Runes of Fortification](armor/Runes%20of%20Fortification.md) | 17 / 43         | 6          | **_Painful:_** Each time you mark an Armor Slot, you must mark a Stress.                                         |
+| [Meisterliche Gambeson-Rüstung](ruestungen/Meisterliche%20Textilr%C3%BCstung.md) | 9 / 23          | 5          | **_Flexibel:_** +1 auf Ausweichen                                                                                    |
+| [Meisterliche Lederrüstung](ruestungen/Meisterliche%20Lederr%C3%BCstung.md) | 11 / 27         | 5          | —                                                                                                                |
+| [Meisterlicher Kettenpanzer](ruestungen/Meisterlicher%20Kettenpanzer.md) | 13 / 31         | 6          | **_Schwer:_** –1 auf Ausweichen                                                                                       |
+| [Meisterliche Vollplattenrüstung](ruestungen/Meisterliche%20Metallr%C3%BCstung.md) | 15 / 35         | 6          | **_Sehr schwer:_** –2 auf Ausweichen; –1 auf Agilität                                                                   |
+| [Bellamoi-Feinrüstung](ruestungen/Bellamoi-R%C3%BCstung.md) | 11 / 27         | 5          | **_Vergoldet:_** +1 auf Präsenz                                                                                     |
+| [Drachenschuppenrüstung](ruestungen/Drachenschuppenpanzer.md) | 11 / 27         | 5          | **_Undurchdringlich:_** Einmal pro kurzer Rast kannst du, wenn du deinen letzten Trefferpunkt markieren würdest, stattdessen 1 Stress markieren. |
+| [Stachelplattenrüstung](ruestungen/Metall-Dornenr%C3%BCstung.md) | 10 / 25         | 5          | **_Scharf:_** Bei einem erfolgreichen Angriff gegen ein Ziel in unmittelbarer Distanz füge dem Schadenswurf einen W4 hinzu.            |
+| [Bladefare-Rüstung](ruestungen/Bladefare-R%C3%BCstung.md) | 16 / 39         | 6          | **_Physisch:_** Du kannst kein Rüstungsfeld markieren, um magischen Schaden zu reduzieren.                                             |
+| [Monetts Umhang](ruestungen/Monetts%20Umhang.md) | 16 / 39         | 6          | **_Magisch:_** Du kannst kein Rüstungsfeld markieren, um physischen Schaden zu reduzieren.                                             |
+| [Runen der Befestigung](ruestungen/Runen%20der%20Festung.md) | 17 / 43         | 6          | **_Schmerzhaft:_** Jedes Mal, wenn du ein Rüstungsfeld markierst, musst du 1 Stress markieren.                                         |
 
-##### TIER 4 (LEVELS 8-10)
+##### RANG 4 (STUFEN 8–10)
 
-| NAME                       | BASE THRESHOLDS | BASE SCORE | FEATURE                                                                                                                      |
+| NAME                       | BASISSCHWELLEN | BASISWERT | MERKMAL                                                                                                                      |
 | -------------------------- | --------------- | ---------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| [Legendary Gambeson Armor](armor/Legendary%20Gambeson%20Armor.md) | 11 / 32         | 6          | **_Flexible:_** +1 to Evasion                                                                                                |
-| [Legendary Leather Armor](armor/Legendary%20Leather%20Armor.md) | 13 / 36         | 6          | —                                                                                                                            |
-| [Legendary Chainmail Armor](armor/Legendary%20Chainmail%20Armor.md) | 15 / 40         | 7          | **_Heavy:_** -1 to Evasion                                                                                                   |
-| [Legendary Full Plate Armor](armor/Legendary%20Full%20Plate%20Armor.md) | 17 / 44         | 7          | **_Very Heavy:_** -2 to Evasion; -1 to Agility                                                                               |
-| [Dunamis Silkchain](armor/Dunamis%20Silkchain.md) | 13 / 36         | 7          | **_Timeslowing:_** Mark an Armor Slot to roll a d4 and add its result as a bonus to your Evasion against an incoming attack. |
-| [Channeling Armor](armor/Channeling%20Armor.md) | 13 / 36         | 5          | **_Channeling:_** +1 to Spellcast Rolls                                                                                      |
-| [Emberwoven Armor](armor/Emberwoven%20Armor.md) | 13 / 36         | 6          | **_Burning:_** When an adversary attacks you within Melee range, they mark a Stress.                                         |
-| [Full Fortified Armor](armor/Full%20Fortified%20Armor.md) | 15 / 40         | 4          | **_Fortified:_** When you mark an Armor Slot, you reduce the severity of an attack by two thresholds instead of one.         |
-| [Veritas Opal Armor](armor/Veritas%20Opal%20Armor.md) | 13 / 36         | 6          | **_Truthseeking:_** This armor glows when another creature within Close range tells a lie.                                   |
-| [Savior Chainmail](armor/Savior%20Chainmail.md) | 18 / 48         | 8          | **_Difficult:_** -1 to all character traits and Evasion                                                                      |
+| [Legendäre Gambeson-Rüstung](ruestungen/Legend%C3%A4re%20Textilr%C3%BCstung.md) | 11 / 32         | 6          | **_Flexibel:_** +1 auf Ausweichen                                                                                                |
+| [Legendäre Lederrüstung](ruestungen/Legend%C3%A4re%20Lederr%C3%BCstung.md) | 13 / 36         | 6          | —                                                                                                                            |
+| [Legendärer Kettenpanzer](ruestungen/Legend%C3%A4rer%20Kettenpanzer.md) | 15 / 40         | 7          | **_Schwer:_** –1 auf Ausweichen                                                                                                   |
+| [Legendäre Vollplattenrüstung](ruestungen/Legend%C3%A4re%20Metallr%C3%BCstung.md) | 17 / 44         | 7          | **_Sehr schwer:_** –2 auf Ausweichen; –1 auf Agilität                                                                               |
+| [Dunamis-Seidenkette](ruestungen/Dunamis-Seidenr%C3%BCstung.md) | 13 / 36         | 7          | **_Zeitverlangsamend:_** Markiere ein Rüstungsfeld, um einen W4 zu würfeln und sein Ergebnis als Bonus auf dein Ausweichen gegen einen eingehenden Angriff zu addieren. |
+| [Kanalisierende Rüstung](ruestungen/Zauberr%C3%BCstung.md) | 13 / 36         | 5          | **_Kanalisierend:_** +1 auf Zauberwürfe                                                                                      |
+| [Glutgewebte Rüstung](ruestungen/Feuerr%C3%BCstung.md) | 13 / 36         | 6          | **_Brennend:_** Wenn ein gegnerischer Charakter dich in unmittelbarer Distanz angreift, markiert er 1 Stress.                                         |
+| [Vollständig Befestigte Rüstung](ruestungen/Verst%C3%A4rkte%20R%C3%BCstung.md) | 15 / 40         | 4          | **_Befestigt:_** Wenn du ein Rüstungsfeld markierst, reduzierst du die Schwere eines Angriffs um zwei Schwellen statt um eine.         |
+| [Veritas-Opal-Rüstung](ruestungen/Veritas-Opalr%C3%BCstung.md) | 13 / 36         | 6          | **_Wahrheitssuchend:_** Diese Rüstung leuchtet, wenn eine andere Kreatur innerhalb kurzer Distanz eine Lüge erzählt.                                   |
+| [Retter-Kettenpanzer](ruestungen/Vollpanzer.md) | 18 / 48         | 8          | **_Schwierig:_** –1 auf alle Charakterattribute und auf Ausweichen                                                                      |
 
-### LOOT
+### BEUTE
 
-**Loot** comprises any consumables or reusable items the party acquires.
+**Beute** umfasst alle Verbrauchsgüter oder wiederverwendbaren Gegenstände, die die Gruppe erwirbt.
 
-**Items** can be used until sold, discarded, or lost.
+**Gegenstände** können verwendet werden, bis sie verkauft, weggeworfen oder verloren werden.
 
-To generate a random item, choose a rarity, roll the designated dice, and match the total to the item in the table:
+Um einen zufälligen Gegenstand zu erzeugen, wählt eine Seltenheit, würfelt die angegebenen Würfel und gleicht die Summe mit dem Gegenstand in der Tabelle ab:
 
-- **Common:** 1d12 or 2d12
-- **Uncommon:** 2d12 or 3d12
-- **Rare:** 3d12 or 4d12
-- **Legendary:** 4d12 or 5d12
+- **Gewöhnlich:** 1W12 oder 2W12
+- **Ungewöhnlich:** 2W12 oder 3W12
+- **Selten:** 3W12 oder 4W12
+- **Legendär:** 4W12 oder 5W12
 
-| ROLL | LOOT                            | DESCRIPTION                                                                                                                                                                                                                                                                                    |
+| WURF | BEUTE                            | BESCHREIBUNG                                                                                                                                                                                                                                                                                    |
 | ---- | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 01   | [Premium Bedroll](items/Premium%20Bedroll.md) | During downtime, you automatically clear a Stress.                                                                                                                                                                                                                                             |
-| 02   | [Piper Whistle](items/Piper%20Whistle.md) | This handcrafted whistle has a distinctive sound. When you blow this whistle, its piercing tone can be heard within a 1-mile radius.                                                                                                                                                           |
-| 03   | [Charging Quiver](items/Charging%20Quiver.md) | When you succeed on an attack with an arrow stored in this quiver, gain a bonus to the damage roll equal to your current tier.                                                                                                                                                                 |
-| 04   | [Alistair's Torch](items/Alistairs%20Torch.md) | You can light this magic torch at will. The flame's light fills a much larger space than it should, enough to illuminate a cave bright as day.                                                                                                                                                 |
-| 05   | [Speaking Orbs](items/Speaking%20Orbs.md) | This pair of orbs allows any creatures holding them to communicate with each other across any distance.                                                                                                                                                                                        |
-| 06   | [Manacles](items/Manacles.md) | This pair of locking cuffs comes with a key.                                                                                                                                                                                                                                                   |
-| 07   | [Arcane Cloak](items/Arcane%20Cloak.md) | A creature with a Spellcast trait wearing this cloak can adjust its color, texture, and size at will.                                                                                                                                                                                          |
-| 08   | [Woven Net](items/Woven%20Net.md) | You can make a Finesse Roll using this net to trap a small creature. A trapped target can break free with a successful Attack Roll (16).                                                                                                                                                       |
-| 09   | [Fire Jar](items/Fire%20Jar.md) | You can pour out the strange liquid contents of this jar to instantly produce fire. The contents regenerate when you take a long rest.                                                                                                                                                         |
-| 10   | [Suspended Rod](items/Suspended%20Rod.md) | This flat rod is inscribed with runes. When you activate the rod, it is immediately suspended in place. Until the rod is deactivated, it can't move, doesn't abide by the rules of gravity, and remains in place.                                                                              |
-| 11   | [Glamour Stone](items/Glamour%20Stone.md) | Activate this pebble-sized stone to memorize the appearance of someone you can see. Spend a Hope to magically recreate this guise on yourself as an illusion.                                                                                                                                  |
-| 12   | [Empty Chest](items/Empty%20Chest.md) | This magical chest appears empty. When you speak a specific trigger word or action and open the chest, you can see the items stored within it.                                                                                                                                                 |
-| 13   | [Companion Case](items/Companion%20Case.md) | This case can fit a small animal companion. While the companion is inside, the animal and case are immune to all damage and harmful effects.                                                                                                                                                   |
-| 14   | [Piercing Arrows](items/Piercing%20Arrows.md) | Three times per rest when you succeed on an attack with one of these arrows, you can add your Proficiency to the damage roll.                                                                                                                                                                  |
-| 15   | [Valorstone](items/Valorstone.md) | You can attach this stone to armor that doesn't already have a feature. The armor gains the following feature. Resilient: Before you mark your last Armor Slot, roll a d6. On a result of 6, reduce the severity by one threshold without marking an Armor Slot.                               |
-| 16   | [Skeleton Key](items/Skeleton%20Key.md) | When you use this key to open a locked door, you gain advantage on the Finesse Roll.                                                                                                                                                                                                           |
-| 17   | [Arcane Prism](items/Arcane%20Prism.md) | Position this prism in a location of your choosing and activate it. All allies within Close range of it gain a +1 bonus to their Spellcast Rolls. While activated, the prism can't be moved. Once the prism is deactivated, it can't be activated again until your next long rest.             |
-| 18   | [Minor Stamina Potion Recipe](items/Minor%20Stamina%20Potion%20Recipe.md) | As a downtime move, you can use the bone of a creature to craft a Minor Stamina Potion.                                                                                                                                                                                                        |
-| 19   | [Minor Health Potion Recipe](items/Minor%20Health%20Potion%20Recipe.md) | As a downtime move, you can use a vial of blood to craft a Minor Health Potion.                                                                                                                                                                                                                |
-| 20   | [Homing Compasses](items/Homing%20Compasses.md) | These two compasses point toward each other no matter how far apart they are.                                                                                                                                                                                                                  |
-| 21   | [Corrector Sprite](items/Corrector%20Sprite.md) | This tiny sprite sits in the curve of your ear canal and whispers helpful advice during combat. Once per short rest, you can gain advantage on an attack roll.                                                                                                                                 |
-| 22   | [Gecko Gloves](items/Gecko%20Gloves.md) | You can climb up vertical surfaces and across ceilings.                                                                                                                                                                                                                                        |
-| 23   | [Lorekeeper](items/Lorekeeper.md) | You can store the name and details of up to three hostile creatures inside this book. You gain a +1 bonus to action rolls against those creatures.                                                                                                                                             |
-| 24   | [Vial of Darksmoke Recipe](items/Vial%20of%20Darksmoke%20Recipe.md) | As a downtime move, you can mark a Stress to craft a Vial of Darksmoke.                                                                                                                                                                                                                        |
-| 25   | [Bloodstone](items/Bloodstone.md) | You can attach this stone to a weapon that doesn’t already have a feature. The weapon gains the following feature. Brutal: When you roll the maximum value on a damage die, roll an additional damage die.                                                                                     |
-| 26   | [Greatstone](items/Greatstone.md) | You can attach this stone to a weapon that doesn’t already have a feature. The weapon gains the following feature. Powerful: On a successful attack, roll an additional damage die and discard the lowest result.                                                                              |
-| 27   | [Glider](items/Glider.md) | While falling, you can mark a Stress to deploy this small parachute and glide safely to the ground.                                                                                                                                                                                            |
-| 28   | [Ring of Silence](items/Ring%20of%20Silence.md) | Spend a Hope to activate this ring. Your footsteps are silent until your next rest.                                                                                                                                                                                                            |
-| 29   | [Calming Pendant](items/Calming%20Pendant.md) | When you would mark your last Stress, roll a d6. On a result of 5 or higher, don’t mark it.                                                                                                                                                                                                    |
-| 30   | [Dual Flask](items/Dual%20Flask.md) | This flask can hold two different liquids. You can swap between them by flipping a small switch on the flask’s side.                                                                                                                                                                           |
-| 31   | [Bag of Ficklesand](items/Bag%20of%20Ficklesand.md) | You can convince this small bag of sand to be much heavier or lighter with a successful Presence Roll (10). Additionally, on a successful Finesse Roll (10), you can blow a bit of sand into a target’s face to make them temporarily Vulnerable.                                              |
-| 32   | [Ring of Resistance](items/Ring%20of%20Resistance.md) | Once per long rest, you can activate this ring after a successful attack against you to halve the damage.                                                                                                                                                                                      |
-| 33   | [Phoenix Feather](items/Phoenix%20Feather.md) | If you have at least one Phoenix Feather on you when you fall unconscious, you gain a +1 bonus to the roll you make to determine whether you gain a scar.                                                                                                                                      |
-| 34   | [Box of Many Goods](items/Box%20of%20Many%20Goods.md) | Once per long rest, you can open this small box and roll a d12. On a result of 1-6, it’s empty. On a result of 7-10, it contains one random common consumable. On a result of 11-12, it contains two random common consumables.                                                                |
-| 35   | [Airblade Charm](items/Airblade%20Charm.md) | You can attach this charm to a weapon with a Melee range. Three times per rest, you can activate the charm and attack a target within Close range.                                                                                                                                             |
-| 36   | [Portal Seed](items/Portal%20Seed.md) | You can plant this seed in the ground to grow a portal in that spot. The portal is ready to use in 24 hours. You can use this portal to travel to any other location where you planted a portal seed. A portal can be destroyed by dealing any amount of Magic damage to it.                   |
-| 37   | [Paragon’s Chain](items/Paragons%20Chain.md) | As a downtime move, you can meditate on an ideal or principle you hold dear and focus your will into this chain. Once per long rest, you can spend a Hope to roll a d20 as your Hope Die for rolls that directly align with that principle.                                                    |
-| 38   | [Elusive Amulet](items/Elusive%20Amulet.md) | Once per long rest, you can activate this amulet to become Hidden until you move. While Hidden in this way, you remain unseen even if an adversary moves to where they would normally see you.                                                                                                 |
-| 39   | [Hopekeeper Locket](items/Hopekeeper%20Locket.md) | During a long rest, if you have 6 Hope, you can spend a Hope to imbue this locket with your bountiful resolve. When you have 0 Hope, you can use the locket to immediately gain a Hope. The locket must be re‑imbued before it can be used this way again.                                     |
-| 40   | [Infinite Bag](items/Infinite%20Bag.md) | When you store items in this bag, they are kept in a pocket dimension that never runs out of space. You can retrieve an item at any time.                                                                                                                                                      |
-| 41   | [Stride Relic](items/Stride%20Relic.md) | You gain a +1 bonus to your Agility. You can only carry one relic.                                                                                                                                                                                                                             |
-| 42   | [Bolster Relic](items/Bolster%20Relic.md) | You gain a +1 bonus to your Strength. You can only carry one relic.                                                                                                                                                                                                                            |
-| 43   | [Control Relic](items/Control%20Relic.md) | You gain a +1 bonus to your Finesse. You can only carry one relic.                                                                                                                                                                                                                             |
-| 44   | [Attune Relic](items/Attune%20Relic.md) | You gain a +1 bonus to your Instinct. You can only carry one relic.                                                                                                                                                                                                                            |
-| 45   | [Charm Relic](items/Charm%20Relic.md) | You gain a +1 bonus to your Presence. You can only carry one relic.                                                                                                                                                                                                                            |
-| 46   | [Enlighten Relic](items/Enlighten%20Relic.md) | You gain a +1 bonus to your Knowledge. You can only carry one relic.                                                                                                                                                                                                                           |
-| 47   | [Honing Relic](items/Honing%20Relic.md) | You gain a +1 bonus to an Experience of your choice. You can only carry one relic.                                                                                                                                                                                                             |
-| 48   | [Flickerfly Pendant](items/Flickerfly%20Pendant.md) | While you carry this pendant, your weapons with a Melee range that deal physical damage have a gossamer sheen and can attack targets within Very Close range.                                                                                                                                  |
-| 49   | [Lakestrider Boots](items/Lakestrider%20Boots.md) | You can walk on the surface of water as if it were soft ground.                                                                                                                                                                                                                                |
-| 50   | [Clay Companion](items/Clay%20Companion.md) | When you sculpt this ball of clay into a clay animal companion, it behaves as that animal. For example, a clay spider can spin clay webs, while a clay bird can fly. The clay companion retains memory and identity across different shapes, but they can adopt new mannerisms with each form. |
-| 51   | [Mythic Dust Recipe](items/Mythic%20Dust%20Recipe.md) | As a downtime move, you can use a handful of fine gold dust to craft Mythic Dust.                                                                                                                                                                                                              |
-| 52   | [Shard of Memory](items/Shard%20of%20Memory.md) | Once per long rest, you can spend 2 Hope to recall a domain card from your vault instead of paying its Recall Cost.                                                                                                                                                                            |
-| 53   | [Gem of Alacrity](items/Gem%20of%20Alacrity.md) | You can attach this gem to a weapon, allowing you to use your Agility when making an attack with that weapon.                                                                                                                                                                                  |
-| 54   | [Gem of Might](items/Gem%20of%20Might.md) | You can attach this gem to a weapon, allowing you to use your Strength when making an attack with that weapon.                                                                                                                                                                                 |
-| 55   | [Gem of Precision](items/Gem%20of%20Precision.md) | You can attach this gem to a weapon, allowing you to use your Finesse when making an attack with that weapon.                                                                                                                                                                                  |
-| 56   | [Gem of Insight](items/Gem%20of%20Insight.md) | You can attach this gem to a weapon, allowing you to use your Instinct when making an attack with that weapon.                                                                                                                                                                                 |
-| 57   | [Gem of Audacity](items/Gem%20of%20Audacity.md) | You can attach this gem to a weapon, allowing you to use your Presence when making an attack with that weapon.                                                                                                                                                                                 |
-| 58   | [Gem of Sagacity](items/Gem%20of%20Sagacity.md) | You can attach this gem to a weapon, allowing you to use your Knowledge when making an attack with that weapon.                                                                                                                                                                                |
-| 59   | [Ring of Unbreakable Resolve](items/Ring%20of%20Unbreakable%20Resolve.md) | Once per session, when the GM spends a Fear, you can spend 4 Hope to cancel the effects of that spent Fear.                                                                                                                                                                                    |
-| 60   | [Belt of Unity](items/Belt%20of%20Unity.md) | Once per session, you can spend 5 Hope to lead a Tag Team Roll with three PCs instead of two.                                                                                                                                                                                                  |
+| 01   | [Premium-Schlafsack](gegenstaende/Hochwertiges%20Bettzeug.md) | Während einer Auszeit löschst du automatisch 1 Stress.                                                                                                                                                                                                                                             |
+| 02   | [Pfeifer-Pfeife](gegenstaende/Trillerpfeife.md) | Diese handgefertigte Pfeife hat einen unverwechselbaren Klang. Wenn du diese Pfeife bläst, ist ihr durchdringender Ton in einem Umkreis von 1,6 Kilometern zu hören.                                                                                                                                                           |
+| 03   | [Ladender Köcher](gegenstaende/Angriffsk%C3%B6cher.md) | Wenn dir mit einem in diesem Köcher aufbewahrten Pfeil ein Angriff gelingt, erhältst du einen Bonus auf den Schadenswurf in Höhe deines aktuellen Rangs.                                                                                                                                                                 |
+| 04   | [Alistairs Fackel](gegenstaende/Alistairs%20Fackel.md) | Du kannst diese magische Fackel nach Belieben anzünden. Das Licht der Flamme erfüllt einen viel größeren Raum, als es sollte – genug, um eine Höhle taghell zu erleuchten.                                                                                                                                                 |
+| 05   | [Sprechende Kugeln](gegenstaende/Sprechkugeln.md) | Dieses Paar Kugeln ermöglicht es allen Kreaturen, die sie halten, über jede Entfernung miteinander zu kommunizieren.                                                                                                                                                                                        |
+| 06   | [Handschellen](gegenstaende/Handfesseln.md) | Dieses Paar Handschellen mit Schloss wird mit einem Schlüssel geliefert.                                                                                                                                                                                                                                                   |
+| 07   | [Arkaner Umhang](gegenstaende/Arkaner%20Umhang.md) | Eine Kreatur mit Zauberattribut, die diesen Umhang trägt, kann seine Farbe, Textur und Größe nach Belieben anpassen.                                                                                                                                                                                          |
+| 08   | [Gewebtes Netz](gegenstaende/Gewebtes%20Netz.md) | Du kannst mit diesem Netz einen Geschickwurf ausführen, um eine kleine Kreatur zu fangen. Ein gefangenes Ziel kann sich mit einem erfolgreichen Angriffswurf (16) befreien.                                                                                                                                                       |
+| 09   | [Feuertopf](gegenstaende/Feuergef%C3%A4%C3%9F.md) | Du kannst den seltsamen flüssigen Inhalt dieses Gefäßes ausgießen, um augenblicklich Feuer zu erzeugen. Der Inhalt regeneriert sich, wenn du eine lange Rast einlegst.                                                                                                                                                         |
+| 10   | [Schwebender Stab](gegenstaende/Schwebender%20Stab.md) | Dieser flache Stab ist mit Runen beschriftet. Wenn du den Stab aktivierst, bleibt er sofort an Ort und Stelle schwebend. Bis der Stab deaktiviert wird, kann er sich nicht bewegen, unterliegt nicht den Gesetzen der Schwerkraft und bleibt an seiner Position.                                                                              |
+| 11   | [Glamour-Stein](gegenstaende/Wandelstein.md) | Aktiviere diesen kieselgroßen Stein, um das Erscheinungsbild einer Person, die du sehen kannst, zu speichern. Gib 1 Hoffnung aus, um diese Gestalt magisch als Illusion auf dir zu erschaffen.                                                                                                                                  |
+| 12   | [Leere Truhe](gegenstaende/Leere%20Kiste.md) | Diese magische Truhe wirkt leer. Wenn du ein bestimmtes Auslösewort sprichst oder eine bestimmte Aktion ausführst und die Truhe öffnest, kannst du die in ihr aufbewahrten Gegenstände sehen.                                                                                                                                                 |
+| 13   | [Begleiter-Etui](gegenstaende/Seelentierdose.md) | In dieses Etui passt ein kleiner tierischer Begleiter. Solange der Begleiter darin ist, sind das Tier und das Etui gegen allen Schaden und alle schädlichen Effekte immun.                                                                                                                                                   |
+| 14   | [Durchschlagende Pfeile](gegenstaende/M%C3%B6rderpfeile.md) | Dreimal pro Rast kannst du, wenn dir mit einem dieser Pfeile ein Angriff gelingt, deine Übung zum Schadenswurf hinzufügen.                                                                                                                                                                  |
+| 15   | [Mutstein](gegenstaende/Mutstein.md) | Du kannst diesen Stein an einer Rüstung befestigen, die noch kein Merkmal besitzt. Die Rüstung erhält das folgende Merkmal: Widerstandsfähig: Bevor du dein letztes Rüstungsfeld markierst, würfle einen W6. Senke bei einer 6 die Schwere des Schadens um eine Schwelle, ohne ein Rüstungsfeld zu markieren.                               |
+| 16   | [Dietrich](gegenstaende/Skelettschl%C3%BCssel.md) | Wenn du diesen Schlüssel benutzt, um eine verschlossene Tür zu öffnen, erhältst du Vorteil auf den Geschickwurf.                                                                                                                                                                                                           |
+| 17   | [Arkanes Prisma](gegenstaende/Arkanes%20Prisma.md) | Platziere dieses Prisma an einen Ort deiner Wahl und aktiviere es. Alle Verbündeten innerhalb kurzer Distanz von ihm erhalten einen +1 Bonus auf ihre Zauberwürfe. Solange es aktiviert ist, kann das Prisma nicht bewegt werden. Nachdem das Prisma deaktiviert wurde, kann es erst nach deiner nächsten langen Rast wieder aktiviert werden.             |
+| 18   | [Rezept: Leichter Ausdauertrank](gegenstaende/Rezept%20f%C3%BCr%20kleinen%20Ausdauertrank.md) | Als Auszeit-Zug kannst du den Knochen einer Kreatur verwenden, um einen Leichten Ausdauertrank zu brauen.                                                                                                                                                                                                        |
+| 19   | [Rezept: Leichter Lebenstrank](gegenstaende/Rezept%20f%C3%BCr%20kleinen%20Lebenstrank.md) | Als Auszeit-Zug kannst du eine Phiole Blut verwenden, um einen Leichten Lebenstrank zu brauen.                                                                                                                                                                                                                |
+| 20   | [Heimfindende Kompasse](gegenstaende/Gepaarte%20Kompasse.md) | Diese zwei Kompasse zeigen aufeinander, egal wie weit sie voneinander entfernt sind.                                                                                                                                                                                                                  |
+| 21   | [Korrekturgeist](gegenstaende/Taktikgeist.md) | Dieses winzige Wesen sitzt in der Kurve deines Gehörgangs und flüstert während des Kampfes hilfreiche Ratschläge. Einmal pro kurzer Rast kannst du Vorteil auf einen Angriffswurf erhalten.                                                                                                                                 |
+| 22   | [Gecko-Handschuhe](gegenstaende/Geckohandschuhe.md) | Du kannst vertikale Oberflächen und Decken hochklettern.                                                                                                                                                                                                                                        |
+| 23   | [Hüterin des Wissens](gegenstaende/Bestienkladde.md) | Du kannst die Namen und Details von bis zu drei feindseligen Kreaturen in diesem Buch speichern. Du erhältst einen +1 Bonus auf Aktionswürfe gegen diese Kreaturen.                                                                                                                                             |
+| 24   | [Rezept: Phiole mit Dunkelrauch](gegenstaende/Rezept%20f%C3%BCr%20Phiole%20mit%20Dunkelrauch.md) | Als Auszeit-Zug kannst du 1 Stress markieren, um eine Phiole mit Dunkelrauch zu brauen.                                                                                                                                                                                                                        |
+| 25   | [Blutstein](gegenstaende/Blutstein.md) | Du kannst diesen Stein an einer Waffe befestigen, die noch kein Merkmal besitzt. Die Waffe erhält das folgende Merkmal: Brutal: Wenn du den maximalen Wert auf einem Schadenswürfel würfelst, würfle einen zusätzlichen Schadenswürfel.                                                                                     |
+| 26   | [Großer Stein](gegenstaende/Machtstein.md) | Du kannst diesen Stein an einer Waffe befestigen, die noch kein Merkmal besitzt. Die Waffe erhält das folgende Merkmal: Mächtig: Würfle bei einem erfolgreichen Angriff einen zusätzlichen Schadenswürfel und sortiere das niedrigste Ergebnis aus.                                                                              |
+| 27   | [Gleiter](gegenstaende/Gleiter.md) | Während du fällst, kannst du 1 Stress markieren, um diesen kleinen Fallschirm zu entfalten und sicher zum Boden zu gleiten.                                                                                                                                                                                            |
+| 28   | [Ring der Stille](gegenstaende/Ring%20der%20Stille.md) | Gib 1 Hoffnung aus, um diesen Ring zu aktivieren. Deine Schritte sind bis zu deiner nächsten Rast lautlos.                                                                                                                                                                                                            |
+| 29   | [Beruhigungsanhänger](gegenstaende/Beruhigungsamulett.md) | Wenn du deinen letzten Stress markieren würdest, würfle einen W6. Bei einem Ergebnis von 5 oder höher markiere ihn nicht.                                                                                                                                                                                                    |
+| 30   | [Doppelfeldflasche](gegenstaende/Doppelflasche.md) | Diese Feldflasche kann zwei verschiedene Flüssigkeiten aufnehmen. Du kannst zwischen ihnen wechseln, indem du einen kleinen Schalter an der Seite der Feldflasche umlegst.                                                                                                                                                                           |
+| 31   | [Beutel Wankelsand](gegenstaende/Beutel%20Wankelsand.md) | Mit einem erfolgreichen Präsenzwurf (10) kannst du diesen kleinen Beutel Sand überreden, viel schwerer oder leichter zu werden. Außerdem kannst du mit einem erfolgreichen Geschickwurf (10) etwas Sand in das Gesicht eines Ziels blasen, um es vorübergehend Verwundbar zu machen.                                              |
+| 32   | [Ring des Widerstands](gegenstaende/Ring%20des%20Widerstands.md) | Einmal pro langer Rast kannst du diesen Ring nach einem erfolgreichen Angriff gegen dich aktivieren, um den Schaden zu halbieren.                                                                                                                                                                                      |
+| 33   | [Phönixfeder](gegenstaende/Ph%C3%B6nixfeder.md) | Hast du mindestens eine Phönixfeder bei dir, wenn du bewusstlos wirst, erhältst du einen +1 Bonus auf den Wurf zur Bestimmung, ob du eine Narbe davonträgst.                                                                                                                                      |
+| 34   | [Schachtel mit vielen Gütern](gegenstaende/Wunderk%C3%A4stchen.md) | Einmal pro langer Rast kannst du diese kleine Schachtel öffnen und einen W12 würfeln. Bei einem Ergebnis von 1–6 ist sie leer. Bei einem Ergebnis von 7–10 enthält sie ein zufälliges gewöhnliches Verbrauchsgut. Bei einem Ergebnis von 11–12 enthält sie zwei zufällige gewöhnliche Verbrauchsgüter.                                                                |
+| 35   | [Luftklingen-Anhänger](gegenstaende/Reichweitentalisman.md) | Du kannst diesen Anhänger an einer Waffe mit unmittelbarer Distanz befestigen. Dreimal pro Rast kannst du den Anhänger aktivieren und ein Ziel innerhalb kurzer Distanz angreifen.                                                                                                                                             |
+| 36   | [Portalsamen](gegenstaende/Portalsaat.md) | Du kannst diesen Samen in den Boden pflanzen, um an dieser Stelle ein Portal wachsen zu lassen. Das Portal ist in 24 Stunden einsatzbereit. Du kannst dieses Portal nutzen, um zu jedem anderen Ort zu reisen, an dem du einen Portalsamen gepflanzt hast. Ein Portal kann zerstört werden, indem man ihm beliebig viel magischen Schaden zufügt.                   |
+| 37   | [Kette des Vorbilds](gegenstaende/Herzblutkette.md) | Als Auszeit-Zug kannst du über ein Ideal oder Prinzip meditieren, das dir sehr am Herzen liegt, und deinen Willen auf diese Kette fokussieren. Einmal pro langer Rast kannst du 1 Hoffnung ausgeben, um bei Würfen, die direkt mit diesem Prinzip übereinstimmen, einen W20 als deinen Hoffnungswürfel zu würfeln.                                                    |
+| 38   | [Elusives Amulett](gegenstaende/Unsichtbarkeitsamulett.md) | Einmal pro langer Rast kannst du dieses Amulett aktivieren, um Versteckt zu werden, bis du dich bewegst. Solange du auf diese Weise Versteckt bist, bleibst du unsichtbar, selbst wenn sich ein gegnerischer Charakter an eine Stelle bewegt, an der er dich normalerweise sehen würde.                                                                                                 |
+| 39   | [Hoffnungsbewahrer-Medaillon](gegenstaende/Hoffnungsmedaillon.md) | Während einer langen Rast kannst du, wenn du 6 Hoffnung hast, 1 Hoffnung ausgeben, um dieses Medaillon mit deiner reichlichen Entschlossenheit zu erfüllen. Wenn du 0 Hoffnung hast, kannst du das Medaillon verwenden, um sofort 1 Hoffnung zu erhalten. Das Medaillon muss erneut erfüllt werden, bevor es auf diese Weise wieder verwendet werden kann.                                     |
+| 40   | [Bodenloser Beutel](gegenstaende/Bodenloser%20Beutel.md) | Wenn du Gegenstände in diesem Beutel aufbewahrst, werden sie in einer Nebendimension gelagert, die nie Platzmangel hat. Du kannst einen Gegenstand jederzeit herausnehmen.                                                                                                                                                      |
+| 41   | [Stride-Reliquie](gegenstaende/Reliquie%20der%20Gewandtheit.md) | Du erhältst einen +1 Bonus auf deine Agilität. Du kannst nur eine Reliquie tragen.                                                                                                                                                                                                                             |
+| 42   | [Bolster-Reliquie](gegenstaende/Reliquie%20der%20St%C3%A4rkung.md) | Du erhältst einen +1 Bonus auf deine Stärke. Du kannst nur eine Reliquie tragen.                                                                                                                                                                                                                            |
+| 43   | [Control-Reliquie](gegenstaende/Reliquie%20der%20Kontrolle.md) | Du erhältst einen +1 Bonus auf dein Geschick. Du kannst nur eine Reliquie tragen.                                                                                                                                                                                                                            |
+| 44   | [Attune-Reliquie](gegenstaende/Reliquie%20der%20Einstimmung.md) | Du erhältst einen +1 Bonus auf deinen Instinkt. Du kannst nur eine Reliquie tragen.                                                                                                                                                                                                                           |
+| 45   | [Charm-Reliquie](gegenstaende/Reliquie%20des%20Charmes.md) | Du erhältst einen +1 Bonus auf deine Präsenz. Du kannst nur eine Reliquie tragen.                                                                                                                                                                                                                           |
+| 46   | [Enlighten-Reliquie](gegenstaende/Reliquie%20der%20Erleuchtung.md) | Du erhältst einen +1 Bonus auf dein Wissen. Du kannst nur eine Reliquie tragen.                                                                                                                                                                                                                           |
+| 47   | [Honing-Reliquie](gegenstaende/Reliquie%20der%20Verfeinerung.md) | Du erhältst einen +1 Bonus auf eine Erfahrung deiner Wahl. Du kannst nur eine Reliquie tragen.                                                                                                                                                                                                             |
+| 48   | [Blitzlibellen-Anhänger](gegenstaende/Libellenanh%C3%A4nger.md) | Solange du diesen Anhänger trägst, haben deine Waffen mit unmittelbarer Distanz, die physischen Schaden verursachen, einen schimmernden Glanz und können Ziele innerhalb sehr kurzer Distanz angreifen.                                                                                                                                  |
+| 49   | [Seeschreiter-Stiefel](gegenstaende/Wasserwanderstiefel.md) | Du kannst auf der Wasseroberfläche gehen, als wäre sie weicher Boden.                                                                                                                                                                                                                                |
+| 50   | [Tonbegleiter](gegenstaende/T%C3%B6nernes%20Seelentier.md) | Wenn du diese Kugel Ton zu einem tonernen Tierbegleiter formst, verhält er sich wie dieses Tier. Eine tonerne Spinne kann zum Beispiel tonerne Netze spinnen, während ein tonerner Vogel fliegen kann. Der tonerne Begleiter behält Erinnerung und Identität über verschiedene Formen hinweg, kann aber mit jeder Form neue Eigenheiten annehmen. |
+| 51   | [Rezept: Mythischer Staub](gegenstaende/Rezept%20f%C3%BCr%20Mythischen%20Staub.md) | Als Auszeit-Zug kannst du eine Handvoll feinen Goldstaub verwenden, um Mythischen Staub herzustellen.                                                                                                                                                                                                              |
+| 52   | [Erinnerungssplitter](gegenstaende/Scherbe%20der%20Erinnerung.md) | Einmal pro langer Rast kannst du 2 Hoffnung ausgeben, um eine Domänenkarte aus deiner Reserve abzurufen, statt ihren Rückrufosten zu bezahlen.                                                                                                                                                                            |
+| 53   | [Juwel der Schnelligkeit](gegenstaende/Juwel%20der%20Schnelligkeit.md) | Du kannst diesen Edelstein an einer Waffe befestigen, sodass du beim Angriff mit dieser Waffe deine Agilität verwenden kannst.                                                                                                                                                                                  |
+| 54   | [Juwel der Macht](gegenstaende/Juwel%20der%20Kraft.md) | Du kannst diesen Edelstein an einer Waffe befestigen, sodass du beim Angriff mit dieser Waffe deine Stärke verwenden kannst.                                                                                                                                                                                 |
+| 55   | [Juwel der Präzision](gegenstaende/Juwel%20der%20Pr%C3%A4zision.md) | Du kannst diesen Edelstein an einer Waffe befestigen, sodass du beim Angriff mit dieser Waffe dein Geschick verwenden kannst.                                                                                                                                                                                  |
+| 56   | [Juwel der Einsicht](gegenstaende/Juwel%20der%20Einsicht.md) | Du kannst diesen Edelstein an einer Waffe befestigen, sodass du beim Angriff mit dieser Waffe deinen Instinkt verwenden kannst.                                                                                                                                                                                 |
+| 57   | [Juwel der Kühnheit](gegenstaende/Juwel%20der%20Verwegenheit.md) | Du kannst diesen Edelstein an einer Waffe befestigen, sodass du beim Angriff mit dieser Waffe deine Präsenz verwenden kannst.                                                                                                                                                                                 |
+| 58   | [Juwel der Weisheit](gegenstaende/Juwel%20der%20Klugheit.md) | Du kannst diesen Edelstein an einer Waffe befestigen, sodass du beim Angriff mit dieser Waffe dein Wissen verwenden kannst.                                                                                                                                                                                |
+| 59   | [Ring des Unerschütterlichen Willens](gegenstaende/Ring%20der%20unumst%C3%B6%C3%9Flichen%20Entschlossenheit.md) | Einmal pro Spielsitzung kannst du, wenn die SL 1 Furcht ausgibt, 4 Hoffnung ausgeben, um die Effekte dieser ausgegebenen Furcht aufzuheben.                                                                                                                                                                                    |
+| 60   | [Gürtel der Einigkeit](gegenstaende/G%C3%BCrtel%20der%20Einigkeit.md) | Einmal pro Spielsitzung kannst du 5 Hoffnung ausgeben, um einen Teamwurf mit drei statt zwei SC anzuführen.                                                                                                                                                                                                  |
 
-### CONSUMABLES
+### VERBRAUCHSGÜTER
 
-Consumables are loot that can only be used once. You can hold up to five of each consumable at a time. Using a consumable doesn't require a roll unless required by the GM or the demands of the fiction.
+Verbrauchsgüter sind Beute, die nur einmal verwendet werden kann. Du kannst gleichzeitig bis zu fünf von jedem Verbrauchsgut bei dir tragen. Die Verwendung eines Verbrauchsguts erfordert keinen Wurf, es sei denn, die SL oder die Anforderungen der Geschichte verlangen es.
 
-To generate a random consumable, choose a rarity, roll the designated dice, and match the total to the item in the table:
+Um ein zufälliges Verbrauchsgut zu erzeugen, wähle eine Seltenheit, würfle die angegebenen Würfel und gleiche die Summe mit dem Gegenstand in der Tabelle ab:
 
-- **Common:** 1d12 or 2d12
-- **Uncommon:** 2d12 or 3d12
-- **Rare:** 3d12 or 4d12
-- **Legendary:** 4d12 or 5d12
+- **Gewöhnlich:** 1W12 oder 2W12
+- **Ungewöhnlich:** 2W12 oder 3W12
+- **Selten:** 3W12 oder 4W12
+- **Legendär:** 4W12 oder 5W12
 
-| ROLL | LOOT                            | DESCRIPTION                                                                                                                                                                                                              |
+| WURF | BEUTE                            | BESCHREIBUNG                                                                                                                                                                                                              |
 | ---- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 01   | [Stride Potion](consumables/Stride%20Potion.md) | You gain a +1 bonus to your next Agility Roll.                                                                                                                                                                           |
-| 02   | [Bolster Potion](consumables/Bolster%20Potion.md) | You gain a +1 bonus to your next Strength Roll.                                                                                                                                                                          |
-| 03   | [Control Potion](consumables/Control%20Potion.md) | You gain a +1 bonus to your next Finesse Roll.                                                                                                                                                                           |
-| 04   | [Attune Potion](consumables/Attune%20Potion.md) | You gain a +1 bonus to your next Instinct Roll.                                                                                                                                                                          |
-| 05   | [Charm Potion](consumables/Charm%20Potion.md) | You gain a +1 bonus to your next Presence Roll.                                                                                                                                                                          |
-| 06   | [Enlighten Potion](consumables/Enlighten%20Potion.md) | You gain a +1 bonus to your next Knowledge Roll.                                                                                                                                                                         |
-| 07   | [Minor Health Potion](consumables/Minor%20Health%20Potion.md) | Clear 1d4 HP.                                                                                                                                                                                                            |
-| 08   | [Minor Stamina Potion](consumables/Minor%20Stamina%20Potion.md) | Clear 1d4 Stress.                                                                                                                                                                                                        |
-| 09   | [Grindletooth Venom](consumables/Grindletooth%20Venom.md) | You can apply this venom to a weapon that deals physical damage to add a d6 to your next damage roll with that weapon.                                                                                                   |
-| 10   | [Varik Leaves](consumables/Varik%20Leaves.md) | You can eat these paired leaves to immediately gain 2 Hope.                                                                                                                                                              |
-| 11   | [Vial of Moondrip](consumables/Vial%20of%20Moondrip.md) | When you drink the contents of this vial, you can see in total darkness until your next rest.                                                                                                                            |
-| 12   | [Unstable Arcane Shard](consumables/Unstable%20Arcane%20Shard.md) | You can make a Finesse Roll to throw this shard at a group of adversaries within Far range. Targets you succeed against take 1d20 magic damage.                                                                          |
-| 13   | [Potion of Stability](consumables/Potion%20of%20Stability.md) | You can drink this potion to choose one additional downtime move.                                                                                                                                                        |
-| 14   | [Improved Grindletooth Venom](consumables/Improved%20Grindletooth%20Venom.md) | You can apply this venom to a weapon that deals physical damage to add a d8 to your next damage roll with that weapon.                                                                                                   |
-| 15   | [Morphing Clay](consumables/Morphing%20Clay.md) | You can spend a Hope to use this clay, altering your face enough to make you unrecognizable until your next rest.                                                                                                        |
-| 16   | [Vial of Darksmoke](consumables/Vial%20of%20Darksmoke.md) | When an adversary attacks you, use this vial and roll a number of d6s equal to your Agility. Add the highest result to your Evasion against the attack.                                                                  |
-| 17   | [Jumping Root](consumables/Jumping%20Root.md) | Eat this root to leap up to Far range once without needing to roll.                                                                                                                                                      |
-| 18   | [Snap Powder](consumables/Snap%20Powder.md) | Mark a Stress and clear a HP.                                                                                                                                                                                            |
-| 19   | [Health Potion](consumables/Health%20Potion.md) | Clear 1d4+1 HP.                                                                                                                                                                                                          |
-| 20   | [Stamina Potion](consumables/Stamina%20Potion.md) | Clear 1d4+1 Stress.                                                                                                                                                                                                      |
-| 21   | [Armor Stitcher](consumables/Armor%20Stitcher.md) | You can use this stitcher to spend any number of Hope and clear that many Armor Slots.                                                                                                                                   |
-| 22   | [Gill Salve](consumables/Gill%20Salve.md) | You can apply this salve to your neck to breathe underwater for a number of minutes equal to your level.                                                                                                                 |
-| 23   | [Replication Parchment](consumables/Replication%20Parchment.md) | By touching this piece of parchment to another, you can perfectly copy the second parchment's contents. Once used, this parchment becomes mundane paper.                                                                 |
-| 24   | [Improved Arcane Shard](consumables/Improved%20Arcane%20Shard.md) | You can make a Finesse Roll to throw this shard at a group of adversaries within Far range. Targets you succeed against take 2d20 magic damage.                                                                          |
-| 25   | [Major Stride Potion](consumables/Major%20Stride%20Potion.md) | You gain a +1 bonus to your Agility until your next rest.                                                                                                                                                                |
-| 26   | [Major Bolster Potion](consumables/Major%20Bolster%20Potion.md) | You gain a +1 bonus to your Strength until your next rest.                                                                                                                                                               |
-| 27   | [Major Control Potion](consumables/Major%20Control%20Potion.md) | You gain a +1 bonus to your Finesse until your next rest.                                                                                                                                                                |
-| 28   | [Major Attune Potion](consumables/Major%20Attune%20Potion.md) | You gain a +1 bonus to your Instinct until your next rest.                                                                                                                                                               |
-| 29   | [Major Charm Potion](consumables/Major%20Charm%20Potion.md) | You gain a +1 bonus to your Presence until your next rest.                                                                                                                                                               |
-| 30   | [Major Enlighten Potion](consumables/Major%20Enlighten%20Potion.md) | You gain a +1 bonus to your Knowledge until your next rest.                                                                                                                                                              |
-| 31   | [Blood of the Yorgi](consumables/Blood%20of%20the%20Yorgi.md) | You can drink this blood to disappear from where you are and immediately reappear at a point you can see within Very Far range.                                                                                          |
-| 32   | [Homet's Secret Potion](consumables/Homets%20Secret%20Potion.md) | After drinking this potion, the next successful attack you make critically succeeds.                                                                                                                                     |
-| 33   | [Redthorn Saliva](consumables/Redthorn%20Saliva.md) | You can apply this saliva to a weapon that deals physical damage to add a d12 to your next damage roll with that weapon.                                                                                                 |
-| 34   | [Channelstone](consumables/Channelstone.md) | You can use this stone to take a spell or grimoire from your vault, use it once, and return it to your vault.                                                                                                            |
-| 35   | [Mythic Dust](consumables/Mythic%20Dust.md) | You can apply this dust to a weapon that deals magic damage to add a d12 to your next damage roll with that weapon.                                                                                                      |
-| 36   | [Acidpaste](consumables/Acidpaste.md) | This paste eats away walls and other surfaces in bright flashes.                                                                                                                                                         |
-| 37   | [Hopehold Flare](consumables/Hopehold%20Flare.md) | When you use this flare, allies within Close range roll a d6 when they spend a Hope. On a result of 6, they gain the effect of that Hope without spending it. The flare lasts until the end of the scene.                |
-| 38   | [Major Arcane Shard](consumables/Major%20Arcane%20Shard.md) | You can make a Finesse Roll to throw this shard at a group of adversaries within Far range. Targets you succeed against take 4d20 magic damage.                                                                          |
-| 39   | [Featherbone](consumables/Featherbone.md) | You can use this bone to control your falling speed for a number of minutes equal to your level.                                                                                                                         |
-| 40   | [Circle of the Void](consumables/Circle%20of%20the%20Void.md) | Mark a Stress to create a void that extends up to Far range. No magic can be cast inside the void, and creatures within the void are immune to magic damage.                                                             |
-| 41   | [Sun Tree Sap](consumables/Sun%20Tree%20Sap.md) | Consume this sap to roll a d6. On a result of 5-6, clear 2 HP. On a result of 2-4, clear 3 Stress. On a result of 1, see through the veil of death and return changed, gaining one scar.                                 |
-| 42   | [Dripfang Poison](consumables/Dripfang%20Poison.md) | A creature who consumes this poison takes 8d10 direct magic damage.                                                                                                                                                      |
-| 43   | [Major Health Potion](consumables/Major%20Health%20Potion.md) | Clear 1d4+2 HP.                                                                                                                                                                                                          |
-| 44   | [Major Stamina Potion](consumables/Major%20Stamina%20Potion.md) | Clear 1d4+2 Stress.                                                                                                                                                                                                      |
-| 45   | [Ogre Musk](consumables/Ogre%20Musk.md) | You can use this musk to prevent anyone from tracking you by mundane or magical means until your next rest.                                                                                                              |
-| 46   | [Wingsprout](consumables/Wingsprout.md) | You gain magic wings that allow you to fly for a number of minutes equal to your level.                                                                                                                                  |
-| 47   | [Jar of Lost Voices](consumables/Jar%20of%20Lost%20Voices.md) | You can open this jar to release a deafening echo of voices for a number of minutes equal to your Instinct. Creatures within Far range unprepared for the sound take 6d8 magic damage.                                   |
-| 48   | [Dragonbloom Tea](consumables/Dragonbloom%20Tea.md) | You can drink this tea to unleash a fiery breath attack. Make an Instinct Roll against all adversaries in front of you within Close range. Targets you succeed against take 2d20 physical damage using your Proficiency. |
-| 49   | [Bridge Seed](consumables/Bridge%20Seed.md) | Thick vines grow from your location to a point of your choice within Far range, allowing you to climb up or across them. The vines dissipate on your next rest.                                                          |
-| 50   | [Sleeping Sap](consumables/Sleeping%20Sap.md) | You can drink this potion to fall asleep for a full night's rest. You clear all Stress upon waking.                                                                                                                      |
-| 51   | [Feast of Xuria](consumables/Feast%20of%20Xuria.md) | You can eat this meal to clear all HP and Stress and gain 1d4 Hope.                                                                                                                                                      |
-| 52   | [Bonding Honey](consumables/Bonding%20Honey.md) | This honey can be used to glue two objects together permanently.                                                                                                                                                         |
-| 53   | [Shrinking Potion](consumables/Shrinking%20Potion.md) | You can drink this potion to halve your size until you choose to drop this form or your next rest. While in this form, you have a +2 bonus to Agility and a -1 penalty to your Proficiency.                              |
-| 54   | [Growing Potion](consumables/Growing%20Potion.md) | You can drink this potion to double your size until you choose to drop this form or your next rest. While in this form, you have a +2 bonus to Strength and a +1 bonus to your Proficiency.                              |
-| 55   | [Knowledge Stone](consumables/Knowledge%20Stone.md) | If you die while holding this stone, an ally can take a card from your loadout to place in their loadout or vault. After they take this knowledge, the stone crumbles.                                                   |
-| 56   | [Sweet Moss](consumables/Sweet%20Moss.md) | You can consume this moss during a rest to clear 1d10 HP or 1d10 Stress.                                                                                                                                                 |
-| 57   | [Blinding Orb](consumables/Blinding%20Orb.md) | You can activate this orb to create a flash of bright light. All targets within Close range become Vulnerable until they mark HP.                                                                                        |
-| 58   | [Death Tea](consumables/Death%20Tea.md) | After you drink this tea, you instantly kill your target when you critically succeed on an attack. If you don't critically succeed on an attack before your next long rest, you die.                                     |
-| 59   | [Mirror of Marigold](consumables/Mirror%20of%20Marigold.md) | When you take damage, you can spend a Hope to negate that damage, after which the mirror shatters.                                                                                                                       |
-| 60   | [Stardrop](consumables/Stardrop.md) | You can use this stardrop to summon a hailstorm of comets that deals 8d20 physical damage to all targets within Very Far range.                                                                                          |
+| 01   | [Schnelligkeitstrank](verbrauchsgueter/Gewandtheitstrank.md) | Du erhältst einen +1 Bonus auf deinen nächsten Agilitätswurf.                                                                                                                                                                           |
+| 02   | [Stärketrank](verbrauchsgueter/St%C3%A4rkungstrank.md) | Du erhältst einen +1 Bonus auf deinen nächsten Stärkewurf.                                                                                                                                                                          |
+| 03   | [Geschicktrank](verbrauchsgueter/Kontrolltrank.md) | Du erhältst einen +1 Bonus auf deinen nächsten Geschickwurf.                                                                                                                                                                           |
+| 04   | [Instinkttrank](verbrauchsgueter/Einstimmungstrank.md) | Du erhältst einen +1 Bonus auf deinen nächsten Instinktwurf.                                                                                                                                                                          |
+| 05   | [Präsenztrank](verbrauchsgueter/Charmetrank.md) | Du erhältst einen +1 Bonus auf deinen nächsten Präsenzwurf.                                                                                                                                                                           |
+| 06   | [Wissenstrank](verbrauchsgueter/Erleuchtungstrank.md) | Du erhältst einen +1 Bonus auf deinen nächsten Wissenswurf.                                                                                                                                                                         |
+| 07   | [Leichter Lebenstrank](verbrauchsgueter/Leichter%20Lebenstrank.md) | Löscht 1W4 TP.                                                                                                                                                                                                            |
+| 08   | [Leichter Ausdauertrank](verbrauchsgueter/Leichter%20Ausdauertrank.md) | Löscht 1W4 Stress.                                                                                                                                                                                                        |
+| 09   | [Grindletooth-Gift](verbrauchsgueter/Grindelzahngift.md) | Du kannst dieses Gift auf eine Waffe auftragen, die physischen Schaden verursacht, um bei deinem nächsten Schadenswurf mit dieser Waffe einen W6 hinzuzufügen.                                                                                                   |
+| 10   | [Varik-Blätter](verbrauchsgueter/Varikbl%C3%A4tter.md) | Du kannst diese zusammengehörigen Blätter essen, um sofort 2 Hoffnung zu erhalten.                                                                                                                                                              |
+| 11   | [Phiole mit Mondtropfen](verbrauchsgueter/Phiole%20mit%20Mondtr%C3%B6pfchen.md) | Wenn du den Inhalt dieser Phiole trinkst, kannst du bis zu deiner nächsten Rast in völliger Dunkelheit sehen.                                                                                                                            |
+| 12   | [Instabiler Arkaner Splitter](verbrauchsgueter/Instabile%20arkane%20Scherbe.md) | Du kannst einen Geschickwurf ausführen, um diesen Splitter auf eine Gruppe von Gegner*innen innerhalb weiter Distanz zu werfen. Ziele, gegen die du Erfolg hast, erleiden 1W20 magischen Schaden.                                                                          |
+| 13   | [Trank der Stabilität](verbrauchsgueter/Trank%20der%20Stabilit%C3%A4t.md) | Du kannst diesen Trank trinken, um einen zusätzlichen Auszeit-Zug zu wählen.                                                                                                                                                        |
+| 14   | [Verbessertes Grindletooth-Gift](verbrauchsgueter/Verst%C3%A4rktes%20Grindelzahngift.md) | Du kannst dieses Gift auf eine Waffe auftragen, die physischen Schaden verursacht, um bei deinem nächsten Schadenswurf mit dieser Waffe einen W8 hinzuzufügen.                                                                                                   |
+| 15   | [Formwandelnder Ton](verbrauchsgueter/Verwandlungslehm.md) | Du kannst 1 Hoffnung ausgeben, um diesen Ton zu verwenden und dein Gesicht so stark zu verändern, dass du bis zu deiner nächsten Rast unkenntlich bist.                                                                                                        |
+| 16   | [Phiole mit Dunkelrauch](verbrauchsgueter/Phiole%20mit%20Dunkelrauch.md) | Wenn ein gegnerischer Charakter dich angreift, verwende diese Phiole und würfle eine Anzahl W6 in Höhe deiner Agilität. Addiere das höchste Ergebnis zu deinem Ausweichen gegen den Angriff.                                                                  |
+| 17   | [Sprungwurzel](verbrauchsgueter/Springwurz.md) | Iss diese Wurzel, um einmal ohne Wurf bis in weite Distanz zu springen.                                                                                                                                                      |
+| 18   | [Schnapppulver](verbrauchsgueter/Aufputschpulver.md) | Markiere 1 Stress und löscht 1 TP.                                                                                                                                                                                            |
+| 19   | [Lebenstrank](verbrauchsgueter/Lebenstrank.md) | Löscht 1W4+1 TP.                                                                                                                                                                                                          |
+| 20   | [Ausdauertrank](verbrauchsgueter/Ausdauertrank.md) | Löscht 1W4+1 Stress.                                                                                                                                                                                                      |
+| 21   | [Rüstungsnähwerkzeug](verbrauchsgueter/R%C3%BCstungsstopfer.md) | Du kannst dieses Nähwerkzeug verwenden, um eine beliebige Menge Hoffnung auszugeben und ebenso viele Rüstungsfelder zu löschen.                                                                                                                                   |
+| 22   | [Kiemensalbe](verbrauchsgueter/Kiemensalbe.md) | Du kannst diese Salbe auf deinen Hals auftragen, um eine Anzahl Minuten in Höhe deiner Stufe unter Wasser atmen zu können.                                                                                                                 |
+| 23   | [Vervielfältigungspergament](verbrauchsgueter/Kopierpergament.md) | Wenn du dieses Stück Pergament auf ein anderes legst, kannst du den Inhalt des zweiten Pergaments perfekt kopieren. Nach der Verwendung wird dieses Pergament zu gewöhnlichem Papier.                                                                 |
+| 24   | [Verbesserter Arkaner Splitter](verbrauchsgueter/Verbesserte%20arkane%20Scherbe.md) | Du kannst einen Geschickwurf ausführen, um diesen Splitter auf eine Gruppe von Gegner*innen innerhalb weiter Distanz zu werfen. Ziele, gegen die du Erfolg hast, erleiden 2W20 magischen Schaden.                                                                          |
+| 25   | [Großer Schnelligkeitstrank](verbrauchsgueter/Starker%20Gewandtheitstrank.md) | Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf deine Agilität.                                                                                                                                                                |
+| 26   | [Großer Stärketrank](verbrauchsgueter/Starker%20St%C3%A4rkungstrank.md) | Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf deine Stärke.                                                                                                                                                               |
+| 27   | [Großer Geschicktrank](verbrauchsgueter/Starker%20Kontrolltrank.md) | Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf dein Geschick.                                                                                                                                                                |
+| 28   | [Großer Instinkttrank](verbrauchsgueter/Starker%20Einstimmungstrank.md) | Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf deinen Instinkt.                                                                                                                                                               |
+| 29   | [Großer Präsenztrank](verbrauchsgueter/Starker%20Charmetrank.md) | Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf deine Präsenz.                                                                                                                                                               |
+| 30   | [Großer Wissenstrank](verbrauchsgueter/Starker%20Erleuchtungstrank.md) | Du erhältst bis zu deiner nächsten Rast einen +1 Bonus auf dein Wissen.                                                                                                                                                               |
+| 31   | [Blut des Yorgi](verbrauchsgueter/Blut%20des%20Yorgi.md) | Du kannst dieses Blut trinken, um von deinem Standort zu verschwinden und sofort an einem Punkt, den du sehen kannst, innerhalb sehr weiter Distanz wieder zu erscheinen.                                                                                          |
+| 32   | [Homets Geheimtrank](verbrauchsgueter/Homets%20geheimer%20Trank.md) | Nach dem Trinken dieses Tranks wird der nächste erfolgreiche Angriff, den du ausführst, zu einem kritischen Erfolg.                                                                                                                                     |
+| 33   | [Rotdorn-Speichel](verbrauchsgueter/Rotdornspeichel.md) | Du kannst diesen Speichel auf eine Waffe auftragen, die physischen Schaden verursacht, um bei deinem nächsten Schadenswurf mit dieser Waffe einen W12 hinzuzufügen.                                                                                                 |
+| 34   | [Kanalstein](verbrauchsgueter/Zauberstein.md) | Du kannst diesen Stein verwenden, um einen Zauber oder ein Zauberbuch aus deiner Reserve zu nehmen, einmal anzuwenden und in deine Reserve zurückzulegen.                                                                                                            |
+| 35   | [Mythischer Staub](verbrauchsgueter/Mythischer%20Staub.md) | Du kannst diesen Staub auf eine Waffe auftragen, die magischen Schaden verursacht, um bei deinem nächsten Schadenswurf mit dieser Waffe einen W12 hinzuzufügen.                                                                                                      |
+| 36   | [Säurepaste](verbrauchsgueter/S%C3%A4urepaste.md) | Diese Paste frisst Wände und andere Oberflächen in hellen Blitzen weg.                                                                                                                                                         |
+| 37   | [Hoffnungsfeuer](verbrauchsgueter/Hoffnungsfackel.md) | Wenn du diese Leuchtkugel verwendest, würfeln Verbündete innerhalb kurzer Distanz einen W6, wenn sie 1 Hoffnung ausgeben. Bei einer 6 erhalten sie den Effekt dieser Hoffnung, ohne sie auszugeben. Die Leuchtkugel hält bis zum Ende der Szene.                |
+| 38   | [Großer Arkaner Splitter](verbrauchsgueter/Starke%20arkane%20Scherbe.md) | Du kannst einen Geschickwurf ausführen, um diesen Splitter auf eine Gruppe von Gegner*innen innerhalb weiter Distanz zu werfen. Ziele, gegen die du Erfolg hast, erleiden 4W20 magischen Schaden.                                                                          |
+| 39   | [Federknochen](verbrauchsgueter/Federknochen.md) | Du kannst diesen Knochen verwenden, um deine Fallgeschwindigkeit für eine Anzahl Minuten in Höhe deiner Stufe zu kontrollieren.                                                                                                                         |
+| 40   | [Kreis der Leere](verbrauchsgueter/Kreis%20der%20Leere.md) | Markiere 1 Stress, um eine Leere zu erschaffen, die sich bis in weite Distanz erstreckt. Innerhalb der Leere kann keine Magie gewirkt werden, und Kreaturen in der Leere sind gegen magischen Schaden immun.                                                             |
+| 41   | [Sonnenbaumsaft](verbrauchsgueter/Sonnenbaumsaft.md) | Verzehre diesen Saft, um einen W6 zu würfeln. Bei einem Ergebnis von 5–6 löschst du 2 TP. Bei einem Ergebnis von 2–4 löschst du 3 Stress. Bei einer 1 blickst du durch den Schleier des Todes und kehrst verändert zurück, wobei du eine Narbe davonträgst.                                 |
+| 42   | [Tropfzahngift](verbrauchsgueter/Geiferzahngift.md) | Eine Kreatur, die dieses Gift zu sich nimmt, erleidet 8W10 direkten magischen Schaden.                                                                                                                                                      |
+| 43   | [Großer Lebenstrank](verbrauchsgueter/Starker%20Lebenstrank.md) | Löscht 1W4+2 TP.                                                                                                                                                                                                          |
+| 44   | [Großer Ausdauertrank](verbrauchsgueter/Starker%20Ausdauertrank.md) | Löscht 1W4+2 Stress.                                                                                                                                                                                                      |
+| 45   | [Oger-Moschus](verbrauchsgueter/Oger-Moschus.md) | Du kannst diesen Moschus verwenden, um bis zu deiner nächsten Rast zu verhindern, dass dich jemand auf weltlichem oder magischem Wege verfolgt.                                                                                                              |
+| 46   | [Flügelspross](verbrauchsgueter/Fl%C3%BCgelwuchs.md) | Du erhältst magische Flügel, die es dir ermöglichen, für eine Anzahl Minuten in Höhe deiner Stufe zu fliegen.                                                                                                                                  |
+| 47   | [Gefäß der verlorenen Stimmen](verbrauchsgueter/Krug%20der%20verlorenen%20Stimmen.md) | Du kannst dieses Gefäß öffnen, um für eine Anzahl Minuten in Höhe deines Instinkts ein ohrenbetäubendes Echo von Stimmen freizusetzen. Kreaturen innerhalb weiter Distanz, die nicht auf den Klang vorbereitet sind, erleiden 6W8 magischen Schaden.                                   |
+| 48   | [Drachenblütentee](verbrauchsgueter/Drachenbl%C3%BCtentee.md) | Du kannst diesen Tee trinken, um einen feurigen Atemangriff zu entfesseln. Führe einen Instinktwurf gegen alle Gegner*innen vor dir innerhalb kurzer Distanz aus. Ziele, gegen die du Erfolg hast, erleiden 2W20 physischen Schaden unter Verwendung deiner Übung. |
+| 49   | [Brückensamen](verbrauchsgueter/Br%C3%BCckensaat.md) | Aus deinem Standort wachsen dicke Ranken bis zu einem Punkt deiner Wahl innerhalb weiter Distanz, sodass du auf ihnen hoch- oder hinüberklettern kannst. Die Ranken lösen sich bei deiner nächsten Rast auf.                                                          |
+| 50   | [Schlafsaft](verbrauchsgueter/Schlafsaft.md) | Du kannst diesen Trank trinken, um für eine ganze Nacht Rast einzuschlafen. Beim Aufwachen löschst du den gesamten Stress.                                                                                                                      |
+| 51   | [Festmahl von Xuria](verbrauchsgueter/Festmahl%20von%20Xuria.md) | Du kannst diese Mahlzeit essen, um alle TP und den gesamten Stress zu löschen und 1W4 Hoffnung zu erhalten.                                                                                                                                                      |
+| 52   | [Bindungshonig](verbrauchsgueter/Verschmelzungshonig.md) | Dieser Honig kann verwendet werden, um zwei Gegenstände dauerhaft zusammenzukleben.                                                                                                                                                         |
+| 53   | [Schrumpftrank](verbrauchsgueter/Schrumpftrank.md) | Du kannst diesen Trank trinken, um deine Größe zu halbieren, bis du diese Form aufgibst oder deine nächste Rast. In dieser Form hast du einen +2 Bonus auf Agilität und einen Malus von –1 auf deine Übung.                              |
+| 54   | [Wachstumstrank](verbrauchsgueter/Wachstumstrank.md) | Du kannst diesen Trank trinken, um deine Größe zu verdoppeln, bis du diese Form aufgibst oder deine nächste Rast. In dieser Form hast du einen +2 Bonus auf Stärke und einen +1 Bonus auf deine Übung.                              |
+| 55   | [Wissensstein](verbrauchsgueter/Stein%20des%20Wissens.md) | Wenn du stirbst, während du diesen Stein hältst, kann ein Verbündeter eine Karte aus deiner Auslage nehmen und in seine Auslage oder Reserve legen. Nachdem er dieses Wissen übernommen hat, zerbröselt der Stein.                                                   |
+| 56   | [Süßes Moos](verbrauchsgueter/S%C3%BC%C3%9Fmoos.md) | Du kannst dieses Moos während einer Rast verzehren, um 1W10 TP oder 1W10 Stress zu löschen.                                                                                                                                                 |
+| 57   | [Blendende Kugel](verbrauchsgueter/Blendkugel.md) | Du kannst diese Kugel aktivieren, um einen Blitz hellen Lichts zu erzeugen. Alle Ziele innerhalb kurzer Distanz werden Verwundbar, bis sie TP markieren.                                                                                        |
+| 58   | [Todestee](verbrauchsgueter/Todestee.md) | Nachdem du diesen Tee getrunken hast, tötest du dein Ziel augenblicklich, wenn du bei einem Angriff einen kritischen Erfolg erzielst. Erzielst du vor deiner nächsten langen Rast keinen kritischen Erfolg bei einem Angriff, stirbst du.                                     |
+| 59   | [Spiegel von Marigold](verbrauchsgueter/Spiegel%20der%20Ringelblume.md) | Wenn du Schaden erleidest, kannst du 1 Hoffnung ausgeben, um diesen Schaden aufzuheben, woraufhin der Spiegel zerspringt.                                                                                                                       |
+| 60   | [Sterntropfen](verbrauchsgueter/Sterntropfen.md) | Du kannst diesen Sterntropfen verwenden, um einen Hagelsturm aus Kometen zu beschwören, der allen Zielen innerhalb sehr weiter Distanz 8W20 physischen Schaden zufügt.                                                                                          |
 
 ### GOLD
 
-Gold is an abstract measurement of how much wealth a character has, and is measured in **handfuls, bags,** and **chests,** with 10 handfuls to 1 bag, and 10 bags to 1 chest. When you have marked all of the slots in a category and you gain another gold reward in that category, mark a slot in the following category and clear all the slots in the current one.
+Gold ist ein abstraktes Maß für den Reichtum, den ein Charakter besitzt, und wird in **Handvoll, Beutel** und **Truhen** gemessen, wobei 10 Handvoll einem Beutel und 10 Beutel einer Truhe entsprechen. Wenn du alle Felder einer Kategorie markiert hast und in dieser Kategorie eine weitere Goldbelohnung erhältst, markiere ein Feld der nächsten Kategorie und lösche alle Felder der aktuellen.
 
-For example, if you have 9 handfuls and gain another, you instead mark 1 bag and erase all handfuls. If you have 9 bags and gain another, you mark 1 chest and erase all bags.
+Wenn du zum Beispiel 9 Handvoll hast und eine weitere erhältst, markierst du stattdessen 1 Beutel und löschst alle Handvoll. Wenn du 9 Beutel hast und einen weiteren erhältst, markierst du 1 Truhe und löschst alle Beutel.
 
-You can't have more than 1 chest, so if all your Gold slots are marked, you'll need to spend some of your gold or store it somewhere else before you can acquire more.
+Du kannst nicht mehr als 1 Truhe haben; wenn also alle deine Goldfelder markiert sind, musst du einen Teil deines Goldes ausgeben oder woanders aufbewahren, bevor du mehr erwerben kannst.
 
-> **Optional Rule: Gold Coins**
+> **Optionale Regel: Goldmünzen**
 >
-> If your group wants to track gold with more granularity, you can add **coins** as your lowest denomination. Following the established pattern, 10 coins equal 1 handful.
+> Wenn eure Gruppe Gold detaillierter verfolgen möchte, könnt ihr **Münzen** als eure kleinste Einheit hinzufügen. Dem etablierten Muster folgend entsprechen 10 Münzen 1 Handvoll.
 
-## RUNNING AN ADVENTURE
+## EIN ABENTEUER LEITEN
 
-### INTRODUCTION
+### EINLEITUNG
 
-The GM is responsible for guiding the narrative and roleplaying the world the PCs inhabit. This section provides you with advice for running Daggerheart: using the core mechanics; creating memorable encounters; planning exciting sessions; selecting, creating, and using GM moves; crafting a full campaign; running dynamic NPCs; and more.
+Die SL ist dafür verantwortlich, die Geschichte zu leiten und die Welt, in der die SC leben, auszuspielen. Dieser Abschnitt liefert euch Ratschläge zum Leiten von Daggerheart: die Verwendung der Grundmechaniken, das Erschaffen unvergesslicher Begegnungen, die Planung aufregender Spielsitzungen, die Auswahl, Erstellung und Anwendung von SL-Zügen, das Gestalten einer kompletten Kampagne, das Leiten dynamischer NSC und mehr.
 
-### GM GUIDANCE
+### HINWEISE FÜR DIE SPIELLEITUNG
 
-These three sections provide a foundation to help you get the most out of this game. The "GM Principles" are your guiding star—when in doubt, return to these principles.
+Diese drei Abschnitte bilden ein Fundament, das euch hilft, das Beste aus diesem Spiel herauszuholen. Die „SL-Prinzipien“ sind euer Leitstern – im Zweifel kehrt zu diesen Prinzipien zurück.
 
-##### GM PRINCIPLES
+##### SL-PRINZIPIEN
 
-###### BEGIN AND END WITH THE FICTION
+###### BEGINNT UND ENDET MIT DER GESCHICHTE
 
-_Use the fiction to drive mechanics, then connect the mechanics back to the fiction._
+_Verwendet die Geschichte, um die Mechaniken anzutreiben, und verbindet die Mechaniken dann wieder mit der Geschichte._
 
-###### COLLABORATE AT ALL TIMES, ESPECIALLY DURING CONFLICT
+###### ARBEITET IMMER ZUSAMMEN, BESONDERS WÄHREND KONFLIKTEN
 
-_The PCs are the protagonists of the campaign; antagonism between player and GM should exist only in the fiction._
+_Die SC sind die Protagonist*innen der Kampagne; Antagonismus zwischen Spielenden und SL sollte nur in der Geschichte existieren._
 
-###### FILL THE WORLD WITH LIFE, WONDER, AND DANGER
+###### ERFÜLLT DIE WELT MIT LEBEN, WUNDER UND GEFAHR
 
-_Showcase rich cultures, take the PCs to wondrous places, and introduce them to dangerous creatures._
+_Zeigt reiche Kulturen, bringt die SC zu wundersamen Orten und stellt sie gefährlichen Kreaturen vor._
 
-###### ASK QUESTIONS AND INCORPORATE THE ANSWERS
+###### STELLT FRAGEN UND BAUT DIE ANTWORTEN EIN
 
-_Ensuring that the players' ideas are included results in a narrative that supports the whole group's creativity._
+_Wenn die Ideen der Spielenden berücksichtigt werden, entsteht eine Geschichte, die die Kreativität der gesamten Gruppe unterstützt._
 
-###### GIVE EVERY ROLL IMPACT
+###### GEBT JEDEM WURF AUSWIRKUNG
 
-_Only ask the players to roll during meaningful moments._
+_Bittet die Spielenden nur in bedeutungsvollen Momenten um Würfe._
 
-###### PLAY TO FIND OUT WHAT HAPPENS
+###### SPIELT, UM HERAUSZUFINDEN, WAS PASSIERT
 
-_Be surprised by what the characters do, the choices they make, and the people they become._
+_Seid überrascht davon, was die Charaktere tun, welche Entscheidungen sie treffen und zu welchen Menschen sie werden._
 
-###### HOLD ON GENTLY
+###### SEID FLEXIBEL
 
-_Don't worry if you need to abandon or alter something that came before._
+_Macht euch keine Sorgen, wenn ihr etwas zuvor Erschaffenes aufgeben oder verändern müsst._
 
-##### GM PRACTICES
+##### SL-PRAKTIKEN
 
-###### CULTIVATE A CURIOUS TABLE
+###### PFLEGT EINE NEUGIERIGE SPIELRUNDE
 
-_Follow what catches the players' interest to foster an environment of creative inquiry._
+_Folgt dem, was das Interesse der Spielenden weckt, um eine Umgebung kreativer Erkundung zu fördern._
 
-###### GAIN YOUR PLAYERS' TRUST
+###### GEWINNT DAS VERTRAUEN EURER SPIELENDEN
 
-_Act in good faith, follow through on your promises, admit your mistakes._
+_Handelt in gutem Glauben, haltet eure Versprechen und gebt eure Fehler zu._
 
-###### KEEP THE STORY MOVING FORWARD
+###### HALTET DIE GESCHICHTE IN BEWEGUNG
 
-_Advance the story through escalating action, new information, or changing circumstances after every action roll, whether it succeeds or fails._
+_Treibt die Geschichte nach jedem Aktionswurf durch eskalierende Aktionen, neue Informationen oder sich ändernde Umstände voran – ob er gelingt oder scheitert._
 
-###### CUT TO THE ACTION
+###### SCHNEIDET ZUR AKTION
 
-_Skip past the boring bits. When a scene drags on, end it._
+_Überspringt die langweiligen Teile. Wenn eine Szene sich hinzieht, beendet sie._
 
-###### HELP THE PLAYERS USE THE GAME
+###### HELFT DEN SPIELENDEN, DAS SPIEL ZU NUTZEN
 
-_Players have more fun when you help them understand the system._
+_Spielende haben mehr Spaß, wenn ihr ihnen helft, das System zu verstehen._
 
-###### CREATE A META CONVERSATION
+###### ERMÖGLICHT EIN META-GESPRÄCH
 
-_Empower players to speak out of character, use safety tools, and ask for clarification._
+_Gebt den Spielenden die Möglichkeit, aus dem Charakter heraus zu sprechen, Sicherheitstechniken zu nutzen und um Klärung zu bitten._
 
-###### TELL THEM WHAT THEY WOULD KNOW
+###### SAGT IHNEN, WAS SIE WISSEN WÜRDEN
 
-_Don't hide obvious details or important information from the players._
+_Verbergt offensichtliche Details oder wichtige Informationen nicht vor den Spielenden._
 
-###### GROUND THE WORLD IN MOTIVE
+###### GRÜNDET DIE WELT IN MOTIVEN
 
-_An NPC's actions flow from their goals and desires._
+_Die Handlungen eines NSC fließen aus seinen Zielen und Wünschen._
 
-###### BRING THE GAME'S MECHANICS TO LIFE
+###### BRINGT DIE MECHANIKEN DES SPIELS ZUM LEBEN
 
-_Set a good example of how fiction and mechanics work together to enhance the game experience._
+_Setzt ein gutes Beispiel dafür, wie Geschichte und Mechaniken zusammenwirken, um das Spielerlebnis zu verbessern._
 
-###### REFRAME RATHER THAN REJECT
+###### UMFORMEN STATT ABLEHNEN
 
-_If a player's contribution conflicts with the fiction, work with them to reshape it._
+_Wenn ein Beitrag einer spielenden Person mit der Geschichte kollidiert, arbeitet mit ihr zusammen, um ihn umzuformen._
 
-###### WORK IN MOMENTS AND MONTAGES
+###### ARBEITET IN MOMENTEN UND MONTAGEN
 
-_When framing a scene, decide which beats should be savored and which shouldn't linger._
+_Wenn ihr eine Szene ausrichtet, entscheidet, welche Beats genossen und welche nicht in die Länge gezogen werden sollten._
 
-##### PITFALLS TO AVOID
+##### FALSTRICKE, DIE IHR VERMEIDEN SOLLT
 
-###### UNDERMINING THE HEROES
+###### DIE HELD*INNEN UNTERGRABEN
 
-If a roll doesn't go well, show how it was impacted by an adversary's prowess, environmental factors, or unexpected surprises, rather than the PC's incompetence.
+Wenn ein Wurf nicht gut läuft, zeigt, wie er durch die Fähigkeiten eines gegnerischen Charakters, Umweltfaktoren oder unerwartete Überraschungen beeinflusst wurde – und nicht durch die Inkompetenz des SC.
 
-###### ALWAYS TELLING THE PLAYERS WHAT TO ROLL
+###### DEN SPIELENDEN IMMER VORSCHREIBEN, WAS SIE WÜRFELN SOLLEN
 
-Let the players decide how to handle a challenge.
+Lasst die Spielenden entscheiden, wie sie eine Herausforderung bewältigen.
 
-###### LETTING SCENES DRAG
+###### SZENEN IN DIE LÄNGE ZIEHEN
 
-Shake it up or cut away when a scene has concluded, the table's energy is flagging, or people are talking in circles.
+Bringt Schwung in eine Szene oder schneidet weg, wenn sie abgeschlossen ist, die Energie der Spielrunde nachlässt oder alle im Kreis reden.
 
-###### SINGULAR SOLUTIONS
+###### EINZIGE LÖSUNGEN
 
-Don't get hung up on one right answer to a problem. If the players have a clever idea, make it work.
+Versteift euch nicht auf eine einzige richtige Antwort auf ein Problem. Wenn die Spielenden eine kluge Idee haben, lasst sie funktionieren.
 
-###### OVERPLANNING
+###### ÜBERPLANUNG
 
-Spend your prep time inventing situations instead of scripting scenes. If the players surprise you, take a break to think through your options.
+Verwendet eure Vorbereitungszeit darauf, Situationen zu erfinden, statt Szenen zu verschriften. Wenn die Spielenden euch überraschen, macht eine Pause und denkt über eure Optionen nach.
 
-###### HOARDING FEAR
+###### FURCHT HORTEN
 
-Spend Fear when you have the opportunity. The players will always generate more.
+Gebt Furcht aus, wann immer ihr die Gelegenheit habt. Die Spielenden werden immer mehr erzeugen.
 
-> _For more in-depth GM guidance, see pg. 140 of the Daggerheart Core Rulebook._
+> _Für ausführlichere Hinweise zur Spielleitung siehe Seite 140 des Daggerheart-Grundregelwerks._
 
-### CORE GM MECHANICS
+### GRUNDLEGENDE SL-MECHANIKEN
 
-##### ROLLING DICE
+##### WÜRFELN
 
-The GM has no Duality Dice; instead, they roll a single d20 called the GM's Die.
+Die SL hat keine Dualwürfel; stattdessen würfelt sie mit einem einzelnen W20, dem sogenannten SL-Würfel.
 
-###### ADVERSARY ATTACK ROLLS
+###### ANGRIFFSWÜRFE VON GEGNER*INNEN
 
-When an adversary attacks a PC, roll your d20 and add the adversary's attack bonus to the result. If the total meets or beats the target's Evasion, the attack succeeds; otherwise, the attack fails. On a successful attack, roll the attack's damage dice to determine how much it deals.
+Wenn ein gegnerischer Charakter einen SC angreift, würfelt euren W20 und addiert den Angriffsbonus des gegnerischen Charakters zum Ergebnis. Erreicht oder übertrifft die Summe das Ausweichen des Ziels, gelingt der Angriff; andernfalls scheitert er. Bei einem erfolgreichen Angriff würfelt die Schadenswürfel des Angriffs, um zu bestimmen, wie viel Schaden er zufügt.
 
-If you roll a natural 20 on an attack, your roll automatically succeeds and you deal extra damage. Roll damage normally, then add the highest number on the damage dice to the total. For example, an attack that deals 3d6+2 deals 18+3d6+2 on a critical success; the critical success does not affect the flat damage modifier.
+Würfelt ihr bei einem Angriff eine natürliche 20, gelingt euer Wurf automatisch und ihr fügt zusätzlichen Schaden zu. Würfelt den Schaden wie üblich und addiert dann die höchste Zahl auf den Schadenswürfeln zur Summe. Beispielsweise fügt ein Angriff, der 3W6+2 Schaden verursacht, bei einem kritischen Erfolg 18+3W6+2 Schaden zu; der kritische Erfolg beeinflusst den flachen Schadensmodifikator nicht.
 
-> _**Note:** a critical success on an adversary's reaction roll automatically succeeds, but confers no additional benefit._
+> _**Hinweis:** Ein kritischer Erfolg bei einem Reaktionswurf eines gegnerischen Charakters gelingt automatisch, verleiht aber keinen zusätzlichen Vorteil._
 
-###### GUIDANCE ON ACTION ROLLS
+###### HINWEISE ZU AKTIONSWÜRFEN
 
-After a player describes a move they want to make during the game, you might decide an action roll is necessary to determine how the scene progresses. Use this guide to determine what to present the player, choosing whichever option best fits the situation:
+Nachdem eine spielende Person einen Zug beschrieben hat, den sie während des Spiels machen möchte, könnt ihr entscheiden, dass ein Aktionswurf nötig ist, um zu bestimmen, wie sich die Szene entwickelt. Verwendet diesen Leitfaden, um zu bestimmen, was ihr der spielenden Person präsentiert, und wählt die Option, die am besten zur Situation passt:
 
-- Determine whether the roll is necessary, considering the PC's Experiences or backstory, the pressure they're acting under, and the possible outcomes.
-- Establish the stakes of an action roll before the player makes it.
-- Communicate any unavoidable consequences.
-- If desired, you can offer the player the opportunity to forgo an action roll in exchange for agreeing to an interesting outcome, cost, or complication.
+- Bestimmt, ob der Wurf nötig ist – unter Berücksichtigung der Erfahrungen oder der Vorgeschichte des SC, des Drucks, unter dem sie handeln, und der möglichen Ergebnisse.
+- Legt den Einsatz eines Aktionswurfs fest, bevor die spielende Person ihn ausführt.
+- Kommuniziert alle unvermeidbaren Konsequenzen.
+- Falls gewünscht, könnt ihr der spielenden Person die Gelegenheit bieten, auf einen Aktionswurf zu verzichten, wenn sie sich auf ein interessantes Ergebnis, eine Kosten oder eine Komplikation einlässt.
 
-##### MAKING MOVES
+##### ZÜGE AUSFÜHREN
 
-As the GM, you have **GM moves** that change the story in response to the players' actions. GM moves aren't bound by specific spells or effects—when you make a GM move, you can describe the action in whatever way the fiction demands.
+Als SL habt ihr **SL-Züge**, die die Geschichte als Reaktion auf die Handlungen der Spielenden verändern. SL-Züge sind nicht an bestimmte Zauber oder Effekte gebunden – wenn ihr einen SL-Zug macht, könnt ihr die Aktion auf jede Weise beschreiben, die die Geschichte verlangt.
 
-GM moves happen during **GM turns.** A GM turn begins when the spotlight passes to them and ends when the spotlight passes back to the players.
+SL-Züge geschehen während der **Spielleitungsrunden.** Eine Spielleitungsrunde beginnt, wenn der Fokus an die SL übergeht, und endet, wenn der Fokus zurück an die Spielenden geht.
 
-###### WHEN TO MAKE A MOVE
+###### WANN EINEN ZUG MACHEN
 
-The GM can make a GM move whenever you want, but the frequency and severity depends on the type of story you're telling, the actions your players take, and the tone of the session you're running.
+Die SL kann einen SL-Zug machen, wann immer sie möchte, aber die Häufigkeit und Schwere hängt von der Art der Geschichte ab, die ihr erzählt, von den Aktionen eurer Spielenden und vom Ton der Spielsitzung, die ihr leitet.
 
-Make a GM move when the players:
+Macht einen SL-Zug, wenn die Spielenden:
 
-- Roll with Fear
-- Fail an action roll
-- Do something that has unavoidable consequences
-- Give you a "golden opportunity" (an opening that demands an immediate response)
-- Look to you for what happens next
+- Mit Furcht würfeln
+- Einen Aktionswurf verpatzen
+- Etwas tun, das unvermeidbare Konsequenzen hat
+- Euch eine „goldene Gelegenheit“ bieten (eine Öffnung, die eine sofortige Reaktion verlangt)
+- Zu euch aufschauen, um zu erfahren, was als Nächstes geschieht
 
-###### CHOOSING GM MOVES
+###### SL-ZÜGE WÄHLEN
 
-The result of a player's action roll determines your response:
+Das Ergebnis eines Aktionswurfs einer spielenden Person bestimmt eure Reaktion:
 
-On a **Critical Success,** you let the player describe their success, then give them an additional opportunity or advantage.
+Bei einem **Kritischen Erfolg** lasst ihr die spielende Person ihren Erfolg beschreiben und gebt ihr dann eine zusätzliche Gelegenheit oder einen Vorteil.
 
-On a **Success with Hope,** you let the player describe their success, then you show how the world reacts to it.
+Bei einem **Erfolg mit Hoffnung** lasst ihr die spielende Person ihren Erfolg beschreiben und zeigt dann, wie die Welt darauf reagiert.
 
-On a **Success with Fear,** you work with the player to describe their success, then take a Fear and make a GM move to introduce a minor consequence, complication, or cost:
+Bei einem **Erfolg mit Furcht** arbeitet ihr mit der spielenden Person zusammen, um ihren Erfolg zu beschreiben, nehmt dann 1 Furcht und macht einen SL-Zug, um eine geringfügige Konsequenz, Komplikation oder Kosten einzuführen:
 
-- An adversary attacks
-- The PC marks a Stress
-- You introduce a new threat
-- You raise the stakes of the conflict
+- Ein gegnerischer Charakter greift an
+- Der SC markiert 1 Stress
+- Ihr führt eine neue Bedrohung ein
+- Ihr erhöht den Einsatz des Konflikts
 
-On a **Failure with Hope,** you describe how the PC fails to get what they want, then make a GM move to introduce a minor consequence, complication, or cost:
+Bei einem **Misserfolg mit Hoffnung** beschreibt ihr, wie der SC nicht bekommt, was er will, und macht dann einen SL-Zug, um eine geringfügige Konsequenz, Komplikation oder Kosten einzuführen:
 
-- An adversary attacks
-- The PC marks a Stress
-- You introduce a new threat
-- You raise the stakes of the conflict
+- Ein gegnerischer Charakter greift an
+- Der SC markiert 1 Stress
+- Ihr führt eine neue Bedrohung ein
+- Ihr erhöht den Einsatz des Konflikts
 
-**On a Failure with Fear,** you describe how things go wrong, then make a GM move to introduce a major consequence, complication, or cost:
+**Bei einem Misserfolg mit Furcht** beschreibt ihr, wie die Dinge schiefgehen, und macht dann einen SL-Zug, um eine schwerwiegende Konsequenz, Komplikation oder Kosten einzuführen:
 
-- You put them in immediate danger
-- They become the focus of multiple adversaries
-- They are separated from their party
-- They lose an important opportunity for good.
+- Ihr bringt sie in unmittelbare Gefahr
+- Sie werden zum Ziel mehrerer gegnerischer Charaktere
+- Sie werden von ihrer Gruppe getrennt
+- Sie verlieren eine wichtige Gelegenheit für etwas Gutes.
 
-###### QUICK REFERENCE: RESOLVING ACTION ROLLS
+###### SCHNELLREFERENZ: AKTIONSWÜRFE AUFLÖSEN
 
-_If you're unsure how to resolve a roll, think about these quick phrases:_
+_Wenn ihr unsicher seid, wie ihr einen Wurf auflösen sollt, denkt an diese kurzen Formeln:_
 
-- **Success with Hope:** Yes, and… (You get what you want and gain a Hope.)
-- **Success with Fear:** Yes, but… (You get what you want, but there's a consequence, and the GM gains a Fear.)
-- **Failure with Hope:** No, but… (Things don't go as planned, but you gain a Hope.)
-- **Failure with Fear:** No, and… (Things don't go as planned and it gets worse. The GM gains a Fear.)
+- **Erfolg mit Hoffnung:** Ja, und … (Ihr bekommt, was ihr wollt, und erhaltet 1 Hoffnung.)
+- **Erfolg mit Furcht:** Ja, aber … (Ihr bekommt, was ihr wollt, aber es gibt eine Konsequenz, und die SL erhält 1 Furcht.)
+- **Misserfolg mit Hoffnung:** Nein, aber … (Die Dinge laufen nicht wie geplant, aber ihr erhaltet 1 Hoffnung.)
+- **Misserfolg mit Furcht:** Nein, und … (Die Dinge laufen nicht wie geplant und es wird schlimmer. Die SL erhält 1 Furcht.)
 
-If the move you should make is not obvious from the fiction, draw inspiration from the "Example GM Moves" list:
+Wenn der Zug, den ihr machen solltet, aus der Geschichte nicht offensichtlich ist, lasst euch von der Liste „Beispiel-SL-Züge“ inspirieren:
 
-- Introduce a new obstacle or enemy
-- Ask the player what happens
-- Have the PC mark a Stress
-- Tell the players "everything is fine… for now."
+- Führt ein neues Hindernis oder eine neue Feindin ein
+- Fragt die spielende Person, was passiert
+- Lasst den SC 1 Stress markieren
+- Sagt den Spielenden „Alles ist gut … noch.“
 
-###### SOFT AND HARD MOVES
+###### WEICHE UND HARTE ZÜGE
 
-**Soft moves** go easier on the players—they give the party new information about the scene and offer them an opportunity to react to it. **Hard moves** are harsher, more impactful, or more direct—the PCs don't get an opening to interrupt, alter, or anticipate the outcome.
+**Weiche Züge** gehen leichter mit den Spielenden um – sie geben der Gruppe neue Informationen über die Szene und bieten ihnen die Gelegenheit, darauf zu reagieren. **Harte Züge** sind härter, wirkungsvoller oder direkter – die SC bekommen keine Gelegenheit, den Ausgang zu unterbrechen, zu verändern oder vorwegzunehmen.
 
-Use softer moves on rolls with Hope and harder moves on rolls with Fear.
+Verwendet weichere Züge bei Würfen mit Hoffnung und härtere Züge bei Würfen mit Furcht.
 
-> **Example GM Moves**
+> **Beispiel-SL-Züge**
 >
-> - Show how the world reacts
-> - Ask a question and build on the answer
-> - Make an NPC act in accordance with their motive
-> - Drive a PC to take action by dangling their goals in front of them
-> - Signal an imminent off-screen threat
-> - Reveal an unwelcome truth or unexpected danger
-> - Force the group to split up
-> - Make a PC mark Stress
-> - Make a move the characters don't see
-> - Show the collateral damage
-> - Clear an adversary's condition
-> - Shift the environment
-> - Spotlight an adversary
-> - Capture someone or something important
-> - Use a PC's backstory against them
-> - Take away an opportunity permanently.
+> - Zeigt, wie die Welt reagiert
+> - Stellt eine Frage und baut auf der Antwort auf
+> - Lasst einen NSC entsprechend seinem Motiv handeln
+> - Treibt einen SC zum Handeln, indem ihr ihm seine Ziele vor Augen führt
+> - Signalisiert eine unmittelbare Bedrohung außerhalb des Bildschirms
+> - Enthüllt eine unerwünschte Wahrheit oder unerwartete Gefahr
+> - Zwingt die Gruppe, sich aufzuteilen
+> - Lasst einen SC Stress markieren
+> - Macht einen Zug, den die Charaktere nicht sehen
+> - Zeigt den Kollateralschaden
+> - Löscht einen Zustand eines gegnerischen Charakters
+> - Verändert die Umgebung
+> - Rückt einen gegnerischen Charakter in den Fokus
+> - Nimm eine wichtige Person oder einen wichtigen Gegenstand gefangen
+> - Verwendet die Vorgeschichte eines SC gegen ihn
+> - Nimmt eine Gelegenheit dauerhaft weg.
 
-##### USING FEAR
+##### FURCHT EINSETZEN
 
-You start a campaign with 1 Fear per PC in the party.
+Ihr beginnt eine Kampagne mit 1 Furcht pro SC in der Gruppe.
 
-You gain Fear whenever a PC rolls with Fear, the PCs take a rest (see: Downtime), or when an ability or effect tells you to.
+Ihr erhaltet Furcht, wann immer ein SC mit Furcht würfelt, die SC eine Rast einlegen (siehe: Auszeit) oder eine Fähigkeit oder ein Effekt es euch sagt.
 
-You can never have more than 12 Fear at one time.
+Ihr könnt nie mehr als 12 Furcht gleichzeitig haben.
 
-Fear carries over between sessions.
+Furcht wird zwischen Spielsitzungen übertragen.
 
-Spend a Fear to:
+Gebt 1 Furcht aus, um:
 
-- Interrupt the players to steal the spotlight and make a move
-- Make an additional GM move
-- Use an adversary's Fear Feature
-- Use an environment's Fear Feature
-- Add an adversary's Experience to a roll
+- Die Spielenden zu unterbrechen, um den Fokus zu übernehmen und einen Zug zu machen
+- Einen zusätzlichen SL-Zug zu machen
+- Eine Furchtfähigkeit eines gegnerischen Charakters einzusetzen
+- Eine Furchtfähigkeit eines Schauplatzes einzusetzen
+- Eine Erfahrung eines gegnerischen Charakters zu einem Wurf hinzuzufügen
 
-The dramatic tension of a scene correlates with the amount of Fear you spend during it. For guidance on how much Fear you should spend in a scene, consult the following table:
+Die dramatische Spannung einer Szene korreliert mit der Menge an Furcht, die ihr während ihr ausgebt. Für Hinweise, wie viel Furcht ihr in einer Szene ausgeben solltet, konsultiert die folgende Tabelle:
 
-| **Incidental** | A catch-up between PCs after an emotionally charged scene; gathering information; resupplying at a local market; resting during downtime.                                        | 0-1 Fear  |
+| **Beiläufig** | Ein Gespräch zwischen SC nach einer emotional aufgeladenen Szene; Informationen sammeln; beim lokalen Markt Vorräte auffüllen; während der Auszeit rasten.                                        | 0–1 Furcht  |
 | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
-| **Minor**      | A travel sequence; a minor skirmish that introduces new foes or signals future trouble.                                                                                          | 1-3 Fear  |
-| **Standard**   | A substantial battle with a notable objective; perilous travel that tests might and wit; a tense social encounter seeking crucial information or aid.                            | 2-4 Fear  |
-| **Major**      | A large battle with a Solo or Leader adversary; a character-defining scene with a significant change to a character's personal story (such as revelation, growth, and betrayal). | 4-8 Fear  |
-| **Climactic**  | A major confrontation with the villain of a story arc; an epic set piece battle; a judicial duel to determine an important NPC's fate.                                           | 6-12 Fear |
+| **Gering**      | Eine Reisesequenz; ein kleines Gefecht, das neue Feinde einführt oder zukünftige Probleme signalisiert.                                                                                          | 1–3 Furcht  |
+| **Standard**   | Eine beträchtliche Schlacht mit einem bemerkenswerten Ziel; gefährliche Reise, die Stärke und Verstand auf die Probe stellt; eine angespannte soziale Begegnung auf der Suche nach entscheidenden Informationen oder Hilfe.                            | 2–4 Furcht  |
+| **Groß**      | Eine große Schlacht mit einem Solo- oder Anführer*innen-Gegner; eine charakterprägende Szene mit einer bedeutenden Veränderung in der persönlichen Geschichte eines Charakters (etwa Enthüllung, Weiterentwicklung und Verrat). | 4–8 Furcht  |
+| **Höhepunkt**  | Eine große Konfrontation mit der Schurkin eines Handlungsbogens; eine epische Schlacht; ein gerichtliches Duell, das das Schicksal eines wichtigen NSC bestimmt.                                           | 6–12 Furcht |
 
-If you find yourself with a **large amount of Fear,** consider:
+Wenn ihr euch mit einer **großen Menge Furcht** wiederfindet, erwägt:
 
-- **Spending Fast:** Spend Fear before the players have a chance to react
-- **Spending Often:** Spend Fear every time the spotlight swings to you
-- **Spending Big:** Spend Fear to make multiple moves in a row
+- **Schnell ausgeben:** Gebt Furcht aus, bevor die Spielenden die Chance haben zu reagieren
+- **Oft ausgeben:** Gebt Furcht jedes Mal aus, wenn der Fokus an euch übergeht
+- **Viel ausgeben:** Gebt Furcht aus, um mehrere Züge in Folge zu machen
 
-Spending Fear to make a move communicates the increased impact of your action. Fear moves often include one or more of these elements:
+Furcht auszugeben, um einen Zug zu machen, kommuniziert die erhöhte Auswirkung eurer Aktion. Furchtzüge enthalten oft eines oder mehrere dieser Elemente:
 
-- Introducing new adversaries to a scene when their appearance hasn't been foreshadowed or lacks context.
-- An adversary activating a powerful spell or transformation to deal massive damage or boost their capabilities.
-- An environment exerting a strong negative effect on the party.
+- Neue gegnerische Charaktere in eine Szene einführen, wenn ihr Erscheinen nicht vorhergesehen wurde oder ihnen der Kontext fehlt.
+- Ein gegnerischer Charakter aktiviert einen mächtigen Zauber oder eine Transformation, um massiven Schaden zuzufügen oder seine Fähigkeiten zu verstärken.
+- Eine Umgebung übt einen starken negativen Effekt auf die Gruppe aus.
 
-##### DIFFICULTY BENCHMARKS
+##### SCHWIERIGKEITSGRADE
 
-The Difficulty of an attack roll against an adversary is equal to the adversary's Difficulty score. The Difficulty of any other action rolls against an adversary is equal to the adversary's Difficulty score, plus (if applicable) the value of one of the adversary relevant Experience modifiers.
+Der Schwierigkeitsgrad eines Angriffswurfs gegen einen gegnerischen Charakter entspricht dessen Schwierigkeitsgrad. Der Schwierigkeitsgrad jedes anderen Aktionswurfs gegen einen gegnerischen Charakter entspricht dessen Schwierigkeitsgrad plus (falls zutreffend) dem Wert eines der relevanten Erfahrungsmodifikatoren des gegnerischen Charakters.
 
-When a player makes an action roll without a specified Difficulty, the GM sets the Difficulty according to the totality of the circumstances. Refer to the following benchmark table for more guidance:
+Wenn eine spielende Person einen Aktionswurf ohne festgelegten Schwierigkeitsgrad ausführt, legt die SL den Schwierigkeitsgrad entsprechend der Gesamtheit der Umstände fest. Für weitere Hinweise siehe die folgende Richtwerte-Tabelle:
 
-###### AGILITY
+###### AGILITÄT
 
-| ROLL | SPRINT                                                                  | LEAP                                                                        | MANEUVER                                                          |
+| WURF | SPRINTEN                                                                  | SPRINGEN                                                                        | MANÖVREREN                                                          |
 | ---- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| 5    | Sprint within Close range across an open field with an enemy present.   | Make a running jump of half your height (about 3 feet for a human).         | Walk slowly across a narrow beam.                                 |
-| 10   | Sprint within Far range across an open field with an enemy present.     | Make a running jump of your height (about 6 feet for a human).              | Walk quickly across a narrow beam.                                |
-| 15   | Sprint within Close range across rough terrain with an enemy present.   | Make a running jump of double your height (about 12 feet for a human).      | Run across a narrow beam.                                         |
-| 20   | Sprint within Close range through an active battle of multiple enemies. | Make a running jump of three times your height (about 18 feet for a human). | Run across a narrow beam in heavy wind.                           |
-| 25   | Sprint within Far range through a pitched battle in rough terrain.      | Make a running jump of five times your height (about 30 feet for a human).  | Run across a very narrow beam in an active rainstorm.             |
-| 30   | Sprint across the heads of your enemies in a pitched battle.            | Make a running jump of ten times your height (about 60 feet for a human).   | Run across an inch-wide, oil-slicked beam in an active rainstorm. |
+| 5    | Innerhalb kurzer Distanz über ein offenes Feld sprinten, während ein Feind anwesend ist.   | Einen Anlaufsprung über die halbe eigene Körpergröße machen (etwa 1 Meter bei einem Menschen).         | Langsam über einen schmalen Balken gehen.                                 |
+| 10   | Innerhalb weiter Distanz über ein offenes Feld sprinten, während ein Feind anwesend ist.     | Einen Anlaufsprung über die eigene Körpergröße machen (etwa 2 Meter bei einem Menschen).              | Schnell über einen schmalen Balken gehen.                                |
+| 15   | Innerhalb kurzer Distanz über raues Gelände sprinten, während ein Feind anwesend ist.   | Einen Anlaufsprung über die doppelte Körpergröße machen (etwa 4 Meter bei einem Menschen).      | Über einen schmalen Balken rennen.                                         |
+| 20   | Innerhalb kurzer Distanz durch eine aktive Schlacht mit mehreren Feinden sprinten. | Einen Anlaufsprung über die dreifache Körpergröße machen (etwa 5 Meter bei einem Menschen). | Bei starkem Wind über einen schmalen Balken rennen.                           |
+| 25   | Innerhalb weiter Distanz durch eine erbitterte Schlacht in rauem Gelände sprinten.      | Einen Anlaufsprung über die fünffache Körpergröße machen (etwa 9 Meter bei einem Menschen).  | Bei einem aktiven Regensturm über einen sehr schmalen Balken rennen.             |
+| 30   | Über die Köpfe eurer Feinde in einer erbitterten Schlacht sprinten.            | Einen Anlaufsprung über die zehnfache Körpergröße machen (etwa 18 Meter bei einem Menschen).   | Bei einem aktiven Regensturm über einen ölverschmierten, 2,5 Zentimeter breiten Balken rennen. |
 
-###### STRENGTH
+###### STÄRKE
 
-| ROLL | LIFT                                                            | SMASH                           | GRAPPLE                    |
+| WURF | HEBEN                                                            | SCHLAGEN                           | FESTHALTEN                    |
 | ---- | --------------------------------------------------------------- | ------------------------------- | -------------------------- |
-| 5    | Lift a chair.                                                   | Destroy a glass cup.            | Subdue a child.            |
-| 10   | Lift a table or small chest.                                    | Destroy a small wooden table.   | Subdue a weak adult.       |
-| 15   | Lift a grown person or large chest.                             | Break through a wooden door.    | Subdue an average adult.   |
-| 20   | Lift the side of a laden cart or carry a large chest up stairs. | Break through a stone wall.     | Subdue a skilled wrestler. |
-| 25   | Lift a horse, an ox, or a large monster.                        | Break through a dragon's teeth. | Subdue a large beast.      |
-| 30   | Lift a falling portcullis gate.                                 | Break a god's grip.             | Subdue a legendary beast.  |
+| 5    | Einen Stuhl heben.                                                   | Ein Glas zertrümmern.            | Ein Kind überwältigen.            |
+| 10   | Einen Tisch oder eine kleine Truhe heben.                                    | Einen kleinen Holztisch zerstören.   | Einen schwachen Erwachsenen überwältigen.       |
+| 15   | Einen erwachsenen Menschen oder eine große Truhe heben.                             | Eine Holztür aufbrechen.    | Einen durchschnittlichen Erwachsenen überwältigen.   |
+| 20   | Die Seite eines beladenen Wagens heben oder eine große Truhe die Treppe hinauftragen. | Eine Steinmauer durchbrechen.     | Einen geübten Ringer überwältigen. |
+| 25   | Ein Pferd, einen Ochsen oder ein großes Monster heben.                        | Durch die Zähne eines Drachen brechen. | Ein großes Tier überwältigen.      |
+| 30   | Ein fallendes Fallgitter heben.                                 | Den Griff einer Göttin brechen.             | Ein legendäres Tier überwältigen.  |
 
-###### FINESSE
+###### GESCHICK
 
-| ROLL | CONTROL                                          | HIDE                                               | TINKER                                                |
+| WURF | HANDHABEN                                          | VERBERGEN                                               | BASTELN                                                |
 | ---- | ------------------------------------------------ | -------------------------------------------------- | ----------------------------------------------------- |
-| 5    | Ride a horse through easy terrain.               | Evade notice under full cover on a moonless night. | Open a sticky lock with the appropriate key.          |
-| 10   | Drive an ox-pulled cart.                         | Evade notice in limited cover on a moonless night. | Open a simple puzzle box.                             |
-| 15   | Ride a horse through rough terrain.              | Evade notice in limited cover on an average night. | Disable a standard trap.                              |
-| 20   | Drive a cart through rough terrain.              | Evade notice in the shadows on an average night.   | Disable a complicated trap.                           |
-| 25   | Ride a wild horse through dangerous terrain.     | Evade notice with minimal cover in ample light.    | Open a door secured by a sequence of elaborate locks. |
-| 30   | Ride an enraged beast through dangerous terrain. | Evade notice with no cover in full daylight.       | Disable an incredibly sensitive and deadly trap.      |
+| 5    | Ein Pferd durch leichtes Gelände reiten.               | In völliger Deckung in einer mondlosen Nacht der Beobachtung entgehen. | Ein klebriges Schloss mit dem passenden Schlüssel öffnen.          |
+| 10   | Einen Ochsenkarren fahren.                         | In begrenzter Deckung in einer mondlosen Nacht der Beobachtung entgehen. | Eine einfache Puzzle-Box öffnen.                             |
+| 15   | Ein Pferd durch raues Gelände reiten.              | In begrenzter Deckung in einer durchschnittlichen Nacht der Beobachtung entgehen. | Eine Standardfalle deaktivieren.                              |
+| 20   | Einen Karren durch raues Gelände fahren.              | In den Schatten in einer durchschnittlichen Nacht der Beobachtung entgehen.   | Eine komplizierte Falle deaktivieren.                           |
+| 25   | Ein wildes Pferd durch gefährliches Gelände reiten.     | Bei reichlich Licht mit minimaler Deckung der Beobachtung entgehen.    | Eine Tür öffnen, die durch eine Reihe aufwendiger Schlösser gesichert ist. |
+| 30   | Ein rasendes Tier durch gefährliches Gelände reiten. | Bei vollem Tageslicht ohne Deckung der Beobachtung entgehen.       | Eine unglaublich empfindliche und tödliche Falle deaktivieren.      |
 
-###### INSTINCT
+###### INSTINKT
 
-| ROLL | PERCEIVE                                                  | SENSE                                                               | NAVIGATE                                                 |
+| WURF | WAHRNEHMEN                                                  | SPÜREN                                                               | NAVIGIEREN                                                 |
 | ---- | --------------------------------------------------------- | ------------------------------------------------------------------- | -------------------------------------------------------- |
-| 5    | Hear a loud noise twenty paces away.                      | Detect an obvious ambush or notice an obvious deception.            | Follow a well-trod path in good lighting and weather.    |
-| 10   | Hear a speaking voice fifty paces away.                   | Detect a looming threat or notice an average person's lies.         | Follow an average path in good lighting and weather.     |
-| 15   | Hear someone walking in the woods fifty paces away.       | Detect hostile intent from a foe or see through a merchant's lies.  | Follow a subtle path through rough conditions.           |
-| 20   | Hear someone sneaking through the woods fifty paces away. | Detect a politician's veiled hostility or detect a nearby assassin. | Follow a subtle path through harsh conditions.           |
-| 25   | Hear a prowling animal fifty paces away.                  | Identify a spymaster's plot or read a politician's true intentions. | Find your way with no path through dangerous conditions. |
-| 30   | Hear a diving bird a hundred paces away.                  | Sense a shred of doubt within a god's pronouncement.                | Find your way through a trickery god's maze.             |
+| 5    | Ein lautes Geräusch zwanzig Schritte entfernt hören.                      | Einen offensichtlichen Hinterhalt entdecken oder eine offensichtliche Täuschung bemerken.            | Bei gutem Licht und Wetter einem gut ausgetretenen Pfad folgen.    |
+| 10   | Eine sprechende Stimme fünfzig Schritte entfernt hören.                   | Eine drohende Bedrohung entdecken oder die Lügen einer durchschnittlichen Person bemerken.         | Bei gutem Licht und Wetter einem durchschnittlichen Pfad folgen.     |
+| 15   | Jemanden hören, der fünfzig Schritte entfernt im Wald geht.       | Feindselige Absichten eines Gegners entdecken oder die Lügen einer Händlerin durchschauen.  | Unter rauen Bedingungen einem unauffälligen Pfad folgen.           |
+| 20   | Jemanden hören, der fünfzig Schritte entfernt im Wald schleicht. | Die verdeckte Feindseligkeit einer Politikerin entdecken oder eine nahe Assassinin entdecken. | Unter harten Bedingungen einem unauffälligen Pfad folgen.           |
+| 25   | Ein schleichendes Tier fünfzig Schritte entfernt hören.                  | Den Plan einer Spionin identifizieren oder die wahren Absichten einer Politikerin lesen. | Unter gefährlichen Bedingungen ohne Pfad den Weg finden. |
+| 30   | Einen tauchenden Vogel hundert Schritte entfernt hören.                  | Einen Funken Zweifel in einer Aussage einer Göttin spüren.                | Durch das Labyrinth einer Trickgottheit den Weg finden.             |
 
-###### PRESENCE
+###### PRÄSENZ
 
-| ROLL | CHARM                                                                       | PERFORM                                                           | DECEIVE                        |
+| WURF | ÜBERZEUGEN                                                                       | DARBIETEN                                                           | TÄUSCHEN                        |
 | ---- | --------------------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------ |
-| 5    | Win the trust of a friendly neighbor.                                       | Earn a meal from a friendly crowd.                                | Trick a trusting acquaintance. |
-| 10   | Win the trust of a friendly stranger.                                       | Earn room and board in a small town or impress a small crowd.     | Trick an average stranger.     |
-| 15   | Win the trust of a cautious stranger or talk your way into a noble's party. | Earn room and board in a low-end tavern or impress a large crowd. | Trick an average merchant.     |
-| 20   | Win the trust of a sympathetic foe or talk your way into an enemy's party.  | Earn lodging in a high-end tavern or impress a full theater.      | Trick a trained courtier.      |
-| 25   | Turn an enemy against their ruler or talk your way into a fae court.        | Earn your keep in a royal court or impress a full colosseum.      | Trick a spymaster.             |
-| 30   | Talk a hostile god into granting you a boon.                                | Save yourself from execution after offending the queen.           | Trick a god.                   |
+| 5    | Das Vertrauen einer freundlichen Nachbarin gewinnen.                                       | Eine Mahlzeit von einer freundlichen Menschenmenge verdienen.                                | Eine vertrauensvolle Bekanntschaft täuschen. |
+| 10   | Das Vertrauen einer freundlichen Fremden gewinnen.                                       | In einer Kleinstadt Unterkunft und Verpflegung verdienen oder eine kleine Menschenmenge beeindrucken.     | Eine durchschnittliche Fremde täuschen.     |
+| 15   | Das Vertrauen einer vorsichtigen Fremden gewinnen oder euch in die Party einer Adligen reden. | In einer einfachen Taverne Unterkunft und Verpflegung verdienen oder eine große Menschenmenge beeindrucken. | Eine durchschnittliche Händlerin täuschen.     |
+| 20   | Das Vertrauen einer mitfühlenden Feindin gewinnen oder euch in die Party einer Feindin reden.  | In einer gehobenen Taverne Unterkunft verdienen oder ein volles Theater beeindrucken.      | Eine geschulte Höfling täuschen.      |
+| 25   | Eine Feindin gegen ihre Herrscherin aufbringen oder euch in einen Hof der Feen reden.        | In einem königlichen Hof euren Lebensunterhalt verdienen oder ein volles Kolosseum beeindrucken.      | Eine Spionin täuschen.             |
+| 30   | Eine feindselige Göttin dazu bringen, euch eine Gunst zu gewähren.                                | Euch nach einer Beleidigung der Königin vor der Hinrichtung retten.           | Eine Göttin täuschen.                   |
 
-###### KNOWLEDGE
+###### WISSEN
 
-| ROLL | RECALL                                               | ANALYZE                                                       | COMPREHEND                                                   |
+| WURF | ERINNERN                                               | ANALYSIEREN                                                       | VERSTEHEN                                                   |
 | ---- | ---------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------ |
-| 5    | Recall uncommon facts about your community.          | Unpack an obvious metaphor in a simple text.                  | Learn simple skills from an excellent teacher.               |
-| 10   | Recall uncommon facts about a neighboring community. | Identify obvious subtext in a conversation.                   | Learn simple skills from an average teacher.                 |
-| 15   | Recall uncommon facts about a distant community.     | Break an average cipher in a coded message.                   | Learn complicated skills from an excellent teacher.          |
-| 20   | Recall specialized facts about a distant community.  | Identify a weakness in a complicated battle plan.             | Learn complicated skills under poor conditions.              |
-| 25   | Recall specialized facts about a fallen kingdom.     | Predict the downfall of a nation based on concealed misdeeds. | Learn complicated skills quickly under dangerous conditions. |
+| 5    | Ungewöhnliche Fakten über eure Gemeinschaft erinnern.          | Eine offensichtliche Metapher in einem einfachen Text entschlüsseln.                  | Einfache Fertigkeiten von einer ausgezeichneten Lehrerin lernen.               |
+| 10   | Ungewöhnliche Fakten über eine Nachbargemeinschaft erinnern. | Offensichtlichen Subtext in einem Gespräch erkennen.                   | Einfache Fertigkeiten von einer durchschnittlichen Lehrerin lernen.                 |
+| 15   | Ungewöhnliche Fakten über eine entfernte Gemeinschaft erinnern.     | Einen durchschnittlichen Geheimcode in einer codierten Nachricht knacken.                   | Komplizierte Fertigkeiten von einer ausgezeichneten Lehrerin lernen.          |
+| 20   | Spezielle Fakten über eine entfernte Gemeinschaft erinnern.  | Eine Schwäche in einem komplizierten Schlachtplan erkennen.             | Komplizierte Fertigkeiten unter schlechten Bedingungen lernen.              |
+| 25   | Spezielle Fakten über ein gefallenes Königreich erinnern.     | Den Untergang einer Nation auf der Grundlage verdeckter Missetaten vorhersagen. | Komplizierte Fertigkeiten schnell unter gefährlichen Bedingungen lernen. |
 
-##### GIVING ADVANTAGE AND DISADVANTAGE
+##### VORTEIL UND NACHTEIL GEBEN
 
-To viscerally convey how a PC's actions or circumstances affect their ability to act, grant them advantage die (or impose disadvantage die) instead of adjusting the Difficulty of an action roll.
+Um anschaulich zu vermitteln, wie sich die Aktionen oder Umstände eines SC auf seine Handlungsfähigkeit auswirken, gewährt einen Vorteilswürfel (oder erlegt einen Nachteilswürfel auf), statt den Schwierigkeitsgrad eines Aktionswurfs anzupassen.
 
-###### ADVERSARY ACTION ROLLS
+###### AKTIONSWÜRFE VON GEGNER*INNEN
 
-By default, adversaries don't normally make action rolls except for attack rolls and any unique actions described in their stat blocks. Any other action an adversary attempts simply succeeds without an action roll; if you want an adversary's action to have a chance of failure, have any relevant PCs make reaction rolls instead.
+Standardmäßig führen gegnerische Charaktere normalerweise keine Aktionswürfe aus, außer Angriffswürfe und besondere Aktionen, die in ihren Wertekästen beschrieben sind. Jede andere Aktion, die ein gegnerischer Charakter versucht, gelingt einfach ohne Aktionswurf; wenn ihr wollt, dass eine Aktion eines gegnerischen Charakters eine Chance des Scheiterns hat, lasst stattdessen die betroffenen SC Reaktionswürfe ausführen.
 
-However, for especially dramatic or dicult tasks that the PCs can't influence, you can give an adversary an **action roll** anyway. For an adversary's action roll, roll a d20. If the result is equal to or greater than the action's Difficulty, the action succeeds—otherwise it fails. You can spend a Fear before rolling to add a relevant Experience from the adversary's stat block to the total. Use the same procedure when an adversary makes a **reaction roll.**
+Für besonders dramatische oder schwierige Aufgaben, die die SC nicht beeinflussen können, könnt ihr einem gegnerischen Charakter trotzdem einen **Aktionswurf** geben. Für den Aktionswurf eines gegnerischen Charakters würfelt einen W20. Ist das Ergebnis größer oder gleich dem Schwierigkeitsgrad der Aktion, gelingt die Aktion – andernfalls scheitert sie. Ihr könnt vor dem Würfeln 1 Furcht ausgeben, um eine passende Erfahrung aus dem Wertekasten des gegnerischen Charakters zur Summe hinzuzufügen. Verwendet dasselbe Verfahren, wenn ein gegnerischer Charakter einen **Reaktionswurf** ausführt.
 
-###### ADVERSARY ADVANTAGE & DISADVANTAGE
+###### VORTEIL UND NACHTEIL VON GEGNER*INNEN
 
-If an adversary has advantage on an action roll, the GM rolls an extra d20 and counts only the higher result. If an adversary has disadvantage on an action roll, the GM rolls an extra d20 and counts only the lower result.
+Hat ein gegnerischer Charakter bei einem Aktionswurf Vorteil, würfelt die SL einen zusätzlichen W20 und zählt nur das höhere Ergebnis. Hat ein gegnerischer Charakter bei einem Aktionswurf Nachteil, würfelt die SL einen zusätzlichen W20 und zählt nur das niedrigere Ergebnis.
 
-###### ADVERSARY ATTACKS
+###### ANGRIFFE VON GEGNER*INNEN
 
-When an adversary attacks a PC, the GM rolls a d20 and adds the adversary's Attack Modifier to the result. If the total meets or beats the target's Evasion, the attack succeeds; otherwise, it fails. Before rolling, the GM can grant the attacking adversary advantage, impose disadvantage, or spend a Fear to add a relevant Experience from the adversary's stat block to the total.
+Wenn ein gegnerischer Charakter einen SC angreift, würfelt die SL einen W20 und addiert den Angriffsmodifikator des gegnerischen Charakters zum Ergebnis. Erreicht oder übertrifft die Summe das Ausweichen des Ziels, gelingt der Angriff; andernfalls scheitert er. Vor dem Würfeln kann die SL dem angreifenden gegnerischen Charakter Vorteil gewähren, Nachteil auferlegen oder 1 Furcht ausgeben, um eine passende Erfahrung aus dem Wertekasten des gegnerischen Charakters zur Summe hinzuzufügen.
 
-On a success, the adversary deals the damage listed in their stat block to the target.
+Bei einem Erfolg fügt der gegnerische Charakter dem Ziel den in seinem Wertekasten angegebenen Schaden zu.
 
-When an adversary's action lets the GM make an **attack against multiple targets,** they make one attack roll and compare it to each target's Evasion separately.
+Wenn die Aktion eines gegnerischen Charakters der SL erlaubt, einen **Angriff gegen mehrere Ziele** auszuführen, führt sie einen Angriffswurf aus und vergleicht ihn einzeln mit dem Ausweichen jedes Ziels.
 
 #### COUNTDOWNS
 
-**Countdowns** represent a period of time or series of events preceding a future effect. A countdown begins at a starting value. When a countdown **advances,** it's reduced by 1. The countdown's effect is triggered when the countdown reaches 0.
+**Countdowns** stellen eine Zeitspanne oder eine Reihe von Ereignissen dar, die einem zukünftigen Effekt vorausgehen. Ein Countdown beginnt bei einem Startwert. Wenn ein Countdown **voranschreitet**, wird er um 1 reduziert. Der Effekt des Countdowns wird ausgelöst, wenn der Countdown 0 erreicht.
 
-> _**Note:** You can track countdowns by "spinning down" dice or ticking off boxes._
+> _**Hinweis:** Ihr könnt Countdowns nachverfolgen, indem ihr Würfel „herunterdreht“ oder Kästchen abhakt._
 
-**Standard countdowns** advance every time a player makes an action roll. If an adversary or environment ability refers to a "Countdown [n]," then it means a standard countdown with a starting value of n.
+**Standardcountdowns** schreiten jedes Mal voran, wenn eine spielende Person einen Aktionswurf ausführt. Bezieht sich eine Fähigkeit eines gegnerischen Charakters oder Schauplatzes auf einen „Countdown [n]“, bedeutet das einen Standardcountdown mit einem Startwert von n.
 
-**Dynamic countdowns** advance by up to 3 depending on the outcomes of action rolls. **Consequence countdowns** are dynamic countdowns to negative effects. **Progress countdowns** are dynamic countdowns to positive effects. Dynamic countdowns advance according to this chart:
+**Dynamische Countdowns** schreiten je nach den Ergebnissen von Aktionswürfen um bis zu 3 voran. **Konsequenzcountdowns** sind dynamische Countdowns für negative Effekte. **Fortschrittscountdowns** sind dynamische Countdowns für positive Effekte. Dynamische Countdowns schreiten gemäß dieser Tabelle voran:
 
-#### DYNAMIC COUNTDOWN ADVANCEMENT
+#### VORANSCHRITT DYNAMISCHER COUNTDOWNS
 
-| Roll Result       | Progress Advancement | Consequence Advancement |
+| Würfelergebnis       | Fortschritt-Voranschritt | Konsequenz-Voranschritt |
 | ----------------- | -------------------- | ----------------------- |
-| Failure with Fear | No advancement       | Tick down 3             |
-| Failure with Hope | No advancement       | Tick down 2             |
-| Success with Fear | Tick down 1          | Tick down 1             |
-| Success with Hope | Tick down 2          | No advancement          |
-| Critical Success  | Tick down 3          | No advancement          |
+| Misserfolg mit Furcht | Kein Voranschritt       | 3 herunterzählen             |
+| Misserfolg mit Hoffnung | Kein Voranschritt       | 2 herunterzählen             |
+| Erfolg mit Furcht | 1 herunterzählen          | 1 herunterzählen             |
+| Erfolg mit Hoffnung | 2 herunterzählen          | Kein Voranschritt          |
+| Kritischer Erfolg  | 3 herunterzählen          | Kein Voranschritt          |
 
-##### ADVANCED COUNTDOWN FEATURES
+##### ERWEITERTE COUNTDOWN-MERKMALE
 
-- Countdowns with **randomized starting values**
-- **Loop** countdowns that reset to their starting value after their countdown effect is triggered.
-- **Increasing** countdowns that increase their starting value by 1 every time they loop.
-- **Decreasing** countdowns that decrease their starting value by 1 every time they loop.
-- **Linked** progress and consequence countdowns that simultaneously advance according to the same action roll outcomes.
-- **Long-term countdowns** that advance after **rests** instead of action rolls.
+- Countdowns mit **zufälligen Startwerten**
+- **Schleifen**-Countdowns, die nach Auslösung ihres Countdown-Effekts auf ihren Startwert zurückgesetzt werden.
+- **Zunehmende** Countdowns, die ihren Startwert jedes Mal um 1 erhöhen, wenn sie eine Schleife durchlaufen.
+- **Abnehmende** Countdowns, die ihren Startwert jedes Mal um 1 verringern, wenn sie eine Schleife durchlaufen.
+- **Verknüpfte** Fortschritts- und Konsequenzcountdowns, die gleichzeitig gemäß denselben Aktionswurfergebnissen voranschreiten.
+- **Langfristige Countdowns**, die nach **Rasten** statt nach Aktionswürfen voranschreiten.
 
-#### GIVING OUT GOLD, EQUIPMENT, AND LOOT
+#### GOLD, AUSRÜSTUNG UND BEUTE VERGEBEN
 
-It's up to you and your players how much importance you want to place on gold, equipment, and loot in your campaign.
+Es liegt an euch und euren Spielenden, wie viel Bedeutung ihr Gold, Ausrüstung und Beute in eurer Kampagne beimessen wollt.
 
-Adjust the availability and utility of wealth and equipment to reflect the tone, themes, and setting of your campaign.
+Passt die Verfügbarkeit und Nützlichkeit von Reichtum und Ausrüstung an, um Ton, Themen und Setting eurer Kampagne widerzuspiegeln.
 
-If you don't wish to track gold, then when PCs go shopping for new items let them pick one or two from a short, preselected
+Wenn ihr Gold nicht verfolgen wollt, lasst die SC beim Einkaufen neuer Gegenstände ein oder zwei aus einer kurzen, vorausgewählten Liste wählen, die zu eurem Kampagnensetting und dem aktuellen Aufenthaltsort der Gruppe passt.
 
-list that aligns with your campaign setting and the party's current location.
+Andernfalls setzt die Preise für Waren und Dienstleistungen fest, indem ihr die Einträge in der Tabelle „Durchschnittliche Kosten“ an euer Kampagnensetting anpasst:
 
-Otherwise, set the prices of goods and services by adjusting the entries in the Average Costs table to reflect your campaign setting:
-
-| Meals for a party of adventurers per night | 1 Handful    |
+| Mahlzeiten für eine Gruppe von Abenteuernden pro Nacht | 1 Handvoll    |
 | ------------------------------------------ | ------------ |
-| Standard inn room per night                | 1 Handful    |
-| Luxury inn room per night                  | 1 Bag        |
-| Carriage ride                              | 2 Handfuls   |
-| Mount (horse, mule, etc.)                  | 3 Bags       |
-| Specialized tools                          | 3 Handfuls   |
-| Fine clothing                              | 3 Handfuls   |
-| Luxury clothing                            | 1 Bag        |
-| Tier 1 equipment (weapons, armor)          | 1-5 Handfuls |
-| Tier 2 equipment (weapons, armor)          | 1-2 Bags     |
-| Tier 3 equipment (weapons, armor)          | 5-10 Bags    |
-| Tier 4 equipment (weapons, armor)          | 1-2 Chests   |
+| Standard-Herbergszimmer pro Nacht                | 1 Handvoll    |
+| Luxuriöses Herbergszimmer pro Nacht                  | 1 Beutel        |
+| Kutschfahrt                              | 2 Handvoll   |
+| Reittier (Pferd, Maultier usw.)                  | 3 Beutel       |
+| Spezialwerkzeug                          | 3 Handvoll   |
+| Gute Kleidung                              | 3 Handvoll   |
+| Luxuskleidung                            | 1 Beutel        |
+| Ausrüstung Rang 1 (Waffen, Rüstung)          | 1–5 Handvoll |
+| Ausrüstung Rang 2 (Waffen, Rüstung)          | 1–2 Beutel     |
+| Ausrüstung Rang 3 (Waffen, Rüstung)          | 5–10 Beutel    |
+| Ausrüstung Rang 4 (Waffen, Rüstung)          | 1–2 Truhen   |
 
-#### RUNNING GM NPCS
+#### NSC VERKÖRPERN
 
-When you run NPCs as the GM, you should always strive to follow your GM principles and use them to bring the world to life. Differentiate NPCs with unique manners of speech and action; let their individual goals and desires motivate their actions.
+Wenn ihr NSC als SL leitet, solltet ihr immer danach streben, euren SL-Prinzipien zu folgen und sie zu nutzen, um die Welt zum Leben zu erwecken. Unterscheidet NSC durch einzigartige Sprech- und Handlungsweisen; lasst ihre individuellen Ziele und Wünsche ihre Handlungen motivieren.
 
-The only essential elements for a NPC are their **name, description,** and **motive.** If it's likely that the PCs will roll actions against them, give them a **Difficulty.** Adversaries can be invented or improvised by modifying the stat block of another adversary.
+Die einzigen wesentlichen Elemente für einen NSC sind sein **Name, seine Beschreibung** und sein **Motiv.** Wenn es wahrscheinlich ist, dass die SC Würfe gegen ihn ausführen, gebt ihm einen **Schwierigkeitsgrad.** Gegner*innen können erfunden oder improvisiert werden, indem man den Wertekasten eines anderen gegnerischen Charakters modifiziert.
 
-If an NPC becomes an ally in combat, they don't need a stat block—just put the spotlight on what they do and show how their involvement alters the fiction. If a PC capitalizes on their help during the scene, give the PC advantage. NPCs that don't have Hit Points or Stress can still be injured or killed if the fiction demands it.
+Wird ein NSC im Kampf zu einem Verbündeten, braucht er keinen Wertekasten – rückt einfach in den Fokus, was er tut, und zeigt, wie sein Eingreifen die Geschichte verändert. Nutzt ein SC während der Szene seine Hilfe, gebt dem SC Vorteil. NSC, die keine Trefferpunkte oder Stress haben, können trotzdem verletzt oder getötet werden, wenn die Geschichte es verlangt.
 
-If you want an important NPC to mechanically interact with the system, you can give them one or more features with specific **triggers** and **effects.** An NPC might also have a choice that adjusts the parameters of their feature. For example:
+Wenn ihr wollt, dass ein wichtiger NSC regeltechnisch mit dem System interagiert, könnt ihr ihm eine oder mehrere Fähigkeiten mit bestimmten **Auslösern** und **Effekten** geben. Ein NSC könnte auch eine **Wahl** haben, die die Parameter seiner Fähigkeit anpasst. Zum Beispiel:
 
-##### NPC FEATURE EXAMPLES
+##### BEISPIELE FÜR NSC-FÄHIGKEITEN
 
-###### ARCANE HOLD
+###### ARKANE UMFASSUNG
 
-- _Choice:_ When the battle begins, choose a favored PC.
-- _Trigger:_ The first time during a battle the favored PC is within Close range and hit with an attack.
-- _Effect:_ Make an attack roll with a +6 modifier against the adversary. On a success, the target is temporarily Restrained by tendrils of powerful magic.
+- _Wahl:_ Wenn die Schlacht beginnt, wähle einen bevorzugten SC.
+- _Auslöser:_ Der bevorzugte SC befindet sich innerhalb kurzer Distanz und wird zum ersten Mal während einer Schlacht von einem Angriff getroffen.
+- _Effekt:_ Führe einen Angriffswurf mit einem +6-Modifikator gegen den gegnerischen Charakter aus. Bei einem Erfolg wird das Ziel vorübergehend durch Ranken mächtiger Magie Festgesetzt.
 
-###### VOLLEY OF ARROWS
+###### PFEILHAGEL
 
-- _Trigger:_ A battle begins and this NPC is involved.
-- _Effect:_ Activate a countdown (Loop 3). It ticks down when a PC misses an attack. When it triggers, this NPC releases a volley of arrows at a target of the PCs' choice, dealing **2d8+3** physical damage.
+- _Auslöser:_ Eine Schlacht beginnt und dieser NSC ist beteiligt.
+- _Effekt:_ Aktiviere einen Countdown (Schleife 3). Er zählt jedes Mal herunter, wenn ein SC einen Angriff verfehlt. Wenn er ausgelöst wird, lässt dieser NSC einen Pfeilhagel auf ein Ziel der Wahl der SC niedergehen, der **2W8+3** physischen Schaden verursacht.
 
-###### MENTOR
+###### MENTOR*IN
 
-- _Choice:_ When the battle begins, choose a protégé PC.
-- _Trigger:_ Your protégé is within Close range and fails an attack roll.
-- _Effect:_ Move into Melee range with the PC and give them advice or guidance. The next attack roll they make has advantage.
+- _Wahl:_ Wenn die Schlacht beginnt, wähle einen Schützling-SC.
+- _Auslöser:_ Dein Schützling befindet sich innerhalb kurzer Distanz und verpatzt einen Angriffswurf.
+- _Effekt:_ Bewege dich in unmittelbare Distanz zum SC und gib ihm Ratschläge oder Hinweise. Der nächste Angriffswurf, den er ausführt, hat Vorteil.
 
-###### REGROUP
+###### NEU GRUPPIEREN
 
-- _Choice:_ When a battle begins, choose a point within Far range.
-- _Trigger:_ All PCs have marked all of their Armor Slots.
-- _Effect:_ Teleport all PCs and this NPC to the chosen spot and clear an Armor Slot on each target.
+- _Wahl:_ Wenn eine Schlacht beginnt, wähle einen Punkt innerhalb weiter Distanz.
+- _Auslöser:_ Alle SC haben alle ihre Rüstungsfelder markiert.
+- _Effekt:_ Teleportiere alle SC und diesen NSC an den gewählten Ort und löscht bei jedem Ziel ein Rüstungsfeld.
 
-###### INTO THE NIGHT
+###### IN DIE NACHT
 
-- _Trigger:_ The PCs start a long rest with this NPC.
-- _Effect:_ Roll 1d4. On a 2 or less, this NPC steals 1 handful of gold from the party while they are sleeping, then disappears into the night.
+- _Auslöser:_ Die SC beginnen eine lange Rast mit diesem NSC.
+- _Effekt:_ Würfle 1W4. Bei einer 2 oder weniger stiehlt dieser NSC der Gruppe 1 Handvoll Gold, während sie schlafen, und verschwindet dann in der Nacht.
 
-#### OPTIONAL GM MECHANICS
+#### OPTIONALE SL-MECHANIKEN
 
-###### FATE ROLLS
+###### SCHICKSALSWÜRFE
 
-When the GM wants to leave an outcome entirely up to chance, they call for a fate roll. The GM establishes what's at stake and how the roll will be interpreted. Then a player rolls one of their Duality Dice and interprets the result.
+Wenn die SL einen Ausgang vollständig dem Zufall überlassen möchte, verlangt sie einen Schicksalswurf. Die SL legt fest, was auf dem Spiel steht und wie der Wurf interpretiert wird. Dann würfelt eine spielende Person mit einem ihrer Dualwürfel und interpretiert das Ergebnis.
 
-> _Examples:_
+> _Beispiele:_
 >
-> _"Roll your Fear Die. On a 4 or lower, the fire spreads beyond this house."_
+> _„Würfelt euren Furchtwürfel. Bei einer 4 oder niedriger breitet sich das Feuer über dieses Haus hinaus aus.“_
 >
-> _"I think it's really up to chance whether reinforcements will make it to you in time. Go ahead and roll your Fear Die that'll determine the starting size of the countdown. When that triggers, reinforcements will arrive in your Far range."_
+> _„Ich denke, es ist reine Glückssache, ob Verstärkung rechtzeitig zu euch durchkommt. Würfelt euren Furchtwürfel – er bestimmt den Startwert des Countdowns. Wenn er ausgelöst wird, trifft die Verstärkung in weiter Distanz ein.“_
 >
-> _"Go ahead and roll your Hope Die to see how big the crowd at the inn is tonight. The higher the roll, the bigger the crowd."_
+> _„Würfelt euren Hoffnungswürfel, um zu sehen, wie groß die Menschenmenge heute Abend in der Taverne ist. Je höher der Wurf, desto größer die Menschenmenge.“_
 >
-> _"Make a roll using your Hope Die to determine the number of Stamina Potions the shop has in stock."_
+> _„Macht einen Wurf mit eurem Hoffnungswürfel, um die Anzahl der Ausdauertränke zu bestimmen, die der Laden auf Lager hat.“_
 
-###### FALLING AND COLLISION DAMAGE
+###### FALL- UND KOLLISIONSCHADEN
 
-If a character falls to the ground, you can use the following as a guide to determine the damage they take:
+Wenn ein Charakter zu Boden fällt, könnt ihr die folgende Richtlinie verwenden, um den Schaden zu bestimmen, den er erleidet:
 
-- A fall from Very Close range deals 1d10+3 physical damage.
-- A fall from Close range deals 1d20+5 physical damage.
-- A fall from Far or Very Far range deals 1d100+15 physical damage, or death at the GM's discretion.
+- Ein Sturz aus sehr kurzer Distanz verursacht 1W10+3 physischen Schaden.
+- Ein Sturz aus kurzer Distanz verursacht 1W20+5 physischen Schaden.
+- Ein Sturz aus weiter oder sehr weiter Distanz verursacht 1W100+15 physischen Schaden oder den Tod nach Ermessen der SL.
 
-If a character collides with an object or another character at a dangerous speed, they take 1d20+5 direct physical damage.
+Wenn ein Charakter mit gefährlicher Geschwindigkeit mit einem Objekt oder einem anderen Charakter kollidiert, erleidet er 1W20+5 direkten physischen Schaden.
 
-###### MOVING AND FIGHTING UNDERWATER
+###### UNTER WASSER BEWEGEN UND KÄMPFEN
 
-By default, attack rolls made while the attacker is underwater have disadvantage.
+Standardmäßig haben Angriffswürfe, die ausgeführt werden, während die angreifende Person unter Wasser ist, Nachteil.
 
-For creatures that can't breathe underwater, use a standard countdown (3) to track how long they can hold their breath. Advance the countdown whenever the PC takes an action. In addition if they fail a roll or roll with Fear while underwater, you can spend your GM move to advance it an additional time—or twice, if they rolled a failure with Fear.
+Für Kreaturen, die unter Wasser nicht atmen können, verwendet einen Standardcountdown (3), um zu verfolgen, wie lange sie die Luft anhalten können. Zählt den Countdown herunter, wann immer der SC eine Aktion ausführt. Scheitert der SC zusätzlich bei einem Wurf oder würfelt er unter Wasser mit Furcht, könnt ihr euren SL-Zug verwenden, um ihn ein weiteres Mal herunterzuzählen – oder zweimal, wenn er einen Misserfolg mit Furcht gewürfelt hat.
 
-Once the countdown ends, the underwater PC must mark a Stress whenever they take an action.
+Sobald der Countdown endet, muss der SC unter Wasser 1 Stress markieren, wann immer er eine Aktion ausführt.
 
-###### CONFLICT BETWEEN PCS
+###### KONFLIKTE ZWISCHEN SC
 
-Sometimes a player might want their character to act against another PC in the scene. Before jumping to rolling dice, discuss the situation with both players to decide how to resolve the conflict. A roll might not be necessary to reach an outcome—but if rolling will be fun for everyone involved, come to a consensus on the terms of the roll, then facilitate the scene according to the results.
+Manchmal möchte eine spielende Person, dass ihr Charakter in der Szene gegen einen anderen SC handelt. Bevor ihr würfelt, besprecht die Situation mit beiden Spielenden, um zu entscheiden, wie der Konflikt aufgelöst wird. Ein Wurf ist möglicherweise nicht nötig, um zu einem Ergebnis zu gelangen – aber wenn Würfeln allen Beteiligten Spaß macht, einigt euch auf die Bedingungen des Wurfs und leitet die Szene dann entsprechend den Ergebnissen.
 
-On an attack roll against a PC, the attacker rolls against the defender's Evasion, just like an adversary. On any other kind of action roll, the instigator makes an action roll and the target makes a reaction roll. To succeed, the instigator must beat a Difficulty equal to the total value of the reaction roll.
+Bei einem Angriffswurf gegen einen SC würfelt die angreifende Person gegen das Ausweichen des Verteidigers, genau wie ein gegnerischer Charakter. Bei jeder anderen Art von Aktionswurf führt die auslösende Person einen Aktionswurf aus und das Ziel einen Reaktionswurf. Um zu gelingen, muss die auslösende Person einen Schwierigkeitsgrad in Höhe des Gesamtwerts des Reaktionswurfs übertreffen.
 
-### ADVERSARIES AND ENVIRONMENTS
+### GEGNER*INNEN UND SCHAUPLÄTZE
 
-#### USING ADVERSARIES
+#### GEGNER*INNEN VERWENDEN
 
-##### ADVERSARY STAT BLOCKS
+##### WERTEKÄSTEN VON GEGNER*INNEN
 
-All the information required to run an adversary is contained in their stat block. An adversary's stat block includes their:
+Alle Informationen, die zum Leiten eines gegnerischen Charakters erforderlich sind, sind in seinem Wertekasten enthalten. Der Wertekasten eines gegnerischen Charakters enthält:
 
 ###### NAME
 
-Each stat block has a unique **name.** Abilities that affect adversaries with a certain name include all adversaries who use that stat block, regardless of their in-story name.
+Jeder Wertekasten hat einen einzigartigen **Namen.** Fähigkeiten, die sich auf gegnerische Charaktere mit einem bestimmten Namen auswirken, betreffen alle gegnerischen Charaktere, die diesen Wertekasten verwenden, unabhängig von ihrem Namen in der Geschichte.
 
-###### TIER
+###### RANG
 
-Each adversary is designed to oppose PCs of a certain **tier.** If you confront the party with an adversary from another tier, adjust their stats.
+Jeder gegnerische Charakter ist dafür entworfen, sich SC eines bestimmten **Ranges** entgegenzustellen. Wenn ihr die Gruppe mit einem gegnerischen Charakter aus einem anderen Rang konfrontiert, passt seine Werte an.
 
-###### TYPE
+###### TYP
 
-The adversary's type appears alongside their tier. An adversary's **type** represents the role they play in a conflict. The adversary types are:
+Der Typ des gegnerischen Charakters wird neben seinem Rang angegeben. Der **Typ** eines gegnerischen Charakters steht für die Rolle, die er in einem Konflikt spielt. Die gegnerischen Typen sind:
 
-- **Bruisers:** tough; deliver powerful attacks.
-- **Hordes:** groups of identical creatures acting together as a single unit.
-- **Leaders:** command and summon other adversaries.
-- **Minions:** easily dispatched but dangerous in numbers.
-- **Ranged:** fragile in close encounters but deal high damage at range.
-- **Skulks:** maneuver and exploit opportunities to ambush opponents.
-- **Socials:** present challenges around conversation instead of combat.
-- **Solos:** present a formidable challenge to a whole party, with or without support.
-- **Standards:** representative of their fictional group.
-- **Supports:** enhance their allies and disrupt their opponents.
+- **Schwergewichte:** zäh; teilen mächtige Angriffe aus.
+- **Horden:** Gruppen identischer Kreaturen, die als eine Einheit agieren.
+- **Anführer*innen:** befehligen andere gegnerische Charaktere und rufen sie herbei.
+- **Lakaien:** leicht zu erledigen, aber in der Überzahl gefährlich.
+- **Fernkampf-Gegner*innen:** im Nahkampf verletzlich, fügen aus der Distanz aber großen Schaden zu.
+- **Leichtfüße:** manövrieren und nutzen Gelegenheiten, um Gegner in einen Hinterhalt zu locken.
+- **Soziale Gegner*innen:** stellen Herausforderungen rund um Gespräche statt um Kampf dar.
+- **Solo-Gegner*innen:** stellen eine gewaltige Herausforderung für eine ganze Gruppe dar, mit oder ohne Unterstützung.
+- **Standard-Gegner*innen:** repräsentieren ihre fiktive Gruppe.
+- **Unterstützungs-Gegner*innen:** stärken ihre Verbündeten und stören ihre Gegner.
 
-###### DESCRIPTION
+###### BESCHREIBUNG
 
-A summary of the adversary's appearance and demeanor.
+Eine Zusammenfassung des Erscheinungsbilds und des Auftretens des gegnerischen Charakters.
 
-###### MOTIVES & TACTICS
+###### ZIELE & TAKTIKEN
 
-Suggusted impulses, actions and goals for the adversary.
+Vorgeschlagene Impulse, Aktionen und Ziele für den gegnerischen Charakter.
 
-###### DIFFICULTY
+###### SCHWIERIGKEITSGRAD
 
-The Difficulty of any roll made against the adversary, unless otherwise noted.
+Der Schwierigkeitsgrad jedes Wurfs gegen den gegnerischen Charakter, sofern nicht anders angegeben.
 
-###### DAMAGE THRESHOLDS, HIT POINTS, AND STRESS
+###### SCHADENSSCHWELLEN, TREFFERPUNKTE UND STRESS
 
-These systems function the same way they do for PCs. The
+Diese Systeme funktionieren genauso wie bei SC. Die Zahlen, die nach „Schwellen“ aufgeführt sind, sind die Mittlere und die Schwere Schwelle des gegnerischen Charakters.
 
-numbers listed after "Threshold" are the adversary's Major and Severe Thresholds.
+###### ANGRIFFSMODIFIKATOR
 
-###### ATTACK MODIFIER
+Wenn ihr mit dem gegnerischen Charakter angreift, wendet diesen Bonus oder Malus auf euren Angriffswurf an.
 
-When you attack with the adversary, apply this bonus or penalty to your attack roll.
+###### STANDARDANGRIFF
 
-###### STANDARD ATTACK
+Eine Beschreibung der primären Art des gegnerischen Charakters, den SC Schaden zuzufügen. Sie enthält den **Namen** des Angriffs, seine effektive **Distanz** und den **Schaden**, den er bei einem Erfolg zufügt. Den **Standardangriff** eines gegnerischen Charakters einzusetzen, ist ein SL-Zug.
 
-A description of the adversary's primary mode of inflicting harm on the PCs. It includes the attack's **name,** its effective **range,** and the **damage** it deals on a success. Using an adversary's **standard attack** is a GM move.
+###### ERFAHRUNG (OPTIONAL)
 
-###### EXPERIENCE (OPTIONAL)
+Die SL kann 1 Furcht ausgeben, um eine passende Erfahrung eines gegnerischen Charakters hinzuzufügen und so seinen Angriffswurf zu erhöhen oder den Schwierigkeitsgrad eines Wurfs gegen ihn zu steigern.
 
-The GM can spend a Fear to add an adversary's relevant Experience to raise their attack roll or increase the Difficulty of a roll made against them.
+**BEISPIEL-ERFAHRUNGEN:**
 
-**EXAMPLE EXPERIENCES:**
-
-| Acrobatics  | Hunt from Above   | Navigation     |
+| Akrobatik  | Jagd von oben   | Navigation     |
 | ----------- | ----------------- | -------------- |
-| Ambusher    | Intimidation      | Nobility       |
-| Bartering   | Intrusion         | Quick Reflexes |
-| Blademaster | Keen Senses       | Socialite      |
-| Bodyguard   | Magical Knowledge | Stealth        |
-| Commander   | Nature's Friend   | Tracker        |
+| Hinterhalt    | Einschüchterung      | Adelsstand       |
+| Feilschen   | Eindringen         | Schnelle Reflexe |
+| Schwertkunst | Scharfe Sinne       | Gesellschaftsmensch      |
+| Leibwächter   | Magisches Wissen | Heimlichkeit        |
+| Kommandant   | Freund*in der Natur   | Fährtensucher        |
 
-###### FEATURE(S)
+###### FÄHIGKEITEN
 
-There are three kinds of adversary features: **actions, reactions,** and **passives.** Note: each adversaries stress is tracked individually. If a feature requires the GM to spend Stress to activate it, the Stress must come from the adversary whose feature is being activate. If a feature has a Fear requirement, it must be spent in addition to any Fear already spent—for instance, to interrupt the PCs and put the spotlight on the adversary.
+Es gibt drei Arten von Fähigkeiten gegnerischer Charaktere: **Aktionen, Reaktionen** und **Passiv-Fähigkeiten.** Hinweis: Der Stress jedes gegnerischen Charakters wird einzeln verfolgt. Verlangt eine Fähigkeit, dass die SL Stress ausgibt, um sie zu aktivieren, muss der Stress von dem gegnerischen Charakter kommen, dessen Fähigkeit aktiviert wird. Hat eine Fähigkeit eine Furcht-Anforderung, muss diese zusätzlich zu jeder bereits ausgegebenen Furcht ausgegeben werden – etwa um die Spielenden zu unterbrechen und den Fokus auf den gegnerischen Charakter zu richten.
 
-- **Actions:** a special attack or other unique action that the adversary can perform when the spotlight is on them.
-- **Reactions:** special effects that take effect when their trigger occurs, regardless of whether the spotlight is on the adversary.
-- **Passives:** special abilities that remain in effect by default and require no resources or triggers to activate.
+- **Aktionen:** ein besonderer Angriff oder eine andere einzigartige Aktion, die der gegnerische Charakter ausführen kann, wenn er im Fokus steht.
+- **Reaktionen:** besondere Effekte, die wirksam werden, wenn ihr Auslöser eintritt, unabhängig davon, ob der gegnerische Charakter im Fokus steht.
+- **Passiv-Fähigkeiten:** besondere Fähigkeiten, die standardmäßig wirksam bleiben und keine Ressourcen oder Auslöser zur Aktivierung benötigen.
 
-###### FEAR FEATURE(S)
+###### FURCHTFÄHIGKEITEN
 
-High-impact effects that cost a Fear to activate.
+Hochwirkungsvolle Effekte, deren Aktivierung 1 Furcht kostet.
 
-**EXAMPLE ADVERSARY FEATURES:**
+**BEISPIEL-FÄHIGKEITEN VON GEGNER*INNEN:**
 
-###### ACTIONS
+###### AKTIONEN
 
-**Haymaker - Action:** Make an attack against a target within Very Close range. On a success, deal X direct physical damage.
+**K.O.-Hieb – Aktion:** Führe einen Angriff gegen ein Ziel innerhalb sehr kurzer Distanz aus. Bei einem Erfolg füge X direkten physischen Schaden zu.
 
-**Shredding Strike - Action:** Make an attack against a target within Very Close range. On a success, deal X physical damage and the target must mark an Armor Slot without gaining its benefit (they can still use armor to reduce the damage).
+**Zerfetzender Schlag – Aktion:** Führe einen Angriff gegen ein Ziel innerhalb sehr kurzer Distanz aus. Bei einem Erfolg füge X physischen Schaden zu und das Ziel muss ein Rüstungsfeld markieren, ohne dessen Vorteil zu erhalten (es kann Rüstung weiterhin verwenden, um den Schaden zu reduzieren).
 
-**More Where That Came From - Action:** Summon three Jagged Knife Lackeys, who appear at Far range.
+**Wo die herkommen, sind noch mehr – Aktion:** Rufe drei Blitzdolch-Lakaien herbei, die in weiter Distanz auftauchen.
 
-###### REACTIONS
+###### REAKTIONEN
 
-**Heavy Hitter - Reaction:** When this adversary deals damage with a standard attack, you can spend a Fear to gain a +X bonus to the damage roll.
+**Schwergewicht – Reaktion:** Wenn dieser gegnerische Charakter mit einem Standardangriff Schaden zufügt, kannst du 1 Furcht ausgeben, um einen Bonus von +X auf den Schadenswurf zu erhalten.
 
-**Team-Up - Reaction:** When another adversary within Very Close range of this adversary deals X damage to a creature, you can mark a Stress to make a standard attack against that same creature. On a success, combine the damage.
+**Teamwork – Reaktion:** Wenn ein anderer gegnerischer Charakter innerhalb sehr kurzer Distanz dieses gegnerischen Charakters einer Kreatur X Schaden zufügt, kannst du 1 Stress markieren, um einen Standardangriff gegen dieselbe Kreatur auszuführen. Bei einem Erfolg kombiniert ihr den Schaden.
 
-**Momentum - Reaction:** When this adversary makes a successful attack against a PC, you gain a Fear.
+**Schwung – Reaktion:** Wenn dieser gegnerische Charakter einen erfolgreichen Angriff gegen einen SC ausführt, erhaltet ihr 1 Furcht.
 
-##### PASSIVES
+##### PASSIV-FÄHIGKEITEN
 
-**Horde (X) - Passive:** When the Horde has marked half or more of their HP, their standard attack deals X damage instead.
+**Horde (X) – Passiv:** Wenn die Horde die Hälfte oder mehr ihrer TP markiert hat, verursacht ihr Standardangriff stattdessen X Schaden.
 
-**Minion (X) - Passive:** This adversary is defeated when they take any damage. For every X damage a PC deals to this adversary, defeat an additional Minion within range the attack would succeed against.
+**Lakai (X) – Passiv:** Dieser gegnerische Charakter ist besiegt, wenn er beliebigen Schaden erleidet. Für je X Schaden, den ein SC diesem gegnerischen Charakter zufügt, besiegt ihr einen zusätzlichen Lakaien innerhalb der Distanz, gegen den der Angriff erfolgreich gewesen wäre.
 
-**Relentless (X) - Passive:** This adversary can be spotlighted up to X times per GM turn. Spend Fear as usual to spotlight them.
+**Unermüdlich (X) – Passiv:** Dieser gegnerische Charakter kann bis zu X Mal pro Spielleitungsrunde in den Fokus gerückt werden. Gebt wie üblich Furcht aus, um ihn in den Fokus zu rücken.
 
-**Slow - Passive:** When you spotlight this adversary and they don't have a token on their stat block, they can't act yet. Place a token on their stat block and describe what they're preparing to do. When you spotlight this adversary and they have a token on their stat block, clear the token and they can act.
+**Langsam – Passiv:** Wenn ihr diesen gegnerischen Charakter in den Fokus rückt und noch kein Marker auf seinem Wertekasten liegt, kann er noch nicht handeln. Legt einen Marker auf seinen Wertekasten und beschreibt, worauf er sich vorbereitet. Wenn ihr diesen gegnerischen Charakter in den Fokus rückt und ein Marker auf seinem Wertekasten liegt, entfernt den Marker und lasst ihn handeln.
 
-**Arcane Form - Passive:** This adversary is resistant to magic damage.
+**Arkane Form – Passiv:** Dieser gegnerische Charakter ist gegen magischen Schaden resistent.
 
-**Armored Carapace - Passive:** When this adversary takes physical damage, reduce it by X.
+**Gepanzerter Panzer – Passiv:** Wenn dieser gegnerische Charakter physischen Schaden erleidet, reduziert ihn um X.
 
-###### FEAR FEATURES
+###### FURCHTFÄHIGKEITEN
 
-**Explosion - Action:** Spend a Fear to erupt in a fiery explosion. Make an attack against all targets within Close range. Targets the adversary succeeds against take 1d8 magic damage and are knocked back to Far range.
+**Explosion – Aktion:** Gebt 1 Furcht aus, um in einer feurigen Explosion zu explodieren. Führt einen Angriff gegen alle Ziele innerhalb kurzer Distanz aus. Ziele, gegen die der gegnerische Charakter Erfolg hat, erleiden 1W8 magischen Schaden und werden bis in weite Distanz zurückgeschleudert.
 
-#### BUILDING BALANCED ENCOUNTERS
+#### AUSGEWOGENE BEGEGNUNGEN ERSCHAFFEN
 
-When planning a battle, start with **[(3 x the number of PCs in combat) + 2] Battle Points** and make the following adjustments:
+Wenn ihr eine Schlacht plant, beginnt mit **[(3 x die Anzahl der SC im Kampf) + 2] Kampfpunkten** und nehmt die folgenden Anpassungen vor:
 
-- **-1** for an easier or shorter fight
-- **-2** if you're using 2 or more Solo adversaries
-- **-2** if you add +1d4 (or a static +2) to all adversaries' damage rolls
-- **+1** if you choose an adversary from a lower tier
-- **+1** if you don't include any Bruisers, Hordes, Leaders, or Solos
-- **+2** for a harder or longer fight
+- **–1** für einen leichteren oder kürzeren Kampf
+- **–2**, wenn ihr 2 oder mehr Solo-Gegner*innen verwendet
+- **–2**, wenn ihr allen gegnerischen Schadenswürfen +1W4 (oder statisch +2) hinzufügt
+- **+1**, wenn ihr einen gegnerischen Charakter aus einem niedrigeren Rang wählt
+- **+1**, wenn ihr keine Schwergewichte, Horden, Anführer*innen oder Solo-Gegner*innen einbezieht
+- **+2** für einen härteren oder längeren Kampf
 
-Then spend your Battle Points to add an adversary to the encounter:
+Dann gebt eure Kampfpunkte aus, um einen gegnerischen Charakter zur Begegnung hinzuzufügen:
 
-- **Spend 1 point** for each group of Minions equal to the size of the party.
-- **Spend 1 point** for each Social or Support adversary.
-- **Spend 2 points** for each Horde, Ranged, Skulk, or Standard adversary.
-- **Spend 3 points** for each Leader adversary.
-- **Spend 4 points** for each Bruiser adversary.
-- **Spend 5 points** for each Solo adversary.
+- **Gebt 1 Punkt aus** für jede Gruppe von Lakaien, die so groß ist wie die Gruppe.
+- **Gebt 1 Punkt aus** für jeden Sozialen oder Unterstützungs-Gegner.
+- **Gebt 2 Punkte aus** für jede Horde, jeden Fernkampf-, Leichtfuß- oder Standard-Gegner.
+- **Gebt 3 Punkte aus** für jeden Anführer*innen-Gegner.
+- **Gebt 4 Punkte aus** für jeden Schwergewichts-Gegner.
+- **Gebt 5 Punkte aus** für jeden Solo-Gegner.
 
-###### DEFEATED ADVERSARIES
+###### BESIEGTE GEGNER*INNEN
 
-When an adversary marks their last Hit Point, they are defeated: incapacitated, tied up, routed, killed, or anything else the table decides makes sense.
+Wenn ein gegnerischer Charakter seinen letzten Trefferpunkt markiert, ist er besiegt: kampfunfähig, gefesselt, auf der Flucht, getötet oder irgendetwas anderes, das die Spielrunde für sinnvoll hält.
 
-**ADVERSARY STAT BLOCK BENCHMARKS**
+**RICHTWERTE FÜR WERTEKÄSTEN VON GEGNER*INNEN**
 
-| Adversary Statistic | Tier 1            | Tier 2             | Tier 3             | Tier 4             |
+| Wert des gegnerischen Charakters | Rang 1            | Rang 2             | Rang 3             | Rang 4             |
 | ------------------- | ----------------- | ------------------ | ------------------ | ------------------ |
-| Attack Modifier     | +1                | +2                 | +3                 | +4                 |
-| Damage Dice         | 1d6+2 to 1d12+4   | 2d6+3 to 2d12+4    | 3d8+3 to 3d12+5    | 4d8+10 to 4d12+15  |
-| Difficulty          | 11                | 14                 | 17                 | 20                 |
-| Damage Thresholds   | Major 7/Severe 12 | Major 10/Severe 20 | Major 20/Severe 32 | Major 25/Severe 45 |
+| Angriffsmodifikator     | +1                | +2                 | +3                 | +4                 |
+| Schadenswürfel         | 1W6+2 bis 1W12+4   | 2W6+3 bis 2W12+4    | 3W8+3 bis 3W12+5    | 4W8+10 bis 4W12+15  |
+| Schwierigkeitsgrad          | 11                | 14                 | 17                 | 20                 |
+| Schadensschwellen   | Mittel 7/Schwer 12 | Mittel 10/Schwer 20 | Mittel 20/Schwer 32 | Mittel 25/Schwer 45 |
 
-#### ADVERSARIES BY TIER
+#### GEGNER*INNEN NACH RANG
 
-This section contains the following stat blocks:
+Dieser Abschnitt enthält die folgenden Wertekästen:
 
-###### TIER 1 (LEVEL 1)
+###### RANG 1 (STUFE 1)
 
-- [Acid Burrower](adversaries/Acid%20Burrower.md)
-- [Bear](adversaries/Bear.md)
-- [Cave Ogre](adversaries/Cave%20Ogre.md)
-- [Construct](adversaries/Construct.md)
-- [Courtier](adversaries/Courtier.md)
-- [Deeproot Defender](adversaries/Deeproot%20Defender.md)
-- [Dire Wolf](adversaries/Dire%20Wolf.md)
-- [Giant Mosquitoes](adversaries/Giant%20Mosquitoes.md)
-- [Giant Rat](adversaries/Giant%20Rat.md)
-- [Giant Scorpion](adversaries/Giant%20Scorpion.md)
-- [Glass Snake](adversaries/Glass%20Snake.md)
-- [Harrier](adversaries/Harrier.md)
-- [Archer Guard](adversaries/Archer%20Guard.md)
-- [Bladed Guard](adversaries/Bladed%20Guard.md)
-- [Head Guard](adversaries/Head%20Guard.md)
-- [Jagged Knife Bandit](adversaries/Jagged%20Knife%20Bandit.md)
-- [Jagged Knife Hexer](adversaries/Jagged%20Knife%20Hexer.md)
-- [Jagged Knife Kneebreaker](adversaries/Jagged%20Knife%20Kneebreaker.md)
-- [Jagged Knife Lackey](adversaries/Jagged%20Knife%20Lackey.md)
-- [Jagged Knife Lieutenant](adversaries/Jagged%20Knife%20Lieutenant.md)
-- [Jagged Knife Shadow](adversaries/Jagged%20Knife%20Shadow.md)
-- [Jagged Knife Sniper](adversaries/Jagged%20Knife%20Sniper.md)
-- [Merchant](adversaries/Merchant.md)
-- [Minor Chaos Elemental](adversaries/Minor%20Chaos%20Elemental.md)
-- [Minor Fire Elemental](adversaries/Minor%20Fire%20Elemental.md)
-- [Minor Demon](adversaries/Minor%20Demon.md)
-- [Minor Treant](adversaries/Minor%20Treant.md)
-- [Green Ooze](adversaries/Green%20Ooze.md) • [Tiny Green Ooze](adversaries/Tiny%20Green%20Ooze.md)
-- [Red Ooze](adversaries/Red%20Ooze.md)
-- [Tiny Red Ooze](adversaries/Tiny%20Red%20Ooze.md)
-- [Petty Noble](adversaries/Petty%20Noble.md)
-- [Pirate Captain](adversaries/Pirate%20Captain.md)
-- [Pirate Raiders](adversaries/Pirate%20Raiders.md)
-- [Pirate Tough](adversaries/Pirate%20Tough.md)
-- [Sellsword](adversaries/Sellsword.md)
-- [Skeleton Archer](adversaries/Skeleton%20Archer.md)
-- [Skeleton Dredge](adversaries/Skeleton%20Dredge.md)
-- [Skeleton Knight](adversaries/Skeleton%20Knight.md)
-- [Skeleton Warrior](adversaries/Skeleton%20Warrior.md)
-- [Spellblade](adversaries/Spellblade.md)
-- [Swarm of Rats](adversaries/Swarm%20of%20Rats.md)
-- [Sylvan Soldier](adversaries/Sylvan%20Soldier.md)
-- [Tangle Bramble Swarm](adversaries/Tangle%20Bramble%20Swarm.md)
-- [Tangle Bramble](adversaries/Tangle%20Bramble.md)
-- [Weaponmaster](adversaries/Weaponmaster.md)
-- [Young Dryad](adversaries/Young%20Dryad.md)
-- [Brawny Zombie](adversaries/Brawny%20Zombie.md)
-- [Patchwork Zombie Hulk](adversaries/Patchwork%20Zombie%20Hulk.md)
-- [Rotted Zombie](adversaries/Rotted%20Zombie.md)
-- [Shambling Zombie](adversaries/Shambling%20Zombie.md)
-- [Zombie Pack](adversaries/Zombie%20Pack.md)
+- [Säurewühler](gegner/S%C3%A4urew%C3%BChler.md)
+- [Bär](gegner/B%C3%A4r.md)
+- [Höhlenoger](gegner/H%C3%B6hlenoger.md)
+- [Konstrukt](gegner/Konstrukt.md)
+- [Höfling](gegner/H%C3%B6fling.md)
+- [Wehrwurz](gegner/Wehrwurz.md)
+- [Schattenwolf](gegner/Schattenwolf.md)
+- [Riesenmoskitos](gegner/Riesenmoskitos.md)
+- [Riesenratte](gegner/Riesenratte.md)
+- [Riesenskorpion](gegner/Riesenskorpion.md)
+- [Glasschlange](gegner/Glasschlange.md)
+- [Plänkler](gegner/Pl%C3%A4nkler.md)
+- [Wache mit Bogen](gegner/Wache%20mit%20Bogen.md)
+- [Wache mit Schwert](gegner/Wache%20mit%20Schwert.md)
+- [Oberwache](gegner/Oberwache.md)
+- [Blitzdolch-Banditin](gegner/Blitzdolch-Banditin.md)
+- [Blitzdolch-Hexer](gegner/Blitzdolch-Hexer.md)
+- [Blitzdolch-Knochenbrecherin](gegner/Blitzdolch-Knochenbrecherin.md)
+- [Blitzdolch-Lakai](gegner/Blitzdolch-Lakai.md)
+- [Blitzdolch-Leutnant](gegner/Blitzdolch-Leutnant.md)
+- [Blitzdolch-Schatten](gegner/Blitzdolch-Schatten.md)
+- [Blitzdolch-Heckenschütze](gegner/Blitzdolch-Heckensch%C3%BCtze.md)
+- [Händlerin](gegner/H%C3%A4ndlerin.md)
+- [Kleiner Chaos-Elementar](gegner/Kleiner%20Chaos-Elementar.md)
+- [Kleiner Feuer-Elementar](gegner/Kleiner%20Feuer-Elementar.md)
+- [Kleiner Dämon](gegner/Kleiner%20D%C3%A4mon.md)
+- [Kleiner Baumhirte](gegner/Kleiner%20Baumhirte.md)
+- [Grüner Schleim](gegner/Gr%C3%BCner%20Schleim.md) • [Winziger Grüner Schleim](gegner/Winziger%20Gr%C3%BCner%20Schleim.md)
+- [Roter Schleim](gegner/Roter%20Schleim.md)
+- [Winziger Roter Schleim](gegner/Winziger%20Roter%20Schleim.md)
+- [Unbedeutender Adliger](gegner/Unbedeutender%20Adliger.md)
+- [Piratenkapitänin](gegner/Piratenkapit%C3%A4nin.md)
+- [Piratenmeute](gegner/Piratenmeute.md)
+- [Prügelpirat](gegner/Pr%C3%BCgelpirat.md)
+- [Mietschwert](gegner/Mietschwert.md)
+- [Skelettbogenschütze](gegner/Skelettbogensch%C3%BCtze.md)
+- [Skelettoid](gegner/Skelettoid.md)
+- [Skelettritter](gegner/Skelettritter.md)
+- [Skelettkrieger](gegner/Skelettkrieger.md)
+- [Arkane Söldnerin](gegner/Arkane%20S%C3%B6ldnerin.md)
+- [Rattenrudel](gegner/Rattenrudel.md)
+- [Waldsoldat](gegner/Waldsoldat.md)
+- [Dorngestrüpp-Schwarm](gegner/Dorngestr%C3%BCpp-Schwarm.md)
+- [Dorngestrüpp](gegner/Dorngestr%C3%BCpp.md)
+- [Waffenmeisterin](gegner/Waffenmeisterin.md)
+- [Junge Dryade](gegner/Junge%20Dryade.md)
+- [Zombiehüne](gegner/Zombieh%C3%BCne.md)
+- [Zusammengeflickter Zombiekoloss](gegner/Zusammengeflickter%20Zombiekoloss.md)
+- [Verrotteter Zombie](gegner/Verrotteter%20Zombie.md)
+- [Schlurfender Zombie](gegner/Schlurfender%20Zombie.md)
+- [Zombierudel](gegner/Zombierudel.md)
 
-###### TIER 2 (LEVELS 2-4)
+###### RANG 2 (STUFEN 2–4)
 
-- [Archer Squadron](adversaries/Archer%20Squadron.md)
-- [Apprentice Assassin](adversaries/Apprentice%20Assassin.md)
-- [Assassin Poisoner](adversaries/Assassin%20Poisoner.md)
-- [Master Assassin](adversaries/Master%20Assassin.md)
-- [Battle Box](adversaries/Battle%20Box.md)
-- [Chaos Skull](adversaries/Chaos%20Skull.md)
-- [Conscript](adversaries/Conscript.md)
-- [Courtesan](adversaries/Courtesan.md)
-- [Cult Adept](adversaries/Cult%20Adept.md)
-- [Cult Fang](adversaries/Cult%20Fang.md)
-- [Cult Initiate](adversaries/Cult%20Initiate.md)
-- [Demonic Hound Pack](adversaries/Demonic%20Hound%20Pack.md)
-- [Electric Eels](adversaries/Electric%20Eels.md)
-- [Elite Soldier](adversaries/Elite%20Soldier.md)
-- [Failed Experiment](adversaries/Failed%20Experiment.md)
-- [Giant Beastmaster](adversaries/Giant%20Beastmaster.md) • [Giant Brawler](adversaries/Giant%20Brawler.md)
-- [Giant Recruit](adversaries/Giant%20Recruit.md)
-- [Giant Eagle](adversaries/Giant%20Eagle.md)
-- [Gorgon](adversaries/Gorgon.md)
-- [Juvenile Flickerfly](adversaries/Juvenile%20Flickerfly.md)
-- [Knight of the Realm](adversaries/Knight%20of%20the%20Realm.md)
-- [Masked Thief](adversaries/Masked%20Thief.md)
-- [Merchant Baron](adversaries/Merchant%20Baron.md)
-- [Minotaur Wrecker](adversaries/Minotaur%20Wrecker.md)
-- [Mortal Hunter](adversaries/Mortal%20Hunter.md)
-- [Royal Advisor](adversaries/Royal%20Advisor.md)
-- [Secret-Keeper](adversaries/Secret-Keeper.md)
-- [Shark](adversaries/Shark.md)
-- [Siren](adversaries/Siren.md)
-- [Spectral Archer](adversaries/Spectral%20Archer.md)
-- [Spectral Captain](adversaries/Spectral%20Captain.md)
-- [Spectral Guardian](adversaries/Spectral%20Guardian.md)
-- [Spy](adversaries/Spy.md)
-- [Stonewraith](adversaries/Stonewraith.md)
-- [War Wizard](adversaries/War%20Wizard.md)
+- [Bogenstaffel](gegner/Bogenstaffel.md)
+- [Assassinenlehrling](gegner/Assassinenlehrling.md)
+- [Giftmischender Assassine](gegner/Giftmischender%20Assassine.md)
+- [Meisterassassinin](gegner/Meisterassassinin.md)
+- [Kampfubus](gegner/Kampfubus.md)
+- [Chaosschädel](gegner/Chaossch%C3%A4del.md)
+- [Zwangsverpflichtete](gegner/Zwangsverpflichtete.md)
+- [Kurtisan](gegner/Kurtisan.md)
+- [Kult-Adeptin](gegner/Kult-Adeptin.md)
+- [Kult-Vollstrecker](gegner/Kult-Vollstrecker.md)
+- [Kult-Novizin](gegner/Kult-Novizin.md)
+- [Dämonenhunderudel](gegner/D%C3%A4monenhunderudel.md)
+- [Zitteraale](gegner/Zitteraale.md)
+- [Elitesoldat](gegner/Elitesoldat.md)
+- [Gescheitertes Experiment](gegner/Gescheitertes%20Experiment.md)
+- [Riesentierbändigerin](gegner/Riesentierb%C3%A4ndigerin.md) • [Riesenraufbold](gegner/Riesenraufbold.md)
+- [Riesenrekrutin](gegner/Riesenrekrutin.md)
+- [Riesenadler](gegner/Riesenadler.md)
+- [Gorgone](gegner/Gorgone.md)
+- [Junge Blitzlibelle](gegner/Junge%20Blitzlibelle.md)
+- [Ritterin des Königreichs](gegner/Ritterin%20des%20K%C3%B6nigreichs.md)
+- [Maskierter Dieb](gegner/Maskierter%20Dieb.md)
+- [Handelsbaronin](gegner/Handelsbaronin.md)
+- [Minotaurenkrieger](gegner/Minotaurenkrieger.md)
+- [Jägerin der Sterblichen](gegner/J%C3%A4gerin%20der%20Sterblichen.md)
+- [Königlicher Berater](gegner/K%C3%B6niglicher%20Berater.md)
+- [Geheimniswahrerin](gegner/Geheimniswahrerin.md)
+- [Hai](gegner/Hai.md)
+- [Sirene](gegner/Sirene.md)
+- [Geisterbogenschütze](gegner/Geisterbogensch%C3%BCtze.md)
+- [Geisterkommandantin](gegner/Geisterkommandantin.md)
+- [Geisterwache](gegner/Geisterwache.md)
+- [Spionin](gegner/Spionin.md)
+- [Steinlöwe](gegner/Steinl%C3%B6we.md)
+- [Kampfmagierin](gegner/Kampfmagierin.md)
 
-###### TIER 3 (LEVELS 5-7)
+###### RANG 3 (STUFEN 5–7)
 
-- [Adult Flickerfly](adversaries/Adult%20Flickerfly.md)
-- [Demon of Avarice](adversaries/Demon%20of%20Avarice.md)
-- [Demon of Despair](adversaries/Demon%20of%20Despair.md)
-- [Demon of Hubris](adversaries/Demon%20of%20Hubris.md)
-- [Demon of Jealousy](adversaries/Demon%20of%20Jealousy.md)
-- [Demon of Wrath](adversaries/Demon%20of%20Wrath.md)
-- [Dire Bat](adversaries/Dire%20Bat.md)
-- [Dryad](adversaries/Dryad.md)
-- [Elemental Spark](adversaries/Elemental%20Spark.md)
-- [Greater Earth Elemental](adversaries/Greater%20Earth%20Elemental.md)
-- [Greater Water Elemental](adversaries/Greater%20Water%20Elemental.md)
-- [Huge Green Ooze](adversaries/Huge%20Green%20Ooze.md)
-- [Hydra](adversaries/Hydra.md)
-- [Monarch](adversaries/Monarch.md)
-- [Stag Knight](adversaries/Stag%20Knight.md)
-- [Oak Treant](adversaries/Oak%20Treant.md)
-- [Treant Sapling](adversaries/Treant%20Sapling.md)
-- [Head Vampire](adversaries/Head%20Vampire.md)
-- [Vampire](adversaries/Vampire.md)
-- [Vault Guardian Gaoler](adversaries/Vault%20Guardian%20Gaoler.md)
-- [Vault Guardian Sentinel](adversaries/Vault%20Guardian%20Sentinel.md)
-- [Vault Guardian Turret](adversaries/Vault%20Guardian%20Turret.md)
-- [Young Ice Dragon](adversaries/Young%20Ice%20Dragon.md)
+- [Ausgewachsene Blitzlibelle](gegner/Ausgewachsene%20Blitzlibelle.md)
+- [Dämon der Habgier](gegner/D%C3%A4mon%20der%20Habgier.md)
+- [Dämon der Verzweiflung](gegner/D%C3%A4mon%20der%20Verzweiflung.md)
+- [Dämon des Hochmuts](gegner/D%C3%A4mon%20des%20Hochmuts.md)
+- [Dämon des Neids](gegner/D%C3%A4mon%20des%20Neids.md)
+- [Dämon des Zorns](gegner/D%C3%A4mon%20des%20Zorns.md)
+- [Schattenfledermaus](gegner/Schattenfledermaus.md)
+- [Dryade](gegner/Dryade.md)
+- [Elementarfunke](gegner/Elementarfunke.md)
+- [Großer Erd-Elementar](gegner/Gro%C3%9Fer%20Erd-Elementar.md)
+- [Großer Wasser-Elementar](gegner/Gro%C3%9Fer%20Wasser-Elementar.md)
+- [Riesiger Grüner Schleim](gegner/Riesiger%20Gr%C3%BCner%20Schleim.md)
+- [Hydra](gegner/Hydra.md)
+- [Monarch](gegner/Monarch.md)
+- [Hirschritterin](gegner/Hirschritterin.md)
+- [Eichen-Baumhirte](gegner/Eichen-Baumhirte.md)
+- [Baumhirten-Schössling](gegner/Baumhirten-Sch%C3%B6ssling.md)
+- [Obervampirin](gegner/Obervampirin.md)
+- [Vampir](gegner/Vampir.md)
+- [Gruftbehüterfalle](gegner/Gruftbeh%C3%BCterfalle.md)
+- [Gruftbehüterwache](gegner/Gruftbeh%C3%BCterwache.md)
+- [Gruftbehüterturm](gegner/Gruftbeh%C3%BCterturm.md)
+- [Junger Eisdrache](gegner/Junger%20Eisdrache.md)
 
-###### TIER 4 (LEVELS 8-10)
+###### RANG 4 (STUFEN 8–10)
 
-- [Arch-Necromancer](adversaries/Arch-Necromancer.md)
-- [Fallen Shock Troop](adversaries/Fallen%20Shock%20Troop.md)
-- [Fallen Sorcerer](adversaries/Fallen%20Sorcerer.md)
-- [Fallen Warlord: Realm-Breaker](adversaries/Fallen%20Warlord%20Realm-Breaker.md)
-- [Fallen Warlord: Undefeated Champion](adversaries/Fallen%20Warlord%20Undefeated%20Champion.md)
-- [Hallowed Archer](adversaries/Hallowed%20Archer.md)
-- [Hallowed Soldier](adversaries/Hallowed%20Soldier.md)
-- [High Seraph](adversaries/High%20Seraph.md)
-- [Kraken](adversaries/Kraken.md)
-- [Oracle of Doom](adversaries/Oracle%20of%20Doom.md)
-- [Outer Realms Abomination](adversaries/Outer%20Realms%20Abomination.md)
-- [Outer Realms Corruptor](adversaries/Outer%20Realms%20Corruptor.md)
-- [Outer Realms Thrall](adversaries/Outer%20Realms%20Thrall.md)
-- [Volcanic Dragon: Obsidian Predator](adversaries/Volcanic%20Dragon%20Obsidian%20Predator.md)
-- [Volcanic Dragon: Molten Scourge](adversaries/Volcanic%20Dragon%20Molten%20Scourge.md)
-- [Volcanic Dragon: Ashen Tyrant](adversaries/Volcanic%20Dragon%20Ashen%20Tyrant.md)
-- [Perfected Zombie](adversaries/Perfected%20Zombie.md)
-- [Zombie Legion](adversaries/Zombie%20Legion.md)
+- [Erznekromantin](gegner/Erznekromantin.md)
+- [Schocktrupp der Gefallenen](gegner/Schocktrupp%20der%20Gefallenen.md)
+- [Zauberer der Gefallenen](gegner/Zauberer%20der%20Gefallenen.md)
+- [Warlord der Gefallenen: Sphärenbrecher](gegner/Warlord%20der%20Gefallenen%20Sph%C3%A4renbrecher.md)
+- [Warlord der Gefallenen: Unbesiegter Champion](gegner/Warlord%20der%20Gefallenen%20Unbesiegter%20Champion.md)
+- [Himmlische Bogenschützin](gegner/Himmlische%20Bogensch%C3%BCtzin.md)
+- [Himmlischer Soldat](gegner/Himmlischer%20Soldat.md)
+- [Hochseraph](gegner/Hochseraph.md)
+- [Riesenkraken](gegner/Riesenkraken.md)
+- [Orakel der Verdammnis](gegner/Orakel%20der%20Verdammnis.md)
+- [Gräuel der Äußeren Sphären](gegner/Gr%C3%A4uel%20der%20%C3%84u%C3%9Feren%20Sph%C3%A4ren.md)
+- [Verderbnis der Äußeren Sphären](gegner/Verderbnis%20der%20%C3%84u%C3%9Feren%20Sph%C3%A4ren.md)
+- [Leibeigener der Äußeren Sphären](gegner/Leibeigener%20der%20%C3%84u%C3%9Feren%20Sph%C3%A4ren.md)
+- [Vulkandrache: Obsidianbestie](gegner/Vulkandrache%20Obsidianbestie.md)
+- [Vulkandrache: Lavageißel](gegner/Vulkandrache%20Lavagei%C3%9Fel.md)
+- [Vulkandrache: Aschentyrann](gegner/Vulkandrache%20Aschentyrann.md)
+- [Vollkommener Zombie](gegner/Vollkommener%20Zombie.md)
+- [Zombielegion](gegner/Zombielegion.md)
 
-### USING ENVIRONMENTS
+### SCHAUPLÄTZE VERWENDEN
 
-_Environments represent everything in a scene beyond the PCs and adversaries, such as the physical space, background NPCs, and natural forces._
+_Schauplätze stehen für alles in einer Szene jenseits der SC und der Gegner*innen, etwa den physischen Raum, Hintergrund-NSC und Naturgewalten._
 
-##### ENVIRONMENT STAT BLOCK
+##### WERTEKÄSTEN VON SCHAUPLÄTZEN
 
-Each environment's **stat block** presents their necessary mechanical statistics:
+Der **Wertekasten** jedes Schauplatzes präsentiert seine notwendigen mechanischen Werte:
 
 ###### NAME
 
-The unique name of the environment stat block.
+Der einzigartige Name des Wertekastens des Schauplatzes.
 
-###### TIER
+###### RANG
 
-The PC tier the environment is designed to challenge.
+Der SC-Rang, für den der Schauplatz als Herausforderung entworfen ist.
 
-###### TYPE
+###### TYP
 
-The type of scene it most easily supports:
+Die Art von Szene, die er am leichtesten unterstützt:
 
-- **Explorations** wondrous locations with mysteries and marvels to discover
-- **Socials** locations that primarily present interpersonal challenges
-- **Traversals** dangerous locations where movement through and around the space itself is a challenge
-- **Events** special activities or occurrences (rather than physical spaces)
+- **Erkundungen:** wundersame Orte mit Mysterien und Wundern, die es zu entdecken gilt
+- **Soziale:** Orte, die hauptsächlich zwischenmenschliche Herausforderungen bieten
+- **Gelände:** gefährliche Orte, an denen die Bewegung durch den Raum selbst und um ihn herum eine Herausforderung ist
+- **Ereignisse:** besondere Aktivitäten oder Vorkommnisse (statt physischer Räume)
 
-###### DESCRIPTION
+###### BESCHREIBUNG
 
-An evocative one-line summary of the environment.
+Eine eindrucksvolle Ein-Satz-Zusammenfassung des Schauplatzes.
 
-###### IMPULSES
+###### ANREGUNGEN
 
-The manner or mode with which the environment pushs and pulls the people within them.
+Die Art und Weise, wie der Schauplatz die Menschen in ihm vorantreibt und anzieht.
 
-###### DIFFICULTY
+###### SCHWIERIGKEITSGRAD
 
-The standard Difficulty for action rolls made to overcome, oppose, or resist the environment or its elements.
+Der Standard-Schwierigkeitsgrad für Aktionswürfe, die ausgeführt werden, um den Schauplatz oder seine Elemente zu überwinden, sich ihnen entgegenzustellen oder ihnen zu widerstehen.
 
-###### POTENTIAL ADVERSARIES
+###### MÖGLICHE GEGNER*INNEN
 
-Suggested adversaries that might appear in scenes within the environment.
+Vorgeschlagene gegnerische Charaktere, die in Szenen innerhalb des Schauplatzes erscheinen könnten.
 
-###### FEATURES
+###### MERKMALE
 
-Features provide inspiration for GM moves you can use that represent the dynamic landscape or situation.
+Merkmale bieten Inspiration für SL-Züge, die ihr verwenden könnt, um die dynamische Landschaft oder Situation darzustellen.
 
-###### FEATURE QUESTIONS
+###### MERKMAL-FRAGEN
 
-Prompts for plot hooks, narrative engines, and connections to other story elements.
+Aufforderungen für Plot-Hooks, erzählerische Antriebe und Verbindungen zu anderen Geschichtselementen.
 
-##### ADAPTING ENVIRONMENTS
+##### SCHAUPLÄTZE ANPASSEN
 
-Sometimes you want to use an environment but it's at the wrong tier for your party. Or you might want to replace a feature or two, then present it as an entirely different environment. Whether planning your session or even improvising an environment mid-session, you can adjust an existing environment's stat block to fit the needs of your scene or improvise elements as needed. The environments framework is there to help organize ideas, not to stifle creativity.
+Manchmal wollt ihr einen Schauplatz verwenden, aber er hat den falschen Rang für eure Gruppe. Oder ihr möchtet ein oder zwei Merkmale ersetzen und ihn dann als einen völlig anderen Schauplatz präsentieren. Ob ihr eure Spielsitzung plant oder sogar mitten in der Sitzung einen Schauplatz improvisiert: Ihr könnt den Wertekasten eines bestehenden Schauplatzes an die Bedürfnisse eurer Szene anpassen oder Elemente nach Bedarf improvisieren. Das Schauplatz-Framework soll helfen, Ideen zu organisieren, nicht die Kreativität einzuschränken.
 
-When you need to quickly adjust a stat block to a different tier, you can simply replace its existing statistics with those listed on the Environment Statistics by Tier table, using the column that corresponds to your party's tier.
+Wenn ihr einen Wertekasten schnell an einen anderen Rang anpassen müsst, könnt ihr einfach seine bestehenden Werte durch die in der Tabelle „Schauplatzwerte nach Rang“ aufgeführten Werte ersetzen, wobei ihr die Spalte verwendet, die dem Rang eurer Gruppe entspricht.
 
-**BENCHMARK STATISTICS FOR ENVIRONMENTS BY TIER**
+**RICHTWERTE FÜR SCHAUPLÄTZE NACH RANG**
 
-| Environment Statistic | Tier 1         | Tier 2          | Tier 3          | Tier 4           |
+| Wert des Schauplatzes | Rang 1         | Rang 2          | Rang 3          | Rang 4           |
 | --------------------- | -------------- | --------------- | --------------- | ---------------- |
-| Damage Dice           | 1d6+1 to 1d8+3 | 2d6+3 to 2d10+2 | 3d8+3 to 3d10+1 | 4d8+3 to 4d10+10 |
-| Difficulty            | 11             | 14              | 17              | 20               |
+| Schadenswürfel           | 1W6+1 bis 1W8+3 | 2W6+3 bis 2W10+2 | 3W8+3 bis 3W10+1 | 4W8+3 bis 4W10+10 |
+| Schwierigkeitsgrad            | 11             | 14              | 17              | 20               |
 
-##### ENVIRONMENT STAT BLOCKS BY TIER
+##### WERTEKÄSTEN VON SCHAUPLÄTZEN NACH RANG
 
-This section contains the following stat blocks.
+Dieser Abschnitt enthält die folgenden Wertekästen.
 
-###### TIER 1 (LEVEL 1)
+###### RANG 1 (STUFE 1)
 
-- [Abandoned Grove](environments/Abandoned%20Grove.md) (Exploration)
-- [Ambushed](environments/Ambushed.md) (Event)
-- [Ambushers](environments/Ambushers.md) (Event)
-- [Bustling Marketplace](environments/Bustling%20Marketplace.md) (Social)
-- [Cliffside Ascent](environments/Cliffside%20Ascent.md) (Traversal)
-- [Local Tavern](environments/Local%20Tavern.md) (Social)
-- [Outpost Town](environments/Outpost%20Town.md) (Social)
-- [Raging River](environments/Raging%20River.md) (Traversal)
+- [Verlassener Hain](schauplaetze/Verlassener%20Hain.md) (Erkundung)
+- [Hinterhalt](schauplaetze/Hinterhalt.md) (Ereignis)
+- [Hinterhaltende](schauplaetze/Hinterhaltende.md) (Ereignis)
+- [Belebter Marktplatz](schauplaetze/Belebter%20Marktplatz.md) (Sozial)
+- [Steile Klippe](schauplaetze/Steile%20Klippe.md) (Gelände)
+- [Wirtshaus](schauplaetze/Wirtshaus.md) (Sozial)
+- [Abgelegene Siedlung](schauplaetze/Abgelegene%20Siedlung.md) (Sozial)
+- [Reißender Fluss](schauplaetze/Rei%C3%9Fender%20Fluss.md) (Gelände)
 
-###### TIER 2 (LEVELS 2-4)
+###### RANG 2 (STUFEN 2–4)
 
-- [Cult Ritual](environments/Cult%20Ritual.md) (Event)
-- [Hallowed Temple](environments/Hallowed%20Temple.md) (Social)
-- [Haunted City](environments/Haunted%20City.md) (Exploration)
-- [Mountain Pass](environments/Mountain%20Pass.md) (Traversal)
+- [Kultisches Ritual](schauplaetze/Kultisches%20Ritual.md) (Ereignis)
+- [Heiliger Tempel](schauplaetze/Heiliger%20Tempel.md) (Sozial)
+- [Geisterstadt](schauplaetze/Geisterstadt.md) (Erkundung)
+- [Gebirgspass](schauplaetze/Gebirgspass.md) (Gelände)
 
-###### TIER 3 (LEVELS 5-7)
+###### RANG 3 (STUFEN 5–7)
 
-- [Burning Heart of the Woods](environments/Burning%20Heart%20of%20the%20Woods.md) (Exploration)
-- [Castle Siege](environments/Castle%20Siege.md) (Event)
-- [Pitched Battle](environments/Pitched%20Battle.md) (Event)
+- [Brennendes Herz des Waldes](schauplaetze/Brennendes%20Herz%20des%20Waldes.md) (Erkundung)
+- [Belagerung](schauplaetze/Belagerung.md) (Ereignis)
+- [Offene Feldschlacht](schauplaetze/Offene%20Feldschlacht.md) (Ereignis)
 
-###### TIER 4 (LEVELS 8-10)
+###### RANG 4 (STUFEN 8–10)
 
-- [Chaos Realm](environments/Chaos%20Realm.md) (Traversal)
-- [Divine Usurpation](environments/Divine%20Usurpation.md) (Event)
-- [Imperial Court](environments/Imperial%20Court.md) (Social)
-- [Necromancer's Ossuary](environments/Necromancers%20Ossuary.md) (Exploration)
+- [Reich des Chaos](schauplaetze/Reich%20des%20Chaos.md) (Gelände)
+- [Göttlicher Umsturz](schauplaetze/G%C3%B6ttlicher%20Umsturz.md) (Ereignis)
+- [Kaiserlicher Hof](schauplaetze/Kaiserlicher%20Hof.md) (Sozial)
+- [Nekromantisches Beinhaus](schauplaetze/Nekromantisches%20Beinhaus.md) (Erkundung)
 
-### ADDITIONAL GM GUIDANCE
+### WEITERE HINWEISE FÜR DIE SPIELLEITUNG
 
-_This section provides additional guidance for preparing and running a session of Daggerheart._
+_Dieser Abschnitt bietet weitere Hinweise zur Vorbereitung und Leitung einer Daggerheart-Spielsitzung._
 
-##### STORY BEATS
+##### SZENENBEATS
 
-In storytelling, a beat is a moment that changes the trajectory of the narrative—a shift in the world, a significant action or reaction, an emotional revelation, or an important decision. Take turns with the players, narrating a beat and then letting them react and carry the scene forward with their own beats. When preparing for a session, plan in terms of the moments that give shape to each scene or sequence, rather than prescripting specific details or exchanges.
+Beim Geschichtenerzählen ist ein Beat ein Moment, der die Richtung der Erzählung verändert – eine Veränderung in der Welt, eine bedeutsame Aktion oder Reaktion, eine emotionale Enthüllung oder eine wichtige Entscheidung. Wechselt euch mit den Spielenden ab, erzählt einen Beat und lasst sie dann reagieren und die Szene mit ihren eigenen Beats vorantragen. Wenn ihr eine Spielsitzung vorbereitet, plant in Momenten, die jeder Szene oder Sequenz Form geben, statt bestimmte Details oder Dialoge vorzuschreiben.
 
-##### PREPARING COMBAT ENCOUNTERS
+##### KAMPFBEGEGNUNGEN VORBEREITEN
 
-Build the hurdles the PCs face around the question of "What helps tell the story?" Enemies, environments, and hazards are the tools for heightening tension and creating drama. Ensure that combat is being used to give players more information about the unfolding story, revealing the world, the plot, or the characters.
+Baut die Hürden, denen die SC gegenüberstehen, um die Frage herum: „Was hilft, die Geschichte zu erzählen?“ Feinde, Umgebungen und Gefahren sind die Werkzeuge, um Spannung zu erhöhen und Dramatik zu erzeugen. Stellt sicher, dass Kampf genutzt wird, um den Spielenden mehr Informationen über die sich entfaltende Geschichte zu geben und die Welt, die Handlung oder die Charaktere zu enthüllen.
 
-##### BATTLES AND NARRATIVE
+##### SCHLACHTEN UND ERZÄHLUNG
 
-Dynamic battles create suspense by forcing players to choose between their various objectives, engaging their character's motivations and weaknesses, and creating the crucible that the players use to forge their characters into legendary heroes. When preparing combat encounters:
+Dynamische Schlachten erzeugen Spannung, indem sie die Spielenden zwingen, zwischen ihren verschiedenen Zielen zu wählen, die Motivationen und Schwächen ihrer Charaktere einbeziehen und den Schmelztiegel erschaffen, in dem die Spielenden ihre Charaktere zu legendären Held*innen formen. Bei der Vorbereitung von Kampfbegegnungen:
 
-- Consider the narrative function of the battle
-- Base adversaries' moves on their motives
-- Use dynamic environments to bring the battleground to life
-- Add enemies that can interact with the PCs' features and special abilities
+- Berücksichtigt die erzählerische Funktion der Schlacht
+- Basiert die Züge der gegnerischen Charaktere auf ihren Motiven
+- Verwendet dynamische Umgebungen, um das Schlachtfeld zum Leben zu erwecken
+- Fügt Feinde hinzu, die mit den Fähigkeiten und besonderen Kräften der SC interagieren können
 
-##### SESSION REWARDS
+##### BELOHNUNGEN FÜR SPIELSITZUNGEN
 
-Reward players at the end of a session with:
+Belohnt die Spielenden am Ende einer Spielsitzung mit:
 
-- Useful information
-- Story hooks
-- Loot
+- Nützlichen Informationen
+- Story-Hooks
+- Beute
 - Gold
-- Access to new equipment or enhancements
+- Zugang zu neuer Ausrüstung oder Verbesserungen
 
-##### CRAFTING SCENES
+##### SZENEN GESTALTEN
 
-Whenever you start a session, arrive at a new place, or change the situation, tell the players what they need to know by thinking with all of your senses and sharing something unique or unexpected about the fiction.
+Wann immer ihr eine Spielsitzung beginnt, an einen neuen Ort kommt oder die Situation verändert, sagt den Spielenden, was sie wissen müssen, indem ihr mit allen euren Sinnen denkt und etwas Einzigartiges oder Unerwartetes an der Geschichte teilt.
 
-##### ENGAGING YOUR PLAYERS
+##### EURE SPIELENDEN EINBINDEN
 
-Keep your players engaged by:
+Haltet eure Spielenden engagiert, indem ihr:
 
-- Rotating the Focus between the PCs
-- Tying Together Story Elements
-- Engaging Quiet Players
-- Using Visual Aids
-- Encouraging Unguided Play
-- Confronting the PCs with internal and external conflicts
-- Raise the Stakes by Spending Fear
-- Layering Goals Other than Attrition into Combat (see Table of Random Objectives on the next page)
+- Den Fokus zwischen den SC rotieren lasst
+- Geschichtselemente miteinander verbindet
+- Ruhige Spielende einbindet
+- Visuelle Hilfsmittel verwendet
+- Ungeleitetes Spielen fördert
+- Die SC mit inneren und äußeren Konflikten konfrontiert
+- Den Einsatz erhöht, indem ihr Furcht ausgebt
+- Ziele jenseits der Abnutzung in den Kampf einwebt (siehe Tabelle der zufälligen Ziele auf der nächsten Seite)
 
-| 1d12 | Objective                                                             |
+| 1W12 | Ziel                                                             |
 | ---- | --------------------------------------------------------------------- |
-| 1    | Acquire (obtain or steal) an important item or items.                 |
-| 2    | Capture one or more of the opponents.                                 |
-| 3    | Activate a magical device.                                            |
-| 4    | Frame a character or tarnish their reputation.                        |
-| 5    | Drive the opponent into a corner or ambush point.                     |
-| 6    | Stop a magical ritual, legal ceremony, or time- sensitive spell.      |
-| 7    | Hold the line—keep the enemy from reaching a specific area or group.  |
-| 8    | Plant evidence or a tracking device on a target.                      |
-| 9    | Secure a specific location ahead of another group's arrival.          |
-| 10   | Harass the opponent to deplete their resources or keep them occupied. |
-| 11   | Destroy a piece of architecture, a statue, a shrine, or a weapon.     |
-| 12   | Investigate a situation to confirm or deny existing information.      |
+| 1    | Einen wichtigen Gegenstand oder wichtige Gegenstände beschaffen (erlangen oder stehlen).                 |
+| 2    | Einen oder mehrere der Gegner gefangen nehmen.                                 |
+| 3    | Ein magisches Gerät aktivieren.                                            |
+| 4    | Einen Charakter hereinlegen oder seinen Ruf beschmutzen.                        |
+| 5    | Den Gegner in eine Ecke oder einen Hinterhaltspunkt treiben.                     |
+| 6    | Ein magisches Ritual, eine rechtliche Zeremonie oder einen zeitkritischen Zauber stoppen.      |
+| 7    | Die Linie halten – den Feind davon abhalten, einen bestimmten Bereich oder eine Gruppe zu erreichen.  |
+| 8    | Beweise oder ein Ortungsgerät an einem Ziel anbringen.                      |
+| 9    | Einen bestimmten Ort vor der Ankunft einer anderen Gruppe sichern.          |
+| 10   | Den Gegner schikanieren, um seine Ressourcen zu erschöpfen oder ihn zu beschäftigen. |
+| 11   | Ein Stück Architektur, eine Statue, einen Schrein oder eine Waffe zerstören.     |
+| 12   | Eine Situation untersuchen, um bestehende Informationen zu bestätigen oder zu widerlegen.      |
 
-##### PHASED BATTLES
+##### PHASENWEISE SCHLACHTEN
 
-Make battles by shifting the nature of its enemies or environment mid-combat:
+Macht Schlachten, indem ihr die Natur ihrer Feinde oder ihrer Umgebung mitten im Kampf verändert:
 
-- Change the Terms of Engagement
-- Alter the Environment
-- Evolve the Opposition
+- Ändert die Bedingungen der Auseinandersetzung
+- Verändert die Umgebung
+- Entwickelt die Gegenseite weiter
 
-##### USING DOWNTIME
+##### AUSZEITEN NUTZEN
 
-Use downtime scenes as a pressure release valve to vary the intensity of the story and give the PCs room to breathe.
+Verwendet Auszeit-Szenen als Druckauslassventil, um die Intensität der Geschichte zu variieren und den SC Raum zum Durchatmen zu geben.
 
-Empower your players to frame their own downtime scenes. Ask the players what it looks like as they tend to their wounds or unwind together, encouraging them to take the reins and work with other players whose characters are involved
+Gebt euren Spielenden die Möglichkeit, ihre eigenen Auszeit-Szenen auszurichten. Fragt die Spielenden, wie es aussieht, wenn sie ihre Wunden versorgen oder gemeinsam entspannen, und ermutigt sie, das Ruder zu übernehmen und mit anderen Spielenden zusammenzuarbeiten, deren Charaktere beteiligt sind.
 
-##### PROJECTS DURING DOWNTIME
+##### PROJEKTE WÄHREND DER AUSZEIT
 
-The Work on a Project downtime move requires more GM input than other downtime moves and is best suited for longterm endeavors the PCs wish to undertake.
+Der Auszeit-Zug „An einem Projekt arbeiten“ erfordert mehr Mitwirkung der SL als andere Auszeit-Züge und eignet sich am besten für langfristige Unternehmungen, die die SC verfolgen möchten.
 
-These projects are typically tracked using a Progress Countdown. When deciding the starting value of the countdown, consider the complexity of the project, the availability of relevant tools, and the impact of the project on the story.
+Diese Projekte werden normalerweise mit einem Fortschrittscountdown verfolgt. Wenn ihr den Startwert des Countdowns festlegt, berücksichtigt die Komplexität des Projekts, die Verfügbarkeit passender Werkzeuge und die Auswirkung des Projekts auf die Geschichte.
 
-Simple projects advance their countdown each time a player uses the Work on a Project move, but complex projects require a roll.
+Einfache Projekte schreiten bei jedem Mal voran, wenn eine spielende Person den Zug „An einem Projekt arbeiten“ einsetzt, aber komplexe Projekte erfordern einen Wurf.
 
-##### EXTENDED DOWNTIME
+##### AUSGEDEHNTE AUSZEIT
 
-When you fast-forward the story across an extended period, use montages to illustrate the passage of time. You gain 1d6 Fear per PC and advance any long-term countdowns as appropriate.
+Wenn ihr die Geschichte über einen längeren Zeitraum vorspult, verwendet Montagen, um das Vergehen der Zeit zu veranschaulichen. Ihr erhaltet 1W6 Furcht pro SC und zählt alle langfristigen Countdowns wie passend herunter.
 
-#### CAMPAIGN FRAMES
+#### KAMPAGNENRAHMEN
 
-A campaign frame provides inspiration, tools, and mechanics to support a particular type of story at the table.
+Ein Kampagnenrahmen liefert Inspiration, Werkzeuge und Mechaniken, um eine bestimmte Art von Geschichte am Tisch zu unterstützen.
 
-Every campaign frame has a complexity rating that indicates how much its mechanics deviate from or expand upon the Daggerheart core ruleset.
+Jeder Kampagnenrahmen hat eine Komplexitätsbewertung, die angibt, wie stark seine Mechaniken von den Kernregeln von Daggerheart abweichen oder sie erweitern.
 
-Each campaign frame includes the following sections.
+Jeder Kampagnenrahmen enthält die folgenden Abschnitte.
 
-- A **pitch** to present to players
-- Suggestions and guidance on **tone, feel, themes, and touchstones**
-- An overview of the campaign's **background**
-- Guidance for fitting **communities, ancestries, and classes** into the setting
-- **Principles** for players and GMs to focus on during the campaign
-- Unique setting **distinctions**
-- An **inciting incident** to launch the campaign
-- **Special mechanics** to use during the campaign
-- **Questions to consider** during session zero
+- Einen **Pitch**, den ihr den Spielenden präsentiert
+- Vorschläge und Hinweise zu **Ton, Gefühl, Themen und Berührungspunkten**
+- Einen Überblick über den **Hintergrund** der Kampagne
+- Hinweise, wie **Gemeinschaften, Abstammungen und Klassen** in das Setting passen
+- **Prinzipien**, auf die sich Spielende und SL während der Kampagne konzentrieren
+- Einzigartige Setting-**Besonderheiten**
+- Einen **auslösenden Vorfall**, um die Kampagne zu starten
+- **Besondere Mechaniken**, die während der Kampagne verwendet werden
+- **Zu bedenkende Fragen** während der Vorbereitungsrunde
 
-> _You can find each campaign frame map in the appendix of the core rulebook or at www.daggerheart.com/downloads._
+> _Ihr findet jede Kampagnenrahmen-Karte im Anhang des Grundregelwerks oder unter www.daggerheart.com/downloads._
 
-### THE WITHERWILD
+### DIE WILDWELKE
 
-_When an invading nation attacks an ancient forest deity, a virulent overgrowth spreads throughout the land._
+_Wenn eine einfallende Nation eine uralte Waldgottheit angreift, breitet sich ein verderblicher Überwuchs im ganzen Land aus._
 
-_Designed by Carlos Cisco, Rowan Hall, & Spenser Starke_
+_Entworfen von Carlos Cisco, Rowan Hall & Spenser Starke_
 
-**COMPLEXITY RATING:** 1
+**KOMPLEXITÄTSBEWERTUNG:** 1
 
-##### THE PITCH
+##### DER PITCH
 
-_Read this section to your players to introduce them to the campaign._
+_Lest diesen Abschnitt euren Spielenden vor, um sie in die Kampagne einzuführen._
 
-> _Fanewick was once a place of great abundance and peace—dangerous to those unfamiliar with the land, but a cornucopia to those who respected its ways. When Haven invaded the wilds and forced the land into eternal spring, a dangerous bloom known as the Witherwild took hold and now threatens the lives of all who live there. In a Witherwild campaign, you'll play unlikely heroes from humble beginnings who are reckoning with their newfound duty to save Fanewick's people from dangerous corruption._
+> _Fennwik war einst ein Ort großer Fülle und des Friedens – gefährlich für die, die das Land nicht kannten, aber ein Füllhorn für alle, die seine Wege respektierten. Als Haven in die Wildnis einfiel und das Land zum ewigen Frühling zwang, begann die Ausbreitung einer gefährlichen Blüte, bekannt als die Wildwelke, die nun alles Leben in der Region bedroht. In einer „Wildwelke“-Kampagne spielt ihr ungewöhnliche Held*innen aus einfachen Verhältnissen, die sich mit ihrer neuen Aufgabe auseinandersetzen, die Menschen Fennwiks vor gefährlicher Verderbnis zu retten._
 
-##### TONE & FEEL
+##### TON & GEFÜHL
 
-Adventurous, Dynamic, Epic, Heroic, Thrilling, Uncanny, Whimsical
+Abenteuerlich, Dynamisch, Episch, Heldenhaft, Aufregend, Unheimlich, Skurril
 
-##### THEMES
+##### THEMEN
 
-Cultural Clash, Ends Justify Means, Grief, People vs. Nature, Transformation and Change, Survival
+Kultureller Zusammenstoß, Der Zweck heiligt die Mittel, Trauer, Menschen gegen Natur, Wandel und Veränderung, Überleben
 
-##### TOUCHSTONES
+##### BERÜHRUNGSPUNKTE
 
-_Princess Mononoke, The Legend of Zelda, The Dark Crystal, Nausicaä of the Valley of the Wind_
+_Prinzessin Mononoke, The Legend of Zelda, Der dunkle Kristall, Nausicaä aus dem Tal der Winde_
 
-##### OVERVIEW
+##### ÜBERBLICK
 
-_If your group decides to play this campaign, give your players the following information before character creation._
+_Wenn eure Gruppe sich entscheidet, diese Kampagne zu spielen, gebt euren Spielenden vor der Charaktererschaffung die folgenden Informationen._
 
-**Fanewick** is a wild and untamed land, long avoided by outside forces. The woods are dark and twisting, filled with Faint Divinities who perform small miracles and services for its inhabitants, but are just as likely to lure travelers off narrow paths to their ruin. Seemingly harmless expanses of field hide bogs that engulf entire armies, consuming heavy artillery as quickly as it can cross the border. This wilderness fosters hardy people who are bold enough to raise families where others have not and strictly follow the unique rules that keep them safe. These Wicklings remained insulated from their neighbors' wars until plague forced the people of Haven to desperate acts.
+**Fennwik** ist ein wildes und ungezähmtes Land, das äußere Mächte lange gemieden haben. Die Wälder sind dunkel und verschlungen und voller Fahlen Gottheiten, die kleine Wunder und Dienste für ihre Bewohner vollbringen, aber genauso gut Reisende von schmalen Pfaden ins Verderben locken. Scheinbar harmlose Felder verbergen Sümpfe, die ganze Armeen verschlingen und schwere Artillerie so schnell verschlucken, wie sie die Grenze überqueren kann. Diese Wildnis bringt zähe Menschen hervor, die mutig genug sind, dort Familien zu gründen, wo andere es nicht taten, und die streng die einzigartigen Regeln befolgen, die sie sicher halten. Diese Wiklinge blieben von den Kriegen ihrer Nachbarn abgeschirmt, bis eine Seuche die Menschen von Haven zu verzweifelten Taten zwang.
 
-**Haven** was once the most powerful force in the region; for centuries, the high stone walls into the capital bore the phrase "The Godless Gate." While the original meaning has been
+**Haven** war einst die mächtigste Macht der Region; jahrhundertelang trugen die hohen Steinmauern der Hauptstadt den Schriftzug „Das Gottlose Tor“. Während die ursprüngliche Bedeutung dem allgemeinen Wissen verloren gegangen ist, berichten manche verstaubten Folianten und uralte Aufzeichnungen, dass die Gründer*innen Havens frei vom Einfluss der Fahlen Gottheiten sein wollten, die die umliegenden Regionen beherrschten. Sie schmiedeten einen Plan, eine der mächtigsten dieser Gottheiten zu töten, bekannt als **Shun'Aush, die Granitschlange.** Auch wenn ihre genaue Methode des Göttermordes vergessen ist, sicherte ihr Sieg Haven für die kommenden Jahrhunderte die Vorherrschaft in der Region. Sie errichteten ihre Heimat hinter seinen Überresten, die zu den gewaltigen Mauern wurden, für die Haven bekannt ist.
 
-lost to common knowledge, some dusty tomes and ancient records state that the founders of Haven wished to be free of the influence of the Faint Divinities that dominated the surrounding regions. They hatched a plan to kill one of the mightiest of these deities, known as **Shun'Aush the Granite Ophid.** While their exact method of deicide is forgotten, their victory ensured Haven's dominance in the region for centuries to come. They made their home behind his remains, which became the mighty walls that Haven is known for.
+Aber Shun'Aush sollte seine Rache bekommen. Als die Havener*innen seinen steinernen Körper durchmeißelten, setzte sich der feine Staub, der zurückblieb, im umliegenden Erdreich fest. Es gab eine Zeit des Wohlstands über viele Jahrhunderte, während die Schuppen des Gottes ungestört blieben. Doch Fortschritt ist sein eigener Druck. Die wachsende Bevölkerung verlangte höhere Produktivität, und als die Landwirte tiefer in den Boden pflügten und Bergleute in verborgenes Gestein hackten, stieg der uralte Steinestaub an die Oberfläche. Dieselben Mauern, die der Stadt Sicherheit brachten, wurden zum Schmelztiegel, der eine virulente Seuche ausbrütete.
 
-But Shun'Aush would have his revenge. As the Havenites carved through his stone body, the fine dust left behind settled into the surrounding earth. There was a time of prosperity over many centuries while the scales of the god remained undisturbed. But progress is its own pressure. The growing population demanded increased productivity, and as farmers tilled deeper soil and miners hacked into hidden stone, the ancient stone dust rose to the surface. The same walls that brought the city security became the crucible that incubated a virulent plague.
+In den letzten zwei Jahren fiel mehr als die Hälfte der Bevölkerung Havens einer Krankheit zum Opfer, die als **Schlangenseuche** bekannt ist. Zuerst husten die Opfer Staub aus. Kurz darauf bricht ein schuppiger Ausschlag auf ihrer Haut aus. Schließlich verhärtet sich ihr Körper – zuerst das Fleisch, die Knochen und das Weichgewebe, bis schließlich ihre Organe verknöchern. Sobald sich „die Schlange“ in den Organen befindet, bewegt sie sich so schnell, dass die Erkrankten an Ort und Stelle versteinern und Haven mit Statuen von Opfern in ihren letzten Qualen füllen.
 
-Over the last two years, over half of Haven's populace fell to a disease known as the **Serpent's Sickness**. First, victims cough up dust. Soon after, their skin breaks out in a scaling rash. Finally, their body hardens—first the flesh, bones, and soft tissue, spreading until, finally, their organs ossify. Once within the organs, "the serpent" moves so quickly that sufferers petrify where they stand, filling Haven with statues of victims in their last moments of agony.
+Das Magische Oberhaupt von Haven, **Erzmagier*in Phylax,** entdeckte eine seltene rote Blume namens Blutroter Frauenschleier, die die Schlangenseuche heilen kann. Diese Knospen wachsen im Frühling in ganz Fennwik in Hülle und Fülle – aber auf jeweils zehntausend der üblichen Blüten mit weißen Blütenblättern kommt nur eine rote Blume.
 
-The High Magus of Haven, **Archmage Phylax,** discovered a rare red flower called the crimson lady's veil that could cure the Serpent's Sickness. These buds grow prolifically across Fanewick in the spring—but for every ten thousand of the common white-petaled blossoms, only one red flower blooms.
+Verzweifelt, ihr Volk vor der Seuche zu retten, fiel Haven in Fennwik ein, um die seltenen roten Knospen zu horten. Ihre Streitkräfte drangen tief in den Wald vor und rissen unter der Führung von Erzmagier*in Phylax der mächtigsten Fahlen Gottheit, die das Land schützte, das **Erntende Auge** heraus: **Die Große Eule Nikta, die Hirtin der Jahreszeiten.** Die Hirtin hielt Fennwik im Gleichgewicht, indem sie beide Augen auf das Land richtete – zuerst für die Reifung, dann für den Verfall. So erhielt Nikta den Kreislauf der Jahreszeiten – von Wachstum und Vergehen, von Tod und Wiedergeburt. Mit ihrem entrissenen Erntenden Auge kann Nikta nur noch mit dem **Säenden Auge** über Fennwik wachen und zwingt das Land in einen ewigen Frühling.
 
-Desperate to save their people from the plague, Haven invaded Fanewick to amass the scarce red buds. Their forces plunged into the deep wood and, under the guidance of Archmage Phylax, plucked out the **Reaping Eye** from the most powerful Faint Divinity that protected the land: **The Great Owl Nikta,** the Shepherd of the Seasons. The Shepherd kept Fanewick in balance by turning her eyes upon the land, first for ripening, then ruination. Thus Nikta maintained the cycle of seasons—of growth and decay, of death and rebirth. With her Reaping Eye removed, Nikta can only watch over Fanewick with the **Sowing Eye,** forcing the land into everlasting spring.
+Im seitdem vergangenen Jahr hat Haven die Sümpfe erobert und in Felder verwandelt, um rote Blumen zu ernten. Das grenzenlose Wachstum, das einst wie ein Geschenk schien, entwickelte sich schnell zu einer Plage, bekannt als die **Wildwelke** – Fennwiks Flora und Fauna gedeiht ungebremst und unkontrolliert. Tiere schwellen auf massive Größe an; Bäume verformen sich, verdrehen sich und beginnen, Menschen zu jagen; und Ranken kriechen über den Waldboden und würgen alles, was sie berühren. Dieses explosive Wachstum ist unbezwingbar und unerbittlich, und keine Macht kann das aufkeimende Grün lange aufhalten.
 
-In the year since, Haven has conquered the bogs, turning them into fields to harvest red flowers. The endless growth that once seemed like a gift quickly evolved into a scourge known as the **Witherwild**—Fanewick's flora and fauna flourished, unchecked and uncontrolled. Animals swell to massive size; trees warp, twist, and begin to hunt people; and vines creep along the forest floor, strangling all they touch. This explosive growth is unconquerable and unrelenting, with no force able to stop the burgeoning verdance for long.
+Vor der Schlangenseuche und dem endlosen Wachstum der Hirtin führte eure Gruppe ein friedliches Leben in Fennwik oder ein Leben voller Mühen und Eroberungen in Haven. Doch wenn die Gefahr eine Antwort verlangt, müssen selbst die Unvorbereiteten – und Unwilligen – Stellung beziehen.
 
-Prior to the Serpent's Sickness and the Shepherd's endless growth, your party lived a peaceful life in Fanewick or a life of toil and conquest in Haven. But when the danger demands a response, even the unprepared—and unwilling—must make a stand.
+##### GEMEINSCHAFTEN
 
-##### COMMUNITIES
+_Alle Gemeinschaften sind verfügbar, aber einige haben innerhalb einer Wildwelke-Kampagne einzigartige Aspekte. Gebt euren Spielenden nach Bedarf die folgenden Informationen und wählt eine oder mehrere der Fragen, die ihr ihnen während eurer Vorbereitungsrunde stellt._
 
-_All communities are available, but some have unique aspects within a Witherwild campaign. As needed, provide the following information to your players and choose one or more of the questions to ask them during your session zero._
+###### VON DEN WEISEN UND VON DEN NOBLEN
 
-###### LOREBORNE AND HIGHBORNE
+In Fennwik ist Wissen das wertvollste Gut, und wer Fachkenntnis besitzt, hat die meiste Macht. Diese Informationsökonomie funktioniert hauptsächlich durch Schenken und Tauschen, und Weisheit würde als akzeptable Sicherheit für eine Waffe oder eine warme Mahlzeit gelten. Daher sind die Mitglieder der Gemeinschaft von den Weisen die wohlhabendsten in Fennwik und könnten kleinere, eigenständige Gruppen von Jäger*innen, Historiker*innen oder Kunsthandwerker*innen innerhalb größerer Dörfer sein.
 
-In Fanewick, knowledge is the most valuable commodity, and those who have expertise have the most power. This economy of information functions primarily through gifting and trading, and wisdom would be considered acceptable collateral for a weapon or warm meal. As such, loreborne community members are the wealthiest in Fanewick and might be smaller, distinct groups of hunters, historians, or artisans within larger villages.
-
-> _What knowledge did your community teach you that you must now protect or share?_
+> _Welches Wissen hat eure Gemeinschaft euch gelehrt, das ihr nun beschützen oder weitergeben müsst?_
 >
-> _What are you able to accomplish because of your upbringing that others outside your community do not understand?_
+> _Was könnt ihr aufgrund eurer Erziehung erreichen, das andere außerhalb eurer Gemeinschaft nicht verstehen?_
 >
-> _You once traded important knowledge for something terrible. What did you impart and what did you gain in return?_
+> _Ihr habt einst wichtiges Wissen gegen etwas Schreckliches getauscht. Was habt ihr weitergegeben und was habt ihr dafür erhalten?_
 
-In Haven, the wealthiest members are highborne, having inherited riches built in the walled city over generations. While the highborne of Haven were more insulated from the Serpent's Sickness, none were immune.
+In Haven sind die wohlhabendsten Mitglieder von den Noblen, die über Generationen in der ummauerten Stadt angehäuften Reichtum geerbt haben. Auch wenn die Noblen Havens besser vor der Schlangenseuche geschützt waren, war niemand immun.
 
-> _Who have you lost to the Serpent's Sickness? How did it affect you?_
+> _Wen habt ihr durch die Schlangenseuche verloren? Wie hat es euch beeinflusst?_
 >
-> _How did your family make their wealth? Have you rejected or embraced their core set of ethics?_
+> _Wie hat eure Familie ihren Reichtum erlangt? Habt ihr ihre Kernethik abgelehnt oder angenommen?_
 >
-> _You grew up in a world of abundance but were kept from learning something about the world. What was this knowledge and when did you discover it?_
+> _Ihr seid in einer Welt der Fülle aufgewachsen, aber euch wurde etwas über die Welt vorenthalten. Was war dieses Wissen und wann habt ihr es entdeckt?_
 
-###### RIDGEBORNE, UNDERBORNE, AND WILDBORNE
+###### AUS DEN BERGEN, AUS DEN HÖHLEN UND AUS DER WILDNIS
 
-Characters from these communities were likely raised in Fanewick's deadly environs, which have only become more dangerous as the Witherwild grows. Each community has unique customs, some freely shared and others kept secret, that allow them safe passage through dangerous terrain and the Faint Divinities' territories.
+Charaktere aus diesen Gemeinschaften wurden wahrscheinlich in Fennwiks tödlicher Umgebung aufgezogen, die mit dem Wachstum der Wildwelke nur noch gefährlicher geworden ist. Jede Gemeinschaft hat einzigartige Bräuche, von denen einige frei geteilt und andere geheim gehalten werden, die ihnen sichere Durchreise durch gefährliches Gelände und die Territorien der Fahlen Gottheiten ermöglichen.
 
-In exchange for protection from the Witherwild for themselves and their families, some Wicklings from these groups have been forced to take jobs as farmers in Haven's flower fields. Though it is backbreaking work performed for a nation destroying their land, the farmers are offered safety by the Haven fires that burn back the ever-creeping Witherwild.
+Im Austausch für Schutz vor der Wildwelke für sich und ihre Familien wurden einige Wiklinge aus diesen Gruppen gezwungen, Arbeit als Landarbeiter*innen auf Havens Blumenfeldern anzunehmen. Obwohl es Knochenarbeit für eine Nation ist, die ihr Land zerstört, bietet das Feuer von Haven, das die stets vordringende Wildwelke zurückbrennt, den Arbeitenden Sicherheit.
 
-> _What Faint Divinities do you give tribute to, and how have you been rewarded in kind?_
+> _Welchen Fahlen Gottheiten zollt ihr Tribut, und wie wurdet ihr dafür belohnt?_
 >
-> _You displeased a god of Fanewick. What did you do, and what misfortune befell you or a loved one?_
+> _Ihr habt eine Gottheit Fennwiks verärgert. Was habt ihr getan, und welches Unglück traf euch oder einen geliebten Menschen?_
 >
-> _You fled the place of your birth. What circumstances drove you to leave?_
+> _Ihr seid aus eurem Geburtsort geflohen. Welche Umstände haben euch zum Gehen getrieben?_
 
-##### ANCESTRIES
+##### ABSTAMMUNGEN
 
-_All ancestries are available, but some have unique aspects within a Witherwild campaign. As needed, provide the following information to your players._
+_Alle Abstammungen sind verfügbar, aber einige haben innerhalb einer Wildwelke-Kampagne einzigartige Aspekte. Gebt euren Spielenden nach Bedarf die folgenden Informationen._
 
-###### CLANKS
+###### KLONKS
 
-Clanks from Haven are commonly made from iron and steel, while clanks from Fanewick are typically constructed from wood and stone.
+Klonks aus Haven werden in der Regel aus Eisen und Stahl hergestellt, während Klonks aus Fennwik typischerweise aus Holz und Stein gebaut sind.
 
-###### DRAKONA, FAUNS, FIRBOLGS, AND INFERNIS
+###### DRAKONA, FAUNE, FIRBOLGS UND INFERNIS
 
-After the Witherwild corrupted Fanewick, some drakona, fauns, firbolgs, and infernis have noticed their horns growing faster and longer.
+Seit die Wildwelke Fennwik korrumpiert hat, ist einigen Drakona, Faunen, Firbolgs und Infernis aufgefallen, dass ihre Hörner schneller und länger wachsen.
 
-###### GALAPA AND RIBBETS
+###### GALAPAS UND QUAKS
 
-Many families of galapa and ribbets who lived in the bogs of Fanewick were displaced when Haven's army invaded.
+Viele Familien von Galapas und Quaks, die in den Sümpfen Fennwiks lebten, wurden vertrieben, als Havens Armee einfiel.
 
-##### Havenites and the Serpent's Sickness
+##### Havener*innen und die Schlangenseuche
 
-Anyone, but especially those from Haven, may carry the Serpent's Sickness, which stiffens their movements and gives them limited time to survive without a cure.
+Jede*r, besonders aber Menschen aus Haven, kann die Schlangenseuche in sich tragen, die ihre Bewegungen versteift und ihnen ohne Heilmittel nur wenig Zeit zum Überleben lässt.
 
-##### CLASSES
+##### KLASSEN
 
-_All classes are available, but some have unique aspects within a Witherwild campaign. As needed, provide the following information to your players._
+_Alle Klassen sind verfügbar, aber einige haben innerhalb einer Wildwelke-Kampagne einzigartige Aspekte. Gebt euren Spielenden nach Bedarf die folgenden Informationen._
 
-###### DRUIDS, RANGERS, AND SORCERERS
+###### DRUID*INNEN, WALDLÄUFER*INNEN UND ZAUBERER*INNEN
 
-Druids, rangers, and sorcerers are commonly found throughout Fanewick. If players choose one of these classes, they should consider how their character's connection to the natural world might be impacted by the Witherwild.
+Druid*innen, Waldläufer*innen und Zauberer*innen sind in ganz Fennwik häufig anzutreffen. Wenn Spielende eine dieser Klassen wählen, sollten sie bedenken, wie die Verbindung ihres Charakters zur natürlichen Welt durch die Wildwelke beeinflusst werden könnte.
 
-###### WARRIORS AND WIZARDS
+###### KRIEGER*INNEN UND MAGIER*INNEN
 
-Warriors and wizards are prevalent in Haven. A large wizarding school in Haven teaches fighters and healers, and the Haven Army is largely composed of warriors and School of War wizards. If a PC is either of these classes, consider their personal relationship to the Haven Army.
+Krieger*innen und Magier*innen sind in Haven weit verbreitet. Eine große Zauberschule in Haven bildet Kämpfer*innen und Heiler*innen aus, und die Armee von Haven besteht größtenteils aus Krieger*innen und Magier*innen der Schule des Krieges. Wenn ein SC eine dieser Klassen hat, berücksichtigt seine persönliche Beziehung zur Armee von Haven.
 
-###### VENGEANCE GUARDIAN
+###### RACHE-WÄCHTER*INNEN
 
-Many Wicklings who seek revenge on Haven or to expel them from Fanewick become Vengeance guardians. If players choose this subclass, they should consider what ideals or institutions their character protects.
+Viele Wiklinge, die Rache an Haven nehmen oder Haven aus Fennwik vertreiben wollen, werden zu Rache-Wächter*innen. Wenn Spielende diese Subklasse wählen, sollten sie bedenken, welche Ideale oder Institutionen ihr Charakter beschützt.
 
-###### SYNDICATE ROGUE
+###### SYNDIKAT-SCHURKEN
 
-The Haven Army sends spies into Fanewick communities to gain information on planned attacks and manipulate public perception. When selecting the Syndicate rogue subclass, players should consider how their character might be connected to or impacted by these covert operatives.
+Die Armee von Haven schickt Spion*innen in die Gemeinschaften Fennwiks, um Informationen über geplante Angriffe zu sammeln und die öffentliche Wahrnehmung zu manipulieren. Wenn Spielende die Subklasse Syndikat-Schurke wählen, sollten sie bedenken, wie ihr Charakter mit diesen verdeckten Operativen verbunden sein oder von ihnen beeinflusst werden könnte.
 
-##### PLAYER PRINCIPLES
+##### PRINZIPIEN FÜR SPIELENDE
 
-_If your group decides to play this campaign, give your players the following information before character creation._
+_Wenn eure Gruppe sich entscheidet, diese Kampagne zu spielen, gebt euren Spielenden vor der Charaktererschaffung die folgenden Informationen._
 
-###### MAKE THE INVASION PERSONAL
+###### MACHT DIE INVASION PERSÖNLICH
 
-Consider how Haven's invasion of Fanewick deeply impacts your character. Let these details inform what they want and what they're willing to do to get it. Everyone has lost a loved one to the Witherwild or the Serpent's Sickness, and more are dying by the day. Consider how the growing conflict caused your character to act in ways they aren't proud of, or transformed personal truths they once believed were unshakable.
+Bedankt, wie tief die Invasion Havens in Fennwik euren Charakter prägt. Lasst diese Details beeinflussen, was er will und was er zu tun bereit ist, um es zu bekommen. Jede*r hat durch die Wildwelke oder die Schlangenseuche eine geliebte Person verloren, und täglich sterben mehr. Bedankt, wie der wachsende Konflikt euren Charakter zu Handlungen getrieben hat, auf die er nicht stolz ist, oder persönliche Wahrheiten verändert hat, von denen er einst glaubte, sie seien unerschütterlich.
 
-###### TREAT DEATH WITH IMPORTANCE
+###### BEHANDELT DEN TOD MIT BEDEUTUNG
 
-Taking a life should not be done without consideration, desperation, and consequences. As your character journeys, they should remember those they've lost and those they've slain, allowing each death to affect their choices in the future.
+Ein Leben zu nehmen sollte nicht ohne Bedacht, Verzweiflung und Konsequenzen geschehen. Während euer Charakter reist, sollte er sich an die erinnern, die er verloren und getötet hat, und jedem Tod erlauben, seine zukünftigen Entscheidungen zu beeinflussen.
 
-###### EMBRACE VULNERABILITY
+###### NEHMT VERLETZLICHKEIT AN
 
-Find your character's humanity and showcase it whenever you can. They should be as vulnerable during quiet moments as they are vicious during violent ones, opening up to their allies even if they close themself off to everyone else.
+Findet die Menschlichkeit eures Charakters und zeigt sie, wann immer ihr könnt. Er sollte in ruhigen Momenten genauso verletzlich sein wie in gewalttätigen, sich seinen Verbündeten öffnen, selbst wenn er sich vor allen anderen verschließt.
 
-##### GM PRINCIPLES
+##### PRINZIPIEN FÜR DIE SL
 
-_Keep the following guidance in mind while you GM this campaign._
+_Behaltet die folgenden Hinweise im Kopf, während ihr diese Kampagne leitet._
 
-###### PAINT THE WORLD IN CONTRAST
+###### MALT DIE WELT IN KONTRASTEN
 
-Subvert expectations by giving space for the nightmarish to charm and the beautiful to terrify. Give the PCs visions of the natural beauty of Fanewick that has run roughshod across the region, breaking the bounds of the bogs and forests and devastating homes and communities. Show the grim and ordered life behind Haven's walls, but also show the culture, art, and progress that has come out of centuries of safety. Contrast the capricious nature of the Faint Divinities with the devotion of the Wicklings and Havenites fighting to save their home. In a place of long nights and days, dual seasons, and two nations in conflict, look for ways to highlight bold dualities.
+Unterlauft Erwartungen, indem ihr dem Albtraumhaften Raum zum Verzaubern und dem Schönen zum Erschrecken gebt. Gebt den SC Visionen der natürlichen Schönheit Fennwiks, die über die Region hinweggetobt ist, die Grenzen der Sümpfe und Wälder durchbrochen und Häuser und Gemeinschaften verwüstet hat. Zeigt das düstere und geordnete Leben hinter den Mauern Havens, aber auch die Kultur, Kunst und den Fortschritt, die aus Jahrhunderten der Sicherheit entstanden sind. Stellt die launische Natur der Fahlen Gottheiten der Hingabe der Wiklinge und Havener*innen gegenüber, die für die Rettung ihrer Heimat kämpfen. An einem Ort langer Tage und Nächte, zweier Jahreszeiten und zweier Nationen im Konflikt, sucht nach Wegen, kühne Dualitäten hervorzuheben.
 
-###### SHOW THEM TRUE DANGER
+###### ZEIGT IHNEN WAHRE GEFAHR
 
-Though it may be tragic, bodily harm is not the worst tragedy that can befall the characters. To illustrate what's truly at stake, use the PCs' origins in Fanewick or Haven to show them what they stand to lose, be it their homes, family, friends, communities, or even their core truths and beliefs. The events of this campaign may change, threaten, or destroy these aspects of their past—when your players create and are invested in their character's backstory, they have something to fight for.
+Auch wenn es tragisch sein mag, ist körperlicher Schaden nicht die schlimmste Tragödie, die den Charakteren widerfahren kann. Um zu veranschaulichen, was wirklich auf dem Spiel steht, nutzt die Herkunft der SC in Fennwik oder Haven, um ihnen zu zeigen, was sie zu verlieren haben – sei es ihr Zuhause, ihre Familie, ihre Freund*innen, ihre Gemeinschaften oder sogar ihre Kernwahrheiten und Überzeugungen. Die Ereignisse dieser Kampagne können diese Aspekte ihrer Vergangenheit verändern, bedrohen oder zerstören – wenn eure Spielenden die Vorgeschichte ihres Charakters erschaffen und an ihr hängen, haben sie etwas, wofür sie kämpfen.
 
-###### OFFER ALTERNATIVES TO VIOLENCE
+###### BIETET ALTERNATIVEN ZUR GEWALT
 
-By illuminating nonviolent approaches to problem-solving, the PCs can help break the brutal cycle that binds this world. For example, showing compassion—rather than swordpoint to a corrupted beast can free them from the Witherwild. Similarly, the conflict between Haven and Fanewick shouldn't only be solved with blood and blade. What threatens both could also unify them. Give the PCs opportunities to mend old wounds, right past wrongs, and heal the rift between Haven and Fanewick from within.
+Indem ihr gewaltfreie Ansätze zur Problemlösung beleuchtet, können die SC helfen, den brutalen Kreislauf zu durchbrechen, der diese Welt bindet. So kann etwa das Zeigen von Mitgefühl statt einer Klinge ein korrumpiertes Tier von der Wildwelke befreien. Ebenso sollte der Konflikt zwischen Haven und Fennwik nicht nur mit Blut und Klinge gelöst werden. Was beide bedroht, könnte sie auch vereinen. Gebt den SC die Möglichkeit, alte Wunden zu heilen, vergangenes Unrecht wiedergutzumachen und den Riss zwischen Haven und Fennwik von innen heraus zu heilen.
 
-###### CREATE MULTIDIMENSIONAL ALLIES AND ADVERSARIES
+###### ERSCHAFFT MEHRDIMENSIONALE VERBÜNDETE UND GEGNER*INNEN
 
-No adversary or ally is all good or all bad, and they each have multidimensional lives. Even the most congenial ally should be hiding darkness inside them, hoping their failings will go undiscovered. Those painted as evil should sometimes do the right thing, even if it's for the wrong reason. Just because a PC or NPC is from Haven doesn't make them a villain, and, conversely, not all the inhabitants of Fanewick are virtuous. Finding the nuance, complications, and deeper motivations of the people of Haven and Fanewick will lead to richer interactions, more complex moral choices, and a deeper sense of attachment to the world for the players.
+Kein Gegner und kein Verbündeter ist nur gut oder nur böse, und jede*r von ihnen hat ein mehrdimensionales Leben. Selbst die*der umgänglichste Verbündete sollte Dunkelheit in sich verbergen und hoffen, dass ihre Fehler unentdeckt bleiben. Die als böse Dargestellten sollten manchmal das Richtige tun, selbst wenn es aus den falschen Gründen geschieht. Nur weil ein SC oder NSC aus Haven stammt, ist er noch kein Bösewicht, und umgekehrt sind nicht alle Bewohner*innen Fennwiks tugendhaft. Die Nuancen, Komplikationen und tieferen Motivationen der Menschen in Haven und Fennwik zu finden, führt zu reicheren Interaktionen, komplexeren moralischen Entscheidungen und einem tieferen Gefühl der Verbundenheit der Spielenden mit der Welt.
 
-##### DISTINCTIONS
+##### BESONDERHEITEN
 
-_Use this information to prepare your campaign. You can also share it with your players as needed._
+_Verwendet diese Informationen, um eure Kampagne vorzubereiten. Ihr könnt sie auch nach Bedarf mit euren Spielenden teilen._
 
-###### THE WEEKS OF DAY AND NIGHT
+###### DIE WOCHEN AUS TAG UND NACHT
 
-The day and night cycle occurs weekly, meaning the sun rises for an entire week before setting into a nighttime of the same length. This has an impact on everything from agriculture to trade, as many merchants refuse to travel through the night.
+Der Tag-Nacht-Zyklus findet wöchentlich statt: Die Sonne geht eine ganze Woche lang auf, bevor sie in eine gleich lange Nacht sinkt. Das wirkt sich auf alles aus, von der Landwirtschaft bis zum Handel, denn viele Händler*innen weigern sich, durch die Nacht zu reisen.
 
-But this cycle doesn't just affect Wicklings, it's dictated how Fanewick's wondrous ecology has evolved. Days and nights are accompanied by entirely different natural soundscapes as Fanewick's nocturnal denizens sleep through the long days and stalk the woods in times of darkness while their diurnal counterparts sleep. The plants similarly live on this strange day-night loop, and many live out their entire life cycles in a week. Sun rose vines make a thorny ascent to the top of the tree canopy over the course of the week, only to wilt under the light of the moon. Conversely, night bloom, a bioluminescent flower that emits the smell of burnt sugar and decay, only blossoms when evening falls, illuminating patches of forest—a godsend to anyone forced to travel in the dark.
+Aber dieser Zyklus betrifft nicht nur die Wiklinge – er hat bestimmt, wie sich Fennwiks wundersame Ökologie entwickelt hat. Tage und Nächte werden von völlig unterschiedlichen natürlichen Klanglandschaften begleitet, da die nachtaktiven Bewohner Fennwiks durch die langen Tage schlafen und in Zeiten der Dunkelheit durch die Wälder streifen, während ihre tagaktiven Gegenstücke schlafen. Auch die Pflanzen leben in dieser seltsamen Tag-Nacht-Schleife, und viele vollziehen ihren gesamten Lebenszyklus in einer Woche. Sonnenrosen-Ranken klettern im Laufe der Woche dornig an die Spitze des Baumkronendachs, nur um im Mondlicht zu verwelken. Umgekehrt erblüht die Nachtblüte, eine biolumineszente Blume, die den Geruch von verbranntem Zucker und Verwesung verströmt, nur wenn der Abend hereinbricht, und erleuchtet Lichtungen im Wald – ein Geschenk des Himmels für alle, die gezwungen sind, im Dunkeln zu reisen.
 
-###### THE SERPENT'S SICKNESS
+###### DIE SCHLANGENSEUCHE
 
-The plague sweeping across Haven spares no one. Since the initial outbreak, Haven ocials have worked tirelessly to quarantine those in the early stages of the disease, but this effort has done little to stop its spread. Due to the rarity of crimson lady's veil, many citizens began to carry or consume all manner of flowers and snake sheddings in an attempt to protect or cure themselves.
+Die Seuche, die Haven durchzieht, verschont niemanden. Seit dem ersten Ausbruch haben die Behörden Havens unermüdlich daran gearbeitet, die in einem frühen Stadium der Krankheit Erkrankten unter Quarantäne zu stellen, aber dieser Einsatz hat ihre Ausbreitung kaum gestoppt. Wegen der Seltenheit des Blutroten Frauenschleiers begannen viele Bürger*innen, alle Arten von Blumen und Schlangenhäuten mit sich zu tragen oder zu sich zu nehmen, um sich zu schützen oder zu heilen.
 
-In the initial stages, victims are a
-icted with a hacking cough laden with dust that resembles powdered bone. Then a scaled rash erupts across their skin, cracking their flesh in a unique and painful pattern that resembles a snake's skin. Not long after, the victims' bodies harden until their organs solidify and cease to function. The final stages of the Serpent's Sickness is so quick that many transform into statues where they stand, leaving all of Haven a cenotaph to a once-great power.
+In den Anfangsstadien leiden die Opfer unter einem kratzenden Husten, der mit Staub beladen ist, der pulverisierten Knochen ähnelt. Dann bricht ein schuppiger Ausschlag über ihre Haut aus, der ihr Fleisch in einem einzigartigen und schmerzhaften Muster aufreißt, das an eine Schlangenhaut erinnert. Kurz darauf verhärten sich die Körper der Opfer, bis ihre Organe sich verfestigen und aufhören zu funktionieren. Das Endstadium der Schlangenseuche verläuft so schnell, dass viele an Ort und Stelle zu Statuen erstarren und ganz Haven zu einem Mahnmal einer einst großen Macht wird.
 
-###### LADY'S VEIL
+###### FRAUENSCHLEIER
 
-These small flowers grow in patches of sun throughout Fanewick. For every ten thousand blossoms of white-petaled flowers, one blooms a unique and vibrant red. These flowers have long been used in herbal teas across the region, with the crimson flowers holding a place in specific ceremonies. Even so, they were only foraged until the Havenites discovered crimson lady's veil—the only known cure for Serpent's Sickness.
+Diese kleinen Blumen wachsen in sonnigen Flecken in ganz Fennwik. Auf jeweils zehntausend Blüten mit weißen Blütenblättern kommt eine einzigartig leuchtend rote Blüte. Diese Blumen wurden in der Region seit langem in Kräutertees verwendet, wobei die blutroten Blumen einen Platz in bestimmten Zeremonien einnehmen. Dennoch wurden sie nur gesammelt, bis die Havener*innen den Blutroten Frauenschleier entdeckten – das einzige bekannte Heilmittel gegen die Schlangenseuche.
 
-Thus, the Haven Army invaded Fanewick and began cultivating the flowers on massive farms that have overtaken the region's bogs. Though the theft of the Reaping Eye has created an indefinite growing season, the red flowers remain just as rare, and Fanewick is permeated by a sickly sweet smell as the Haven Army races to mass-produce a cure for the Serpent's Sickness.
+Daher fiel die Armee von Haven in Fennwik ein und begann, die Blumen auf riesigen Farmen anzubauen, die die Sümpfe der Region übernommen haben. Auch wenn der Diebstahl des Erntenden Auges eine unbegrenzte Vegetationsperiode geschaffen hat, bleiben die roten Blumen genauso selten, und ein süßlich-kranker Geruch durchzieht Fennwik, während die Armee von Haven darum rennt, ein Heilmittel gegen die Schlangenseuche in Massenproduktion herzustellen.
 
-###### THE WITHERWILD
+###### DIE WILDWELKE
 
-This corruption, empowered by the endless spring, is spreading throughout Fanewick. Some believe the overgrowth began in the forest, while others claim it sprang from the bogs. But no matter its origins, this flourishing malignancy induces horrific changes and massive growth on anything it touches, transforming them into Withered beings. Plants spring to life with a desire to consume all around them. Animals grow to immense proportions, with onerous dispositions to match their exaggerated teeth, tusks, and claws. Even harmless creatures that were once hunted for food have become dangerous and formidable adversaries.
+Diese Korruption, gestärkt durch den endlosen Frühling, breitet sich in ganz Fennwik aus. Manche glauben, der Überwuchs begann im Wald, andere behaupten, er entsprang den Sümpfen. Doch egal, woher er stammt: Dieser blühende Krebs erzeugt schreckliche Veränderungen und massives Wachstum an allem, was er berührt, und verwandelt es in Welkende Wesen. Pflanzen erwachen mit dem Verlangen, alles um sich herum zu verschlingen, zum Leben. Tiere wachsen zu immensen Proportionen heran, mit aufdringlichen Veranlagungen, die zu ihren übertriebenen Zähnen, Hauern und Klauen passen. Selbst harmlose Kreaturen, die einst als Nahrung gejagt wurden, sind zu gefährlichen und gewaltigen Gegner*innen geworden.
 
-When a person is corrupted by the Witherwild, either from a purposeful attack or accidental harm (see the upcoming "Corruption from the Witherwild" section), they are transformed. They become a nightmarish hybrid—their body warped and intertwined with plant or beast. The Witherwild slowly replaces the personality of its victims with the same drive to consume exhibited by the rest of the corrupted Fanewick. Though the Withered may retain a semblance of who they are for a time, they eventually face the final loss of their personhood. Some Wicklings believe the Withered are gifted this power by Nikta's wrath to drive the forces of Haven from Fanewick and return the Shepherd's Reaping Eye.
+Wenn eine Person durch die Wildwelke korrumpiert wird – sei es durch einen gezielten Angriff oder durch zufälligen Schaden (siehe den kommenden Abschnitt „Korrumpierung durch die Wildwelke“) –, wird sie verwandelt. Sie wird zu einem albtraumhaften Hybridwesen – ihr Körper verformt und verflochten mit Pflanze oder Tier. Die Wildwelke ersetzt langsam die Persönlichkeit ihrer Opfer durch denselben Drang zu verschlingen, den der Rest des korrumpierten Fennwik an den Tag legt. Auch wenn die Welkenden eine Zeit lang eine Andeutung dessen bewahren können, wer sie sind, verlieren sie schließlich endgültig ihre Persönlichkeit. Manche Wiklinge glauben, den Welkenden werde diese Kraft von Niktas Zorn geschenkt, um die Streitkräfte Havens aus Fennwik zu vertreiben und der Hirtin ihr Erntendes Auge zurückzubringen.
 
-###### THE GODS OF FANEWICK
+###### DIE GÖTTER FENNWIKS
 
-Gods in this land aren't ethereal concepts that exist in another realm; instead, they wander the land as incarnate beings, residing in both the natural world as well as within homes and small villages. As such, they're generally present in Wicklings' lives. Many communities, and some larger families, even have their own small god or tutelary spirit who watches over them.
+Götter in diesem Land sind keine ätherischen Konzepte, die in einem anderen Reich existieren; stattdessen wandern sie als verkörperte Wesen durch das Land und wohnen sowohl in der natürlichen Welt als auch in Häusern und kleinen Dörfern. Daher sind sie im Leben der Wiklinge im Allgemeinen präsent. Viele Gemeinschaften und manche größere Familien haben sogar ihre eigene kleine Gottheit oder einen Schutzgeist, der über sie wacht.
 
-Belief and worship take on a different meaning in Fanewick there is a constant push and pull between the goals of people and their deific neighbors. The gods must curry worship from mortals, often by performing small miracles, acts of service, or by testing their resolve with tricks and curses. Mortals rely on the small blessings from the gods to keep them safe when traveling and working in Fanewick. The most powerful and widely acknowledged Faint Divinity is the Shepherd of Seasons, Nikta, as the loss of her eye had the most recent and visible impact on everyone in Fanewick.
+Glaube und Verehrung erhalten in Fennwik eine andere Bedeutung: Es gibt ein ständiges Wechselspiel zwischen den Zielen der Menschen und ihren göttlichen Nachbar*innen. Die Götter müssen sich die Verehrung der Sterblichen verdienen, oft indem sie kleine Wunder vollbringen, Dienste leisten oder deren Entschlossenheit mit Tricks und Flüchen auf die Probe stellen. Die Sterblichen verlassen sich auf die kleinen Segnungen der Götter, um beim Reisen und Arbeiten in Fennwik sicher zu bleiben. Die mächtigste und allgemein anerkannteste Fahle Gottheit ist die Hirtin der Jahreszeiten, Nikta, denn der Verlust ihres Auges hatte die jüngste und sichtbarste Auswirkung auf alle in Fennwik.
 
-Fanewick's various divinities each have their own opinion concerning the Witherwild corruption. While some enjoy nature's newfound dominance, many of the lesser deities are wary of how out of balance Fanewick has become. While their behavior and motives may be inscrutable, these deities are more accessible than gods who watch from on high.
+Die verschiedenen Gottheiten Fennwiks haben jeweils ihre eigene Meinung zur Korruption der Wildwelke. Während einige die neu gewonnene Vorherrschaft der Natur genießen, sind viele der geringeren Gottheiten besorgt darüber, wie sehr Fennwik aus dem Gleichgewicht geraten ist. Auch wenn ihr Verhalten und ihre Motive unergründlich sein mögen, sind diese Gottheiten zugänglicher als Götter, die von oben zusehen.
 
-**Fulg, Stacker of Stones:** A small god who favors tribute in the form of smooth, stacked river rocks. Under his power, bivalves and limpets grow abundantly on rocks where they can be easily harvested. He is largely uninformed about the problems Fanewick faces, and he prefers it that way.
+**Fulg, Stapler der Steine:** Ein niederer Gott, der Tribut in Form von glatten, gestapelten Flusssteinen bevorzugt. Unter seiner Macht gedeihen Muscheln und Napfschnecken üppig auf Felsen, wo sie leicht geerntet werden können. Er ist über die Probleme, denen Fennwik gegenübersteht, weitgehend uninformiert – und das gefällt ihm so.
 
-**Hyacynis, They Who Spread Small Blossoms:** A friend of bees and tiny flowers who has embraced the Witherwild after seeing their influence and domain swell (literally) to immense proportions. They're enjoying this rampant growth and do not see a reason to end it.
+**Hyacynis, Dier Kleine Blüten Streut:** Ein*e Freund*in der Bienen und winzigsten Blumen, der*die die Wildwelke angenommen hat, nachdem sier gesehen hat, wie ihr Einfluss und Herrschaftsbereich (im wahrsten Sinne des Wortes) zu immensen Ausmaßen angewachsen sind. Sier genießt dieses ungebremste Wachstum und sieht keinen Grund, es zu beenden.
 
-**Ikla, the Sky Painter:** Ikla's artistic prowess and talent are unmatched, painting the skies of each weekly sunrise and sunset over Fanewick in a myriad of scintillating colors. They could not be lazier the rest of the week, and their demeanor is exceedingly unpleasant, offended that anyone would ask a favor of them during their time off.
+**Ikla, dier Himmelsmaler*in:** Iklas künstlerische Fähigkeiten und Talente sind unübertroffen: Sier malt den Himmel jedes wöchentlichen Sonnenauf- und -untergangs über Fennwik in einer Vielzahl funkelnder Farben. Den Rest der Woche könnte sier nicht fauler sein, und ihr Verhalten ist äußerst unangenehm – sier fühlt sich beleidigt, dass jemand während ihrer Freizeit einen Gefallen von ihr erbittet.
 
-**Oove, the Watcher of the Night Bloom:** He is one of the few local gods who has never been seen, but he is often heard in the wilds at night, whispering directions to lost travelers, pointing them to the nearest source of night bloom. Locals claim he leads those who displease him or harm nocturnal creatures into dangerous terrain. It's rumored that he watches over Fanewick nights from his home on the moon.
+**Oove, der Hüter der Nachtblüte:** Er ist eine der wenigen lokalen Gottheiten, die nie gesehen wurde, aber nachts ist er oft in der Wildnis zu hören, wie er verlorenen Reisenden Richtungen zuflüstert und sie zur nächsten Nachtblütenquelle führt. Einheimische behaupten, er führe diejenigen, die ihm missfallen oder nachtaktiven Kreaturen schaden, in gefährliches Gelände. Es wird gemunkelt, dass er von seinem Zuhause auf dem Mond über die Nächte Fennwiks wacht.
 
-**Qui'Gar, Whispered Sweetness for a Thorny End:** A quiet god who presides over the deaths of those who pass in thorny bushes and briar patches. Traditionally, she doesn't receive many visitors, but the Witherwild's corruptive growth has made her job harder and upended her quiet existence.
+**Qui'Gar, Flüsternde Süße im Dornentod:** Eine stille Göttin, die über die Tode derer waltet, die in stacheligen Büschen und Dornenhecken sterben. Traditionell erhält sie nicht viele Besucher*innen, aber das korruptive Wachstum der Wildwelke hat ihre Arbeit erschwert und ihr ruhiges Dasein auf den Kopf gestellt.
 
-**Rohkin, the Wandering Horn:** Rohkin watches over the many herds of horned creatures that reside in Fanewick. In happier times, he preserved the balance of nature and civilization, preventing overhunting. But since the corruption of the Witherwild has taken hold, he's seen his herds change into unrecognizable, dangerous beasts.
+**Rohkin, das Wandernde Horn:** Rohkin wacht über die vielen Herden gehörnter Kreaturen, die in Fennwik leben. In glücklicheren Zeiten bewahrte er das Gleichgewicht zwischen Natur und Zivilisation und verhinderte übermäßige Jagd. Doch seit die Korruption der Wildwelke Fuß gefasst hat, hat er erlebt, wie sich seine Herden in unkenntliche, gefährliche Bestien verwandeln.
 
-These are but a small slice of the hundreds, if not thousands, of Faint Divinities lurking, relaxing, hunting, and playing throughout Fanewick.
+Dies sind nur ein kleiner Ausschnitt der hunderte, wenn nicht tausende Fahlen Gottheiten, die in ganz Fennwik lauern, sich entspannen, jagen und spielen.
 
-> _What Faint Divinities do the PCs acknowledge and pay tribute to, if any?_
+> _Welche Fahlen Gottheiten erkennen die SC an und zollen ihnen Tribut, falls überhaupt?_
 >
-> _How has the Witherwild changed the outlook, personality, and dispositions of the Faint Divinities the characters encounter?_
+> _Wie hat die Wildwelke die Einstellung, Persönlichkeit und Veranlagung der Fahlen Gottheiten verändert, auf die die Charaktere treffen?_
 >
-> _Which gods ally themselves with Haven to preserve the endless spring? Which align with Fanewick?_
+> _Welche Götter verbünden sich mit Haven, um den endlosen Frühling zu bewahren? Welche stehen auf der Seite Fennwiks?_
 
-##### THE INCITING INCIDENT
+##### DER AUSLÖSENDE VORFALL
 
-_You can use the prompt below to start your campaign, or create your own._
+_Ihr könnt die folgende Aufforderung verwenden, um eure Kampagne zu starten, oder euch eine eigene ausdenken._
 
-The Reaping Eye is stowed in a secure vault beneath the central tower of Haven's wizarding school, seemingly impossible to recover. A secretive and dangerous rebel group, led by a mysterious figure known only as the **Fanewraith** (she/ her), has hatched a plan to end the curse of the Witherwild: find the Great Owl, Nikta, and pluck out the Sowing Eye. While this may solve the immediate problem, the long-term consequences are not being considered, just as they weren't when Haven invaded.
+Das Erntende Auge ist in einem gesicherten Gewölbe unter dem zentralen Turm von Havens Zauberschule verwahrt – scheinbar unmöglich zu bergen. Eine geheimnisvolle und gefährliche Rebellengruppe, angeführt von einer mysteriösen Gestalt, die nur als das **Fenngespenst** (sie/ihr) bekannt ist, hat einen Plan geschmiedet, um den Fluch der Wildwelke zu beenden: Findet die Große Eule Nikta und reißt ihr das Säende Auge heraus. Das mag zwar das unmittelbare Problem lösen, aber die langfristigen Konsequenzen werden nicht bedacht – genauso wenig wie beim Einmarsch Havens.
 
-Haven's beleaguered spymaster, **Kreil Dirn** (he/him), is not a popular person in Haven. He is responsible for rooting out insurgents, stopping schemes before they have a chance to start, and keeping a close watch on Haven's internal activities. Kreil has never agreed—at least not openly—with **Archmage**
+Havens bedrängter Spionagechef, **Kreil Dyrn** (er/ihm), ist in Haven keine beliebte Person. Er ist dafür verantwortlich, Aufständische aufzuspüren, Intrigen zu vereiteln, bevor sie beginnen können, und Havens interne Aktivitäten genau zu überwachen. Kreil hat – zumindest öffentlich – nie mit der Entscheidung von **Erzmagier*in Phylax** (sier/siem) übereingestimmt, das Erntende Auge zu stehlen, und die Konsequenzen, die alle für diese Entscheidung gezahlt haben, haben ihn düster bestätigt.
 
-**Phylax's** (they/them) decision to steal the Reaping Eye, and the consequences they've all paid for that decision have been grimly vindicating.
+Vor kurzem hat Kreil die Verschwörung des Fenngespensts aufgedeckt und ist entsetzt über die Möglichkeit ihres Erfolgs. Da er weiß, dass er keine Truppe von Haven-Soldat*innen tief in den Wald schicken kann, um das Fenngespenst aufzuspüren und davon abzuhalten, das Säende Auge zu stehlen, nutzt Kreil sein weites Netzwerk aus Informant*innen und Spion*innen, um eine Gruppe von Abenteuernden zu finden, die das Fenngespenst schnell vor Gericht bringen können.
 
-Recently, Kreil uncovered the Fanewraith's plot and is horrified by the possibility of her success. Knowing he can't send a troop of Haven soldiers deep into the woods to hunt down and stop the Fanewraith from stealing the Sowing Eye, Kreil uses his vast network of informants and spies to find a group of adventurers who can bring the Fanewraith to swift justice.
+Die Gruppe erhält eine Einladung aus Haven, sich mit Kreil zu treffen. Aber sind seine Informationen korrekt? Hat er eigene Motive oder geheime Ambitionen? Ob sie aus Fennwik oder Haven kommen, die Gruppe muss einer Person ein gewisses Maß an Vertrauen entgegenbringen, die ebenso gefährlich und launisch ist wie die „Feindin“, der sie nachjagt. Und was werden sie tun, wenn sie das Fenngespenst finden? Bringen sie sie vor Gericht? Stellen sie sich auf ihre Seite? Versuchen sie, das Erntende Auge zurückzuholen?
 
-The party is sent an invitation from Haven to meet with Kreil. But is his information correct? Does he have his own motivation or secret ambition? Whether they come from Fanewick or Haven, the party must extend some trust to a person who is equally as dangerous and mercurial as the "enemy" they pursue. And what will they do when they find the Fanewraith? Bring her to justice? Side with her? Attempt to recover the Reaping Eye?
+Kreil rät der Gruppe, ihre Jagd auf das Fenngespenst in dem hoch in den Baumwipfeln gelegenen Dorf Alula zu beginnen, wo er vermutet, dass sie ihre Operation betreibt.
 
-Kreil advises the party to start their hunt for the Fanewraith in the treetop village of Alula, where he suspects she runs her operation.
+##### KAMPAGNENMECHANIKEN
 
-##### CAMPAIGN MECHANICS
+_Die folgenden Mechaniken sind einzigartig für diese Kampagne._
 
-_The following mechanics are unique to this campaign._
+###### KORRUMPIERUNG DURCH DIE WILDWELKE
 
-###### CORRUPTION FROM THE WITHERWILD
+Gegner*innen und Schauplätze in dieser Kampagne können einen zusätzlichen Typ namens Welkend erhalten. Wenn ein Gegner Welkend ist, beschreibt, wie die Wildwelke verändert oder beeinflusst hat, wie er normalerweise erscheint oder agiert. Ihr benötigt außerdem etwa 20 Welk-Marker (diese können dieselben sein wie die Marker, die ihr für Furcht verwendet).
 
-Adversaries and environments in this campaign can gain an additional type called Withered. When an adversary is Withered, describe how the Witherwild changed or impacted how they would normally appear or operate. You also need about 20 Wither tokens (these can be the same as the tokens you use for Fear).
+Jedes Mal, wenn ein SC von einem Welkenden Gegner oder Schauplatz Schweren Schaden erleidet, erhaltet ihr einen Welk-Marker und legt ihn auf den Charakterbogen dieses SC. Wenn ihr das tut, muss der SC seinen Furchtwürfel würfeln. Würfelt er gleich oder unter der Anzahl der Welk-Marker auf seinem Bogen, trägt er sofort eine Narbe davon und entfernt alle Marker, wobei er beschreibt, wie die Wildwelke ihn dauerhaft verändert.
 
-Any time a PC takes Severe damage from a Withered adversary or environment, gain a Wither token and place it on that PC's character sheet. When you do, the PC must roll their Fear Die. If they roll equal to or below the number of Wither tokens on their sheet, they immediately gain a scar and clear all tokens, describing how the Witherwild changes them permanently.
+Am Ende jeder Spielsitzung entfernt alle Welk-Marker von den Bögen der SC und erhaltet eine gleiche Menge Furcht. Wenn ein Charakter jemals mit Welk-Markern auf seinem Bogen stirbt, wird sein Körper dauerhaft von der Wildwelke eingenommen.
 
-At the end of each session, clear all Wither tokens from the PCs' sheets and gain an equal amount of Fear. If a character ever dies with Wither tokens on their sheet, their body is permanently taken over by the Witherwild.
+##### FRAGEN FÜR DIE VORBEREITUNGSRUNDE
 
-##### SESSION ZERO QUESTIONS
+_Stellt euren Spielenden beliebige dieser Fragen oder denkt euch eigene aus._
 
-_Ask any of these questions to your players, or make your own._
-
-> _What dangerous animal comes out during the week of night that isn't out during the week of day?_
+> _Welches gefährliche Tier kommt während der Woche der Nacht heraus, das während der Woche des Tages nicht unterwegs ist?_
 >
-> _What unique trait (such as appearance, smell, or taste) does anything tainted by the Witherwild have?_
+> _Welche einzigartige Eigenschaft (wie Aussehen, Geruch oder Geschmack) hat alles, was von der Wildwelke befleckt ist?_
 >
-> _What superstitions does your character or their community have about traversing Fanewick during the long nights?_
+> _Welche Aberglauben hat euer Charakter oder seine Gemeinschaft, was das Durchqueren Fennwiks während der langen Nächte betrifft?_
 >
-> _Your character has witnessed something beautiful that came from the Witherwild. What is it and how has it transformed their view of the corruption?_
+> _Euer Charakter hat etwas Schönes erlebt, das aus der Wildwelke stammt. Was ist es und wie hat es seine Sicht auf die Korruption verändert?_
 
-## APPENDIX
+## ANHANG
 
-_This section contains additional information and reference sheets._
+_Dieser Abschnitt enthält zusätzliche Informationen und Referenzbögen._
 
-### DOMAIN CARD REFERENCE
+### DOMÄNENKARTENREFERENZ
 
-- [Arcana](domains/Arcana.md)
-- [Blade](domains/Blade.md)
-- [Bone](domains/Bone.md)
-- [Codex](domains/Codex.md)
-- [Grace](domains/Grace.md)
-- [Midnight](domains/Midnight.md)
-- [Sage](domains/Sage.md)
-- [Splendor](domains/Splendor.md)
-- [Valor](domains/Valor.md)
-
+- [Arkana](domaenen/Arkana.md)
+- [Klinge](domaenen/Klinge.md)
+- [Knochen](domaenen/Knochen.md)
+- [Kodex](domaenen/Kodex.md)
+- [Anmut](domaenen/Anmut.md)
+- [Mitternacht](domaenen/Mitternacht.md)
+- [Natur](domaenen/Natur.md)
+- [Leben](domaenen/Leben.md)
+- [Mut](domaenen/Mut.md)
